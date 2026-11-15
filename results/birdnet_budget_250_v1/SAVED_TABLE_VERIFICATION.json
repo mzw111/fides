@@ -1,0 +1,12 @@
+{
+  "status": "verified from saved artifacts by independent metric reconstruction",
+  "verified_utc": "2026-11-15T18:35:53.517195+00:00",
+  "verification_script_sha256": "391e891069991268c21afaf2c2b3086635a2e3954c1fd872303e5b88c54994d1",
+  "manifest_sha256": "94ea12d37cd28fe49268ac09818214fd59f47118811926ed4dbb646510abc06a",
+  "score_provenance_sha256": "cc15d31306db8fe8680caec66226c67eda4cbbc96c8b0dc8fd7736806318fab8",
+  "candidate_files": 250,
+  "metadata_species": 25,
+  "policy_budget_runs": 36,
+  "selection_rows": 9000,
+  "hashed_artifacts": 6
+}
