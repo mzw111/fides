@@ -21,6 +21,7 @@ The published archive `soundscape_data.zip` is 1,417,361,859 bytes and has MD5 `
 - All annotation times are within 0–600 seconds and none have end before start. **63** rows have equal start and end after source rounding (62 named, 1 unidentified). No exact duplicate annotation rows were found. The frozen protocol counts these point boxes for whole-file presence and defines their five-second-window handling separately.
 - All frequency bounds fall within 0–16,000 Hz, with no inverted range. One box has equal low/high frequency after source rounding. The 63 time-point boxes occur in 18 files.
 - Every file has at least one named species; the per-file distinct named-species count ranges from 1 to 8. No file or label has been excluded.
+- There are **362** named species-file presences. Six named species occur in exactly one source file each, so low-budget species coverage is sensitive to retaining particular files. This is a property of the frozen reference, not a policy outcome.
 
 ## Completed full-audio gate
 
