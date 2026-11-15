@@ -7,6 +7,7 @@ import csv
 import hashlib
 import json
 from pathlib import Path
+from datetime import datetime, timezone
 
 import numpy as np
 
@@ -104,10 +105,16 @@ def main() -> None:
             near(row["candidate_recordings"], species_counts[label], "candidate_recordings")
             near(row["selected_recordings"], kept[label], "selected_recordings")
             near(row["recording_retention"], kept[label] / species_counts[label], "recording_retention")
-    print(json.dumps({"status": "verified from saved artifacts by independent metric reconstruction",
+    report = {"status": "verified from saved artifacts by independent metric reconstruction",
+                      "verified_utc": datetime.now(timezone.utc).isoformat(),
+                      "verification_script_sha256": sha256(Path(__file__)),
+                      "manifest_sha256": sha256(args.manifest),
+                      "score_provenance_sha256": sha256(args.score_dir / "provenance.json"),
                       "candidate_files": n, "metadata_species": len(species_counts),
                       "policy_budget_runs": len(metrics), "selection_rows": sum(map(len, selections.values())),
-                      "hashed_artifacts": len(hashes)}))
+                      "hashed_artifacts": len(hashes)}
+    (args.results_dir / "SAVED_TABLE_VERIFICATION.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report))
 
 
 if __name__ == "__main__":
