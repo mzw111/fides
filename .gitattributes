@@ -1,0 +1,12 @@
+# Preserve original notebooks and binary research assets byte-for-byte.
+*.ipynb -text
+*.ogg -text
+*.pptx -text
+*.docx -text
+*.csv text eol=lf
+
+# Normalize authored text files for consistent Windows/Linux checkouts.
+*.md text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

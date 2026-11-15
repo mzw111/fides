@@ -1,0 +1,9 @@
+name: fides-dataset-validation
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.9
+  - pip=25.3
+  - pip:
+      - numpy==1.26.4
+      - soundfile==0.13.1

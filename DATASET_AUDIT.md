@@ -1,0 +1,43 @@
+# FIDES dataset audit
+
+Audit date: 2026-11-15. Original audio and metadata were not modified.
+
+## Supplied audio collections
+
+### dataset/
+
+- 150 files, all OGG/Vorbis, mono, 32 kHz.
+- Full-decode manifest duration range 2.063687–201.848156 seconds; median 21.041641 seconds; total duration 4,304.409656 seconds. This recomputation supersedes the earlier median noted in the initial audit.
+- All 150 filenames match train_metadata.csv by basename and therefore have a metadata row containing species, author, license, source URL, and recording coordinates. There are 14 unique scientific-name labels, 38 authors, and one record with a missing coordinate field.
+- Licenses in this subset: 40 CC BY-NC-SA 3.0 and 110 CC BY-NC-SA 4.0. Preserve attribution and noncommercial/share-alike terms when reusing the audio; check source terms before redistribution or publication.
+- No exact duplicate file hashes were found within this folder.
+- The 150 source IDs all occur in dataset.zip and birdclef-2023.zip. Metadata species counts range from 1 to 21: Pogoniulus bilineatus 21; Tauraco hartlaubi 18; Atimastillas flavicollis 14; Dinemellia dinemelli 14; Serinus flavivertex 13; Spermestes cucullata 13; Motacilla aguimp 11; Turtur chalcospilos 11; Apalis porphyrolaema 9; Cisticola chubbi 9; Tchagra senegalus 8; Bradornis microrhynchus 5; Lybius bidentatus 3; Ortygornis sephaena 1.
+- Step 1 full validation recomputed a one-row-per-file manifest. All 150 files fully decoded; all 150 filenames and extracted XC IDs are unique; each XC ID has exactly one metadata row. SHA-256 uniqueness is 150/150. Scientific/common names, author, license, and source URL are populated for every included file. All scientific labels have one consistent common-name string. See DATASET_VALIDATION_REPORT.md and dataset_manifest.csv for per-file records and the reproducible command.
+- The manifest sums to 32,626,231 file bytes. Exact decoded duration totals 4,304.409656 s (median 21.041641 s); all files are 32 kHz mono. This full-decode measurement supersedes the preliminary median in the initial audit.
+- These are curated recordings, not continuous field sensor streams. Metadata coordinates are recording metadata, not sensor IDs or proof of co-located paired captures. No sensor identity, sensor timestamp, event pairing, or independently verified duplicate label is present.
+
+### finale_capstone_dataset/
+
+- 8 files across WAV, MP3, and M4A; no accompanying metadata/label manifest was supplied.
+- wattled_jacana_dup.m4a and wattled_jacana.m4a have identical SHA-256 hashes, directly verifying one exact file copy. This is a constructed duplicate, not a cross-sensor pair.
+- This collection is small prototype material and is not the 61-file or 161-example dataset described in the presentation.
+
+## Notebook-linked data and absent provenance
+
+- The 100File runner’s saved conversion output lists 196 XC*.ogg inputs. All 196 IDs match train_metadata.csv and occur under train_audio in birdclef-2023.zip; none overlaps dataset/. The audio is available without another upload, though the notebook’s my_audio_files folder and generated manifest.csv are not materialized. The 196 set maps to only three species: Motacilla flava 142, Haliaeetus vocifer 48, and Threskiornis aethiopicus 6. This class imbalance limits biodiversity-retention interpretation.
+- The current-named FINAL runner’s saved output says 196 real files and 264 feature vectors; its current construction cell is unexecuted. Source text targets up to 25 exact and 75 near copies, while the saved 100File execution says 19 exact and 49 near. Preserve that version/run discrepancy.
+- The 161-example corpus (61 real + 25 exact + 75 near) has no source manifest or saved audio batch in the supplied materials. The BirdCLEF archive may contain the underlying originals, but the 61 IDs and mapping from each perturbation to its source are not identified, so the benchmark cannot be reconstructed from the archive alone.
+- The 50-file embedding notebook lists 50 XC recording IDs and manually assigns five groups of ten. Forty-nine IDs occur in the BirdCLEF archive/metadata; XC232393 does not. Metadata shows that groups correspond to species for all 49 matched recordings (Group1 Eurillas latirostris; Group2 Pogoniulus bilineatus for its nine matched IDs; Group3 Buccanodon duchaillui; Group4 Gymnoris pyrgita; Group5 Atimastillas flavicollis). Same-group pairs therefore mean same-species pairs, not same-event duplicate ground truth.
+- train_metadata.csv is a broad metadata table, not a project-specific manifest. The user-supplied 150-file dataset is a separately identified subset and should not be silently substituted for notebook input.
+
+## Leakage and validity risks
+
+1. Grouping by source recording is required for any synthetic perturbation benchmark. The 100File notebook uses shuffled StratifiedKFold on query distances and does not use source groups.
+2. The FINAL notebook adds GroupKFold but computes query distances against the full sequential pool first; each constructed query can compare to its source recording before a fold split. Its scaler is also fitted over the full feature matrix.
+3. In the 50-file embedding notebook, same-group labels are used to score all pair rows and later to restrict which edges may remove files. The score also uses BirdNET species agreement. This is circular for an independent redundancy evaluation.
+4. Exact duplicates and controlled near-duplicates need separate results. Synthetic transformations measure sensitivity to those transformations, not performance on independent field recordings.
+5. Curated species labels can support a taxonomic-label retention endpoint. They do not establish rare-species importance, event recall, or ecological value without an explicit study definition.
+
+## Dataset decision for next experiments
+
+Use the 150 locally supplied OGG files as the primary candidate pool: it has 14 labels, compared with only 3 labels in the 196-file saved run. Join labels and license fields by XC filename, retain the original metadata table, and record a manifest with file hash, source ID, species, license, sample rate, channel count, duration, and lineage. Do not claim cross-sensor evaluation. If synthetic duplicate examples are used, store source ID and transformation explicitly and group every copy with its source in all splits. The 196-file set remains available for a separate historical reproduction and must not be mixed into the 150-file analysis.

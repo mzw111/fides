@@ -1,0 +1,51 @@
+# FIDES architecture and implementation status
+
+## Intended system
+
+```mermaid
+flowchart LR
+  E[Edge sensors\naudio capture and segmentation] --> F[Fog node]
+  F --> S[STRC\nrecording similarity]
+  S --> B[BirdNET\npretrained species/confidence]
+  B --> N[SNS\nacoustic novelty, optional]
+  N --> A[AFC\nbyte-budget selection]
+  A --> C[Cloud storage and analysis]
+  C --> M[Ground-truth retention metrics]
+```
+
+The diagram is the intended flow, not a validated deployment. Only parts of the fog-side logic exist in notebooks.
+
+## Implemented paths in supplied notebooks
+
+### STRC prototype
+
+The 100File runner and variants convert audio to mono 22,050 Hz WAV, compute 13 MFCCs plus first and second deltas, pool mean/std into 78 features, z-score, then compare each recording to an accumulating nearest-reference pool with Euclidean distance. Thresholds are selected by F1 sweep. The saved runner uses global feature scaling and sequential distances before cross-validation; the current-named FINAL runner groups folds but still globally scales and computes all query distances against a pool containing held-out source examples. This does not establish leakage-safe performance.
+
+The separate embedding experiment uses BirdNET Analyzer v2.4 embeddings: segment vectors are averaged to 1,024 dimensions and L2-normalized; all 1,225 pairs of 50 recordings are scored using 0.75 cosine similarity plus 0.25 BirdNET species agreement. Its same-group label is a species grouping for the 49/50 records with metadata, not same-event redundancy. The later graph uses ground-truth group labels to constrain removals, so it is not a deployable inference path.
+
+### BirdNET
+
+The runner uses birdnetlib Analyzer/Recording with min_conf=0 and selects the top-confidence detection. In the 100File notebook the decision rule is: confidence ≥0.85 → transmit; confidence ≥0.70 or lower nonzero → hold; zero → discard. The model is pretrained. The 100File environment/version is not pinned. The separate embedding notebook uses local BirdNET Analyzer v2.4.0 / V2.4 configuration. These are distinct integrations and should not be silently treated as identical.
+
+### SNS and AFC
+
+SNS is leave-one-out Euclidean distance to the current collection, min-max normalized to [0,1], with Isolation Forest as a comparison. No independent novelty ground truth is present. AFC ranks by (0.65 × confidence + 0.35 × SNS novelty) / bytes and greedily accepts files that fit a fixed cap. That is static, offline, and based on an unvalidated score. It is not adaptive network control or a measured knapsack optimum.
+
+## Component boundary table
+
+| Layer/component | Status | Evidence/limitation |
+|---|---|---|
+| Edge capture | Proposed | No deployed sensors or capture software supplied. |
+| STRC | Prototype | MFCC and embedding variants exist; no valid real cross-sensor labels; current threshold CV invalid/leaky. |
+| BirdNET | Implemented inference | Pretrained output is saved for 196-file and 50-file studies; no audit of the deck’s 56-file table. |
+| SNS | Experimental | Acoustic scores only; no independently labeled novelty target. |
+| AFC | Experimental | Greedy byte-aware selection code; confidence/SNS value has no independent ecological label. |
+| Cloud | Proposed | No receiver or cloud data-flow implementation evidenced. |
+| Unity scene | Visual prototype shown | Screenshot shows terrain/editor objects and one bird prefab; no verified sensor/network objects or experiment-log integration. |
+| Network simulation | Not evidenced | No NS-3 implementation, Unity scripts, or discrete-event network outputs. |
+
+## Target data model for a future simulation
+
+Use explicit records for sensor, fog node, source recording, event, arrival time, bytes, species/event label, duplicate group, transformation, selected policy, decision, send/receive times, and synthetic/real provenance. Real cross-sensor identity must be absent/null unless measured. Synthetic sensor copies must preserve source event ID and transform lineage and remain clearly marked synthetic.
+
+Python should compute selections, byte totals, queues, and metrics. Unity should consume exported event timelines and display states. The Python logs, not rendered visuals, are authoritative evidence.

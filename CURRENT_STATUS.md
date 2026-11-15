@@ -1,0 +1,52 @@
+# FIDES current status
+
+Audit date: 2026-11-15. Status is based on supplied notebook source, saved outputs, metadata, and presentation text. Historical slides are not treated as verified implementation evidence.
+
+## Step 1: dataset/environment validation
+
+- Completed for `dataset/`: 150/150 OGG files fully decoded, SHA-256 hashed, uniquely joined to metadata, and represented in `dataset_manifest.csv`; zero excluded and zero duplicate hashes/IDs. Species, author, license, and source URL are complete. See DATASET_VALIDATION_REPORT.md.
+- Manifest regeneration is scripted in `validate_dataset.py`; a repeated run produced a byte-identical CSV (SHA-256 `9e62918614dff868ee3705110626a033357565bfc1869bcb73e4b60b94cb7831`). The one metadata row with missing latitude/longitude remains blank in the manifest.
+- Environment inspection found BirdNET Analyzer 2.4.0 but no TensorFlow or local BirdNET model weights; no BirdNET run is possible in this interpreter. FFmpeg is not on PATH. Key numerical/audio package imports pass, but librosa file-load/MFCC calls did not finish during the smoke check, so feature-call compatibility remains inconclusive. No environment changes were made. Details are in ENVIRONMENT_REPORT.md and environment.yml.
+
+## Actual pipeline reconstructed
+
+The executed 100File runner implements this stream:
+
+1. Read an audio folder named my_audio_files and convert inputs to mono 22,050 Hz WAV using ffmpeg.
+2. Build a manifest of real files and synthetic exact/near copies. The saved run says 196 real + 19 exact + 49 near = 264 total.
+3. Extract 13 MFCCs, deltas, and delta-deltas; pool mean and standard deviation into 78 values; z-score using statistics calculated over the full manifest.
+4. Compute each file's nearest distance to a growing, sequential reference pool. In the 100File notebook, split those already-computed distances with shuffled StratifiedKFold, select a threshold in each training fold, and report mean fold metrics. The global F1 threshold is then used for a sequential real-file pass.
+5. Run pretrained BirdNET on each STRC-passed file, use its highest-confidence detection, and assign hard-coded transmit/hold/discard labels.
+6. Compute leave-one-out acoustic novelty and an Isolation Forest comparison. No independent novelty ground-truth metrics are saved.
+7. Rank by (0.65 × BirdNET confidence + 0.35 × normalized acoustic novelty) per byte and greedily add files while they fit an offline byte budget. This is not a controller responding to a changing network state.
+
+The separate 50-recording experiment uses BirdNET 2.4 analyzer embeddings, averages frame/segment embeddings to 1,024 dimensions, and scores all 1,225 recording pairs with 0.75 cosine similarity + 0.25 BirdNET species agreement. It defines positive pairs as belonging to the same manually assigned group, selects the threshold on all 1,225 pairs, and later uses group labels to constrain representative removal. Metadata maps 49/50 IDs and shows the groups are species groupings. This is not an independent test of duplicate detection.
+
+## Implemented in supplied notebooks
+
+- MFCC/delta/delta-delta extraction and sequential nearest-reference comparisons.
+- Construction of exact copies and synthetic perturbations for a controlled benchmark.
+- BirdNET inference and confidence-based decision rules in saved Colab outputs.
+- Acoustic novelty scores and value-per-byte ranking code.
+- Byte-budget sweeps and random/confidence/SNS/FIFO comparisons in the 196-file run.
+- BirdNET embedding pair scoring and manual-group representative selection in the separate 50-file experiment.
+
+## Partially implemented or not independently validated
+
+- STRC threshold evaluation: code exists, but the 100-file CV has preprocessing and reference-pool leakage; the current-named FINAL notebook has unexecuted calibration and STRC cells. Its GroupKFold does not repair the precomputed distances or global feature scaling.
+- Real-workload STRC behavior: the saved 196-file run reports 196 unique and zero removed. Its inputs are recoverable from the BirdCLEF ZIP, but the set is distinct from the local 150-file subset and represents only three species (142/48/6).
+- BirdNET species and confidence output: saved predictions exist, but confidence cutoffs are heuristic and no independent species-accuracy evaluation is attached to the 56-file deck claim.
+- SNS: scores are computed, but no validated open-set or ecological novelty target is supplied. Its leave-one-out scores are collection-relative.
+- AFC: greedy byte-constrained ranking is implemented, but its value proxy is built from BirdNET confidence and unvalidated novelty; there is no independent ecological-retention endpoint or dynamic capacity response.
+
+## Proposed or unsupported by current evidence
+
+- Physical cross-sensor deduplication, because sensor IDs and paired same-event captures are absent.
+- A validated 50-node deployment, network simulation, latency, packet loss, delivery reliability, or energy study.
+- A Unity implementation: the deck embeds an Editor screenshot of terrain, camera/light, a PlayerCapsule, PlayerFollowCamera, and one bird prefab. No Unity project, scene, scripts, sensors, fog node, or verified network links were found.
+- Biological rarity inference from acoustic novelty or BirdNET confidence.
+- The 61→56, 41/14/1, 43/56, and 161-example / F1=0.920 results as reproducible current results. They appear in the presentation, but the exact 61-file selection, constructed-example lineage, per-file outputs, and execution records are absent. The underlying general BirdCLEF archive is present but does not identify the historical subset.
+
+## Working conclusion
+
+The supplied evidence supports a prototype pipeline and historical experiments, not a currently validated FIDES performance claim. The best near-term candidate is a reproducible byte-budgeted selection evaluation on the 150-file, 14-species subset against independent metadata labels, with the outcome described as taxonomic-label coverage/retention. This becomes a research contribution only if it beats matched baselines under a leakage-safe protocol. There is no verified claim yet that the current STRC improves redundancy removal or ecological-event retention.

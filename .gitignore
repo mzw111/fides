@@ -1,0 +1,25 @@
+# Python / notebook runtime files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+
+# Credentials and downloaded model artifacts
+kaggle.json
+**/kaggle.json
+*.tflite
+*.pb
+*.h5
+*.keras
+**/model_cache/
+
+# Large upstream archive (retrieve separately when needed)
+birdclef-2023.zip
+**/birdclef-2023.zip
+
+# Local generated scratch output
+*.log
+*.tmp
