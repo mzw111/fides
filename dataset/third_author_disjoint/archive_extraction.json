@@ -1,0 +1,1757 @@
+{
+  "archive_path": "C:\\Users\\mzwad\\OneDrive\\Desktop\\capstone\\birdclef-2023.zip",
+  "archive_bytes": 5273565355,
+  "archive_sha256": "490659cfdfa74248e7f7a9d6405165368da9526dd4ff324830c956564307b30b",
+  "files": [
+    {
+      "filename": "XC372688.ogg",
+      "archive_member": "train_audio/wlwwar/XC372688.ogg",
+      "normalized_author": "antonio xeira",
+      "sha256": "243ee7182e7783015d2b2ec8f77cb084e4064053b0d32359946445369fcf0cb2",
+      "bytes": 438541
+    },
+    {
+      "filename": "XC640130.ogg",
+      "archive_member": "train_audio/wlwwar/XC640130.ogg",
+      "normalized_author": "albert noorlander",
+      "sha256": "8a57e6773af3eb831f8c1b13588f1671558eb88ee92e51ca84350707bbd2df35",
+      "bytes": 529437
+    },
+    {
+      "filename": "XC702800.ogg",
+      "archive_member": "train_audio/wlwwar/XC702800.ogg",
+      "normalized_author": "chris batty",
+      "sha256": "8523aa6be65970d6c23cce49be78fe0c431420e7e434f3f86134baf973b789ae",
+      "bytes": 42263
+    },
+    {
+      "filename": "XC478705.ogg",
+      "archive_member": "train_audio/wlwwar/XC478705.ogg",
+      "normalized_author": "nils-olof jerling",
+      "sha256": "9abf9e278003dc6835cf5ea8d565c6e6fdd4bd4616112bfe531c0ec5d9301b35",
+      "bytes": 175063
+    },
+    {
+      "filename": "XC648420.ogg",
+      "archive_member": "train_audio/wlwwar/XC648420.ogg",
+      "normalized_author": "irish wildlife sounds",
+      "sha256": "f21130ca5590a1a938e47db26fe01972a02b441a7ffdf9f7ce0aab6e83668904",
+      "bytes": 281085
+    },
+    {
+      "filename": "XC183029.ogg",
+      "archive_member": "train_audio/wlwwar/XC183029.ogg",
+      "normalized_author": "sonnenburg",
+      "sha256": "37b63c35c7072822e4693d487a35c4079e124acf134a35e8b429c9cb22625083",
+      "bytes": 57003
+    },
+    {
+      "filename": "XC414445.ogg",
+      "archive_member": "train_audio/wlwwar/XC414445.ogg",
+      "normalized_author": "pascal christe",
+      "sha256": "857d35482b64b30e0adcc9116bff015a585707729e7c8a2ae52d92f24a20fc1b",
+      "bytes": 39729
+    },
+    {
+      "filename": "XC377044.ogg",
+      "archive_member": "train_audio/wlwwar/XC377044.ogg",
+      "normalized_author": "brickegickel",
+      "sha256": "8a7c781febb54a41bc0707e22a5c5aa68631d162c138a42ea62068a03ef83cae",
+      "bytes": 257873
+    },
+    {
+      "filename": "XC364924.ogg",
+      "archive_member": "train_audio/wlwwar/XC364924.ogg",
+      "normalized_author": "gabriel leite",
+      "sha256": "049331d57107ecce1d2c99fa9296a9bfbc1c2867e4f2252b4b4f10542804480c",
+      "bytes": 275976
+    },
+    {
+      "filename": "XC130942.ogg",
+      "archive_member": "train_audio/wlwwar/XC130942.ogg",
+      "normalized_author": "volker arnold",
+      "sha256": "ffd5e25b649d49691b963458c05a5369fd843d491ecacf9f6e271437a1923253",
+      "bytes": 476802
+    },
+    {
+      "filename": "XC651887.ogg",
+      "archive_member": "train_audio/thrnig1/XC651887.ogg",
+      "normalized_author": "marju varblane",
+      "sha256": "b75be832695a39b14359ffa9708f3c2a12e138c04a69620e2c458274fb68010f",
+      "bytes": 770285
+    },
+    {
+      "filename": "XC132295.ogg",
+      "archive_member": "train_audio/thrnig1/XC132295.ogg",
+      "normalized_author": "albert lastukhin",
+      "sha256": "fe44159679327d99e413e35f521d25df65613f1192424dcc86bb3b8970c57318",
+      "bytes": 553447
+    },
+    {
+      "filename": "XC319070.ogg",
+      "archive_member": "train_audio/thrnig1/XC319070.ogg",
+      "normalized_author": "eetu paljakka",
+      "sha256": "3858f65ccebc3fa948d4570a684ae39a900346bd33af5d5df6e474104ce8dfa1",
+      "bytes": 405444
+    },
+    {
+      "filename": "XC415294.ogg",
+      "archive_member": "train_audio/thrnig1/XC415294.ogg",
+      "normalized_author": "romuald mikusek",
+      "sha256": "4a1ce8b389a2cd1f693d24373b5ac0ac51e29fdbc020dd0a3e937edca4498bd6",
+      "bytes": 1587128
+    },
+    {
+      "filename": "XC131153.ogg",
+      "archive_member": "train_audio/thrnig1/XC131153.ogg",
+      "normalized_author": "jarek matusiak",
+      "sha256": "b93773af7b82bff1b981bf48d2c939a9b065d74c0c71ad2c1e4407040f23953d",
+      "bytes": 876034
+    },
+    {
+      "filename": "XC465630.ogg",
+      "archive_member": "train_audio/thrnig1/XC465630.ogg",
+      "normalized_author": "charles farrell",
+      "sha256": "effa0372616e2eb013b6ab4eff6c5a5dda05774230b52242cf77be950edf9e0d",
+      "bytes": 1221948
+    },
+    {
+      "filename": "XC560187.ogg",
+      "archive_member": "train_audio/thrnig1/XC560187.ogg",
+      "normalized_author": "niels krabbe",
+      "sha256": "89d498b26064e230921c5bdc95bca4ac2563a49ca53c781a88c9769f34e1b6ec",
+      "bytes": 2098750
+    },
+    {
+      "filename": "XC287206.ogg",
+      "archive_member": "train_audio/thrnig1/XC287206.ogg",
+      "normalized_author": "joe klaiber",
+      "sha256": "ec07065c50c09aefae7b5e3f033f03607c4af9d96dcca57e396333ff0c89b812",
+      "bytes": 429849
+    },
+    {
+      "filename": "XC551498.ogg",
+      "archive_member": "train_audio/thrnig1/XC551498.ogg",
+      "normalized_author": "krzysztof jankowski",
+      "sha256": "1874f1ab213e2289c020411c7a7881cf1fcf63f738672a610b1f1c6af5ef4cf1",
+      "bytes": 208773
+    },
+    {
+      "filename": "XC575399.ogg",
+      "archive_member": "train_audio/thrnig1/XC575399.ogg",
+      "normalized_author": "stanislas wroza",
+      "sha256": "5aa37d12955b6370c4a2cb865d76e03337e7fc3b48723c73fd32d067b46468e5",
+      "bytes": 361961
+    },
+    {
+      "filename": "XC594516.ogg",
+      "archive_member": "train_audio/comsan/XC594516.ogg",
+      "normalized_author": "nelson concei\u00e7\u00e3o",
+      "sha256": "4c2c5a6a6040e55350f5481fe3c574eb1637a82da5ae7fd36214818d8b3b2ac2",
+      "bytes": 187871
+    },
+    {
+      "filename": "XC662508.ogg",
+      "archive_member": "train_audio/comsan/XC662508.ogg",
+      "normalized_author": "alan dalton",
+      "sha256": "b7bf4f0ee381deee1c97336bb1b99068accdde4abf6a374abdfb8a4096a8d533",
+      "bytes": 523495
+    },
+    {
+      "filename": "XC739176.ogg",
+      "archive_member": "train_audio/comsan/XC739176.ogg",
+      "normalized_author": "jose ignacio molina",
+      "sha256": "8774371340646f7e25dcc7a5fc596432549c137e56a5596e87b7220bca0dff3c",
+      "bytes": 277268
+    },
+    {
+      "filename": "XC666163.ogg",
+      "archive_member": "train_audio/comsan/XC666163.ogg",
+      "normalized_author": "sean morris",
+      "sha256": "f42d304c22ca0c47628501bd003b85d579003f6955a36c5b34633ca7bc9e0767",
+      "bytes": 105586
+    },
+    {
+      "filename": "XC674243.ogg",
+      "archive_member": "train_audio/comsan/XC674243.ogg",
+      "normalized_author": "georg amann",
+      "sha256": "56ae61e53c3c820c007e7ab71c393a1c52d119f9382a2b6753be158c44833a60",
+      "bytes": 278974
+    },
+    {
+      "filename": "XC622858.ogg",
+      "archive_member": "train_audio/comsan/XC622858.ogg",
+      "normalized_author": "grzegorz lorek",
+      "sha256": "d4255f01575313e53a30752313ff14d6a883b52d63338f4d25b9a5a9412796dc",
+      "bytes": 95589
+    },
+    {
+      "filename": "XC646093.ogg",
+      "archive_member": "train_audio/comsan/XC646093.ogg",
+      "normalized_author": "robert thorpe",
+      "sha256": "10b7071923186ec6bc0e29002ca04d512472b43d89f1bc989eecf21a6604a005",
+      "bytes": 160633
+    },
+    {
+      "filename": "XC738816.ogg",
+      "archive_member": "train_audio/comsan/XC738816.ogg",
+      "normalized_author": "birdingalbufera",
+      "sha256": "c58378711e7e6ae473c42d0d3c602941ac230b0065831aa88f2bf36a87f7a5e0",
+      "bytes": 275506
+    },
+    {
+      "filename": "XC644274.ogg",
+      "archive_member": "train_audio/comsan/XC644274.ogg",
+      "normalized_author": "ricardo hevia",
+      "sha256": "7c84d94d82f6723d58ffc19de1cd9eb52fd17ffc291c43c3cd152b29845684a9",
+      "bytes": 192756
+    },
+    {
+      "filename": "XC477776.ogg",
+      "archive_member": "train_audio/comsan/XC477776.ogg",
+      "normalized_author": "jens loose",
+      "sha256": "fc313f0bbbc015efbe74e1abca20f2801cb89126f7c3383ccbb81dac70fa4cd2",
+      "bytes": 132921
+    },
+    {
+      "filename": "XC622410.ogg",
+      "archive_member": "train_audio/combuz1/XC622410.ogg",
+      "normalized_author": "paulo alves",
+      "sha256": "1753f0401df21f28df2a572c7c58fffbebc7b74d407f096fb9014b94d956958f",
+      "bytes": 49995
+    },
+    {
+      "filename": "XC263048.ogg",
+      "archive_member": "train_audio/combuz1/XC263048.ogg",
+      "normalized_author": "beatrix saadi-varchmin",
+      "sha256": "4d7e1a2b0f257a6a562a9f46971534af8a43fd1073ca0887ac6f1c0ce46c549f",
+      "bytes": 751521
+    },
+    {
+      "filename": "XC301895.ogg",
+      "archive_member": "train_audio/combuz1/XC301895.ogg",
+      "normalized_author": "jordi calvet",
+      "sha256": "1ac1cd1e5bc51ac613cbb98c6c5c2527aa64ba9d5128ceb2936ab8d25e3f8c37",
+      "bytes": 173992
+    },
+    {
+      "filename": "XC583384.ogg",
+      "archive_member": "train_audio/combuz1/XC583384.ogg",
+      "normalized_author": "mr mark shorten",
+      "sha256": "5bd93ce7b59be5aa7a6fb9fe2115845f97149de19d755cf7104e7e425d35f984",
+      "bytes": 412042
+    },
+    {
+      "filename": "XC669937.ogg",
+      "archive_member": "train_audio/combuz1/XC669937.ogg",
+      "normalized_author": "ireneusz oleksik",
+      "sha256": "ade45e45fb367e2f0fd1ee3489015bce88a5c08abbffc369bc33489a31fd01fd",
+      "bytes": 56879
+    },
+    {
+      "filename": "XC337672.ogg",
+      "archive_member": "train_audio/combuz1/XC337672.ogg",
+      "normalized_author": "szymon p\u0142awecki",
+      "sha256": "335e017be28889b736b4906dd90ccb306574633166b0bd5b57e16fd07cfda7a0",
+      "bytes": 73256
+    },
+    {
+      "filename": "XC453947.ogg",
+      "archive_member": "train_audio/combuz1/XC453947.ogg",
+      "normalized_author": "jorge leit\u00e3o",
+      "sha256": "e0285bfa2590a7e8a6553ca4ef4035ce94104758b17ec29f8cfa48acd24d8aef",
+      "bytes": 160214
+    },
+    {
+      "filename": "XC335909.ogg",
+      "archive_member": "train_audio/combuz1/XC335909.ogg",
+      "normalized_author": "dimitri",
+      "sha256": "37264c62fa48e5bf839fa82950fd19d69746132fbecc00d6b8b504e858233a37",
+      "bytes": 747411
+    },
+    {
+      "filename": "XC405092.ogg",
+      "archive_member": "train_audio/combuz1/XC405092.ogg",
+      "normalized_author": "huw lloyd",
+      "sha256": "b3cf5600943557fad86db3f5dcf3a75133ab50248550731cdc380b4694fc4128",
+      "bytes": 63467
+    },
+    {
+      "filename": "XC678169.ogg",
+      "archive_member": "train_audio/combuz1/XC678169.ogg",
+      "normalized_author": "jack berteau",
+      "sha256": "4c80c02fc647ced2a29acdcea35aa4243b9ff93c74271641d5a7dbc5a2aba93a",
+      "bytes": 1409358
+    },
+    {
+      "filename": "XC636527.ogg",
+      "archive_member": "train_audio/barswa/XC636527.ogg",
+      "normalized_author": "thomas ryder payne",
+      "sha256": "3f513a6d1de918f2f532618bfece92cfbad616022ca89ee443439e3ff1b5f024",
+      "bytes": 677405
+    },
+    {
+      "filename": "XC690752.ogg",
+      "archive_member": "train_audio/barswa/XC690752.ogg",
+      "normalized_author": "wim jacobs",
+      "sha256": "c0147e7289e74ff8c880b41699386d041d06c5b2265c499199cf36113164fb10",
+      "bytes": 77121
+    },
+    {
+      "filename": "XC318261.ogg",
+      "archive_member": "train_audio/barswa/XC318261.ogg",
+      "normalized_author": "ashley fisher",
+      "sha256": "3f0454d3b392cbcb7668e0f70144b3a22a7c7962b472e26570d0a1fb6feddd57",
+      "bytes": 575675
+    },
+    {
+      "filename": "XC361817.ogg",
+      "archive_member": "train_audio/barswa/XC361817.ogg",
+      "normalized_author": "jos\u00e9 carlos sires",
+      "sha256": "6fe72a9867fa10f339cfaf1d4686aa2a164d5c991bfccf5b5a3db34a8affd20a",
+      "bytes": 164005
+    },
+    {
+      "filename": "XC665636.ogg",
+      "archive_member": "train_audio/barswa/XC665636.ogg",
+      "normalized_author": "hannu varkki",
+      "sha256": "155092f1ad07d18e96890e974b872f609b10de3ddbc99f6124fc750c8abbc77d",
+      "bytes": 391795
+    },
+    {
+      "filename": "XC598594.ogg",
+      "archive_member": "train_audio/barswa/XC598594.ogg",
+      "normalized_author": "manuel grosselet",
+      "sha256": "832a57457d2d70bbb1ed39b8923c8d8d4d33ebc5839c349cc2a420323ea94d43",
+      "bytes": 288317
+    },
+    {
+      "filename": "XC459354.ogg",
+      "archive_member": "train_audio/barswa/XC459354.ogg",
+      "normalized_author": "esperanza poveda",
+      "sha256": "9aba33c8c99be81d0167c84a7d8b11fe6f91afbbfbd03a59a7bed14f80279204",
+      "bytes": 229235
+    },
+    {
+      "filename": "XC635917.ogg",
+      "archive_member": "train_audio/barswa/XC635917.ogg",
+      "normalized_author": "tanguy lo\u00efs",
+      "sha256": "111bba917a6963de41cc7f0e08543d41033e21458c23f803d4948627d119279e",
+      "bytes": 231533
+    },
+    {
+      "filename": "XC560510.ogg",
+      "archive_member": "train_audio/barswa/XC560510.ogg",
+      "normalized_author": "anon torimi",
+      "sha256": "3e63d94d35845209b10ea6b4b046899873420e8e5d4a18779d2c9020a27b3050",
+      "bytes": 203107
+    },
+    {
+      "filename": "XC337180.ogg",
+      "archive_member": "train_audio/barswa/XC337180.ogg",
+      "normalized_author": "mike dooher",
+      "sha256": "9d3ad423ac4a5bd2e9cd174d13e800b44270d911aee2d45450e5b03b132ba8af",
+      "bytes": 176224
+    },
+    {
+      "filename": "XC675508.ogg",
+      "archive_member": "train_audio/eaywag1/XC675508.ogg",
+      "normalized_author": "alexander hellquist",
+      "sha256": "a5df87ef5faecfbc5c41505496567b6dbb8377cb3f98923374642b87f4d68b90",
+      "bytes": 55609
+    },
+    {
+      "filename": "XC731030.ogg",
+      "archive_member": "train_audio/eaywag1/XC731030.ogg",
+      "normalized_author": "lars edenius",
+      "sha256": "3a18e1bc438cb32e6a4786f0fb0e221f22b9e64776a67d7aed1e6085d268f408",
+      "bytes": 335196
+    },
+    {
+      "filename": "XC467878.ogg",
+      "archive_member": "train_audio/eaywag1/XC467878.ogg",
+      "normalized_author": "bram vogels",
+      "sha256": "de5ba8c53b4a714a08318d6540045ec07d0a1c2c0ab6a7e2ca385232ab87ead8",
+      "bytes": 53209
+    },
+    {
+      "filename": "XC208705.ogg",
+      "archive_member": "train_audio/eaywag1/XC208705.ogg",
+      "normalized_author": "mikael litsg\u00e5rd",
+      "sha256": "022e2be733942832893cfc72fee73267b6c6bdd8ea9789ac630718930ba2487d",
+      "bytes": 577510
+    },
+    {
+      "filename": "XC670482.ogg",
+      "archive_member": "train_audio/eaywag1/XC670482.ogg",
+      "normalized_author": "domagoj tomi\u010di\u0107",
+      "sha256": "fdb128d645847b93f067c642c1b6626785e1a98a23784de3bea0b3b16e3ee39d",
+      "bytes": 52250
+    },
+    {
+      "filename": "XC602792.ogg",
+      "archive_member": "train_audio/eaywag1/XC602792.ogg",
+      "normalized_author": "alain malengreau",
+      "sha256": "75b4ff0b77957437c3d867212bc24903f84585f1ecb9d38ec9315ffdc7e9ba8b",
+      "bytes": 52079
+    },
+    {
+      "filename": "XC639777.ogg",
+      "archive_member": "train_audio/eaywag1/XC639777.ogg",
+      "normalized_author": "jaroslav zeman",
+      "sha256": "8d2951a8e113a39121f721032a69c5bff7e6c58e43780cd07cc92ff18e7c3f00",
+      "bytes": 136531
+    },
+    {
+      "filename": "XC656825.ogg",
+      "archive_member": "train_audio/eaywag1/XC656825.ogg",
+      "normalized_author": "micha luhn",
+      "sha256": "8a1a251c39c8b34e76aa3f8a9ec25b4783cfc0f23851d19a52f32eea41fb9503",
+      "bytes": 853914
+    },
+    {
+      "filename": "XC417163.ogg",
+      "archive_member": "train_audio/eaywag1/XC417163.ogg",
+      "normalized_author": "ruslan mazuryk",
+      "sha256": "8388ae590e1ec667fbab08c7459e5e99d4e5d16b008b0127b5b7bcf8c7a1077a",
+      "bytes": 690683
+    },
+    {
+      "filename": "XC149678.ogg",
+      "archive_member": "train_audio/eaywag1/XC149678.ogg",
+      "normalized_author": "jonas grahn",
+      "sha256": "2162660adba6a8b2e77dfe09984e697ee3551a92fb73eba592a3c2532a35a534",
+      "bytes": 177365
+    },
+    {
+      "filename": "XC635332.ogg",
+      "archive_member": "train_audio/woosan/XC635332.ogg",
+      "normalized_author": "jo\u00e3o tom\u00e1s",
+      "sha256": "1b005448ebd03c87ac7b368e80f1f371bb3f8dc4e591fcd51ab96d70dbc6369e",
+      "bytes": 158540
+    },
+    {
+      "filename": "XC699303.ogg",
+      "archive_member": "train_audio/woosan/XC699303.ogg",
+      "normalized_author": "martin grienenberger",
+      "sha256": "d742b8daf72342b76f0ca0f206667787a3490614c6bbb7a1819b7bd292cdf225",
+      "bytes": 267605
+    },
+    {
+      "filename": "XC557396.ogg",
+      "archive_member": "train_audio/woosan/XC557396.ogg",
+      "normalized_author": "eric roualet",
+      "sha256": "b032da226da7090335fe8e0183f02e2db650db64f49dbce531ceaf4886438720",
+      "bytes": 46305
+    },
+    {
+      "filename": "XC530492.ogg",
+      "archive_member": "train_audio/woosan/XC530492.ogg",
+      "normalized_author": "niels van doninck",
+      "sha256": "65765592486f8327973729fe33f3e9a76d889f3785d2b65ca31473a1a4d23365",
+      "bytes": 80833
+    },
+    {
+      "filename": "XC478806.ogg",
+      "archive_member": "train_audio/woosan/XC478806.ogg",
+      "normalized_author": "peter stronach",
+      "sha256": "a5017c8161ed33cf44fd5c0ee15b01b6b5ff13fdfa54b80daab4041eddc81359",
+      "bytes": 178700
+    },
+    {
+      "filename": "XC721326.ogg",
+      "archive_member": "train_audio/woosan/XC721326.ogg",
+      "normalized_author": "ton bot",
+      "sha256": "6a58e0cdab5b3e4d4daba0ab23c70fe4be7a42571bb989832578feef36ad803a",
+      "bytes": 50486
+    },
+    {
+      "filename": "XC344910.ogg",
+      "archive_member": "train_audio/woosan/XC344910.ogg",
+      "normalized_author": "albert lastukhin & yuri glushchenko",
+      "sha256": "8c125893758d27125cecc8e68a07c6dbb74600604a182c09cbaa593a68065367",
+      "bytes": 307885
+    },
+    {
+      "filename": "XC157571.ogg",
+      "archive_member": "train_audio/woosan/XC157571.ogg",
+      "normalized_author": "elias a. ryberg",
+      "sha256": "1822cac89e1cf23dbd5797ccf88aa683742cf335fd1271065963ad1854d4b1b0",
+      "bytes": 279786
+    },
+    {
+      "filename": "XC544803.ogg",
+      "archive_member": "train_audio/woosan/XC544803.ogg",
+      "normalized_author": "sergi",
+      "sha256": "600b791a8f7e6022e6c77602835d7da2268b8c9f34f86c2449a4b908eb75107e",
+      "bytes": 66315
+    },
+    {
+      "filename": "XC661532.ogg",
+      "archive_member": "train_audio/woosan/XC661532.ogg",
+      "normalized_author": "uku paal",
+      "sha256": "8f3025a4989df3a37df9a36c119b03fd4643d603e56fe73a1aa0477b0e8739a0",
+      "bytes": 238426
+    },
+    {
+      "filename": "XC108366.ogg",
+      "archive_member": "train_audio/hoopoe/XC108366.ogg",
+      "normalized_author": "alexander kurthy",
+      "sha256": "9ae8029b6f2812edddc24e993e80f57965cfba839f8ba0f7c8c5ad8f8c14a16d",
+      "bytes": 224896
+    },
+    {
+      "filename": "XC208153.ogg",
+      "archive_member": "train_audio/hoopoe/XC208153.ogg",
+      "normalized_author": "szymon beuch",
+      "sha256": "5fb08557ac3532facad25861a1d65caf2f223c873eafabbb51beb74fe386bfc0",
+      "bytes": 252964
+    },
+    {
+      "filename": "XC631304.ogg",
+      "archive_member": "train_audio/hoopoe/XC631304.ogg",
+      "normalized_author": "carlesguinart",
+      "sha256": "64e3613055e018fc234e972ba30cb3195f314e8dfde10af98c772bc0df0195a9",
+      "bytes": 127244
+    },
+    {
+      "filename": "XC573209.ogg",
+      "archive_member": "train_audio/hoopoe/XC573209.ogg",
+      "normalized_author": "sreekumar chirukandoth",
+      "sha256": "8b1160f582a3195363c131df64208bbf66b7035a4560f24ec3e2c10ca2a76cc0",
+      "bytes": 228103
+    },
+    {
+      "filename": "XC157534.ogg",
+      "archive_member": "train_audio/hoopoe/XC157534.ogg",
+      "normalized_author": "selvino",
+      "sha256": "fc8a5b45f0fb1b9773c5dba7044bfcc9db9cb566a68c5010d189730aeeb38ef7",
+      "bytes": 120400
+    },
+    {
+      "filename": "XC561578.ogg",
+      "archive_member": "train_audio/hoopoe/XC561578.ogg",
+      "normalized_author": "jose a. neila ballesteros",
+      "sha256": "ce03e54231e6522e565cad5eadf1777e9e2b00f3f96dd8d64b1353c0c4d55cda",
+      "bytes": 478494
+    },
+    {
+      "filename": "XC431407.ogg",
+      "archive_member": "train_audio/hoopoe/XC431407.ogg",
+      "normalized_author": "twan mols",
+      "sha256": "0d38197349ead116a94f41538f69063971353ac38403c7837da6217d416ee98a",
+      "bytes": 160715
+    },
+    {
+      "filename": "XC689714.ogg",
+      "archive_member": "train_audio/hoopoe/XC689714.ogg",
+      "normalized_author": "david darrell-lambert",
+      "sha256": "585a9178c0f0a68a89df96906ecd2d68fc25bb7f2993c0be248e4fecc41bdb63",
+      "bytes": 50674
+    },
+    {
+      "filename": "XC472506.ogg",
+      "archive_member": "train_audio/hoopoe/XC472506.ogg",
+      "normalized_author": "alain verneau",
+      "sha256": "7b242da6b848060c16c38dd8b36d57bf3b39d4053aa0e90503cd9dc65a16c159",
+      "bytes": 104619
+    },
+    {
+      "filename": "XC633570.ogg",
+      "archive_member": "train_audio/hoopoe/XC633570.ogg",
+      "normalized_author": "sidney m",
+      "sha256": "6973c7359c41a1de077521cde5463505057f76f8969cbbd91e331d4f8d0b86c8",
+      "bytes": 48944
+    },
+    {
+      "filename": "XC581664.ogg",
+      "archive_member": "train_audio/cohmar1/XC581664.ogg",
+      "normalized_author": "michael john o mahony",
+      "sha256": "e7ec0c41adc53d922c8fd8cdff116362c07c71e14c0927a866d26486a78e2786",
+      "bytes": 555773
+    },
+    {
+      "filename": "XC191055.ogg",
+      "archive_member": "train_audio/cohmar1/XC191055.ogg",
+      "normalized_author": "l\u00fcthi thomas",
+      "sha256": "f4553771b2f876e034f5e1ac39ee5c45ea36491ee4d2d6b6630cb3d303e92a3b",
+      "bytes": 676396
+    },
+    {
+      "filename": "XC748717.ogg",
+      "archive_member": "train_audio/cohmar1/XC748717.ogg",
+      "normalized_author": "johannes buhl",
+      "sha256": "b05b9eb78d7f01548dae0cc774b59154fbaa07468276908a1891408cbdb74fc5",
+      "bytes": 53171
+    },
+    {
+      "filename": "XC373350.ogg",
+      "archive_member": "train_audio/cohmar1/XC373350.ogg",
+      "normalized_author": "roby",
+      "sha256": "adc06b0bcdc96196926a2a2368ed0b2edc98d82c3d6de1f04debd069a03cc14e",
+      "bytes": 45355
+    },
+    {
+      "filename": "XC586515.ogg",
+      "archive_member": "train_audio/cohmar1/XC586515.ogg",
+      "normalized_author": "le roy renaud",
+      "sha256": "4c018f412d0e0bf9a6d04dc19b5d0c2436d400e6155426295d9d64abbfd52682",
+      "bytes": 63122
+    },
+    {
+      "filename": "XC484876.ogg",
+      "archive_member": "train_audio/cohmar1/XC484876.ogg",
+      "normalized_author": "andrew harrop",
+      "sha256": "ab831f981aeda0f54ea7e22c90263baf0ee6709e974a769b58de64616fd34b71",
+      "bytes": 89682
+    },
+    {
+      "filename": "XC742522.ogg",
+      "archive_member": "train_audio/cohmar1/XC742522.ogg",
+      "normalized_author": "manuel tacke",
+      "sha256": "6404963a5439e3ec2fe6cdc0ccaafa4ab08f74f96d5d1f8417140d6bd02b5c8c",
+      "bytes": 189726
+    },
+    {
+      "filename": "XC425002.ogg",
+      "archive_member": "train_audio/cohmar1/XC425002.ogg",
+      "normalized_author": "nick talbot",
+      "sha256": "56276565459f17f1bb958a75963a21d65d6fc72dc13e184f750b4d17a4ba1c9d",
+      "bytes": 160249
+    },
+    {
+      "filename": "XC654121.ogg",
+      "archive_member": "train_audio/cohmar1/XC654121.ogg",
+      "normalized_author": "sven kransel",
+      "sha256": "097dd4ca6d1a0c55b47ba9006897b376f631d7edfb558a6f80043c37721da375",
+      "bytes": 229989
+    },
+    {
+      "filename": "XC722476.ogg",
+      "archive_member": "train_audio/cohmar1/XC722476.ogg",
+      "normalized_author": "javier garc\u00eda s\u00e1ez",
+      "sha256": "305e5ffc20a87f572f8d0a2293907acfd9c7b5eeca0053819752b134d1abad4a",
+      "bytes": 677846
+    },
+    {
+      "filename": "XC116937.ogg",
+      "archive_member": "train_audio/eubeat1/XC116937.ogg",
+      "normalized_author": "krzysztof deoniziak",
+      "sha256": "f5be8f503ec1d134e07432a9c30624053e86f19fe3be6d533b04d06a197c330e",
+      "bytes": 82478
+    },
+    {
+      "filename": "XC697791.ogg",
+      "archive_member": "train_audio/eubeat1/XC697791.ogg",
+      "normalized_author": "olivier swift",
+      "sha256": "35986da5a336a91b08d69271266288d7357508b20e038f17909691cd74b1fc1d",
+      "bytes": 571200
+    },
+    {
+      "filename": "XC209554.ogg",
+      "archive_member": "train_audio/eubeat1/XC209554.ogg",
+      "normalized_author": "albert lastukhin & sergei karpeev",
+      "sha256": "351b84fa6b877a99a79d33e7186b2f41aa23442c5e9d6d1ada7c6dfa82ae794c",
+      "bytes": 96455
+    },
+    {
+      "filename": "XC555145.ogg",
+      "archive_member": "train_audio/eubeat1/XC555145.ogg",
+      "normalized_author": "gerard olivier",
+      "sha256": "8593c21d9bbda5e90e1d8b8b2d9145bb4779fee6395f5f28fc2bf3e94aa9e3a8",
+      "bytes": 561889
+    },
+    {
+      "filename": "XC253564.ogg",
+      "archive_member": "train_audio/eubeat1/XC253564.ogg",
+      "normalized_author": "carlos w.",
+      "sha256": "d30b4bae8757fc9b4af48b1c3ee470a7b3032aaf37a737eb733cec79b948a315",
+      "bytes": 72031
+    },
+    {
+      "filename": "XC578649.ogg",
+      "archive_member": "train_audio/eubeat1/XC578649.ogg",
+      "normalized_author": "eduardo realinho",
+      "sha256": "c54057903bf4683724a1324c3d1a664900231926da59d9123e26eaef35db2627",
+      "bytes": 296078
+    },
+    {
+      "filename": "XC382444.ogg",
+      "archive_member": "train_audio/eubeat1/XC382444.ogg",
+      "normalized_author": "frank roos",
+      "sha256": "e4301bb0c762e9264c9602180165af7d3c12c8c1582d22d17f212e61170c6abd",
+      "bytes": 46907
+    },
+    {
+      "filename": "XC320137.ogg",
+      "archive_member": "train_audio/eubeat1/XC320137.ogg",
+      "normalized_author": "arne thelin",
+      "sha256": "ee555cd5185eebd12b32777bf131a05a68e8d0f310d03218b1e1386335a2eeb4",
+      "bytes": 173652
+    },
+    {
+      "filename": "XC578317.ogg",
+      "archive_member": "train_audio/eubeat1/XC578317.ogg",
+      "normalized_author": "aj sep\u00falveda",
+      "sha256": "8b4ad67dc536234e6322cb1bf9996d68a8cc0b3826b6a52bb0a9e276015115fe",
+      "bytes": 62686
+    },
+    {
+      "filename": "XC198146.ogg",
+      "archive_member": "train_audio/eubeat1/XC198146.ogg",
+      "normalized_author": "rob van bemmelen",
+      "sha256": "1f947f48782e656f401d87eb5052519c763a6446047d80d9de9f2b357609887b",
+      "bytes": 346415
+    },
+    {
+      "filename": "XC562493.ogg",
+      "archive_member": "train_audio/litegr/XC562493.ogg",
+      "normalized_author": "mike douglas",
+      "sha256": "243141da4442dd29d529ae0b120f50911a16460f91ba79e68eb78afc1fa58929",
+      "bytes": 45526
+    },
+    {
+      "filename": "XC638193.ogg",
+      "archive_member": "train_audio/litegr/XC638193.ogg",
+      "normalized_author": "andrew mccafferty",
+      "sha256": "ebea5e0ac5e362b92b71dc181b297c27d500b58aa4cdeff5e99387c5ce1a259c",
+      "bytes": 59870
+    },
+    {
+      "filename": "XC636767.ogg",
+      "archive_member": "train_audio/litegr/XC636767.ogg",
+      "normalized_author": "dan lombard",
+      "sha256": "7bc109e271114214feef9b08be1af244541eb7b28342aa41a504caa2ce41ad9d",
+      "bytes": 80246
+    },
+    {
+      "filename": "XC581128.ogg",
+      "archive_member": "train_audio/litegr/XC581128.ogg",
+      "normalized_author": "fr\u00e9d\u00e9ric cazaban",
+      "sha256": "32cb7a1676a7b99576ed18feb4985ae029e7af0d44416226f0bb5b2f04b1c24b",
+      "bytes": 31751
+    },
+    {
+      "filename": "XC697839.ogg",
+      "archive_member": "train_audio/litegr/XC697839.ogg",
+      "normalized_author": "ken behrens",
+      "sha256": "c57aeb4ef1e8ad151aa8cee15380f2a509f4f9bedc46b0cb540038c1e58b07f4",
+      "bytes": 43313
+    },
+    {
+      "filename": "XC706847.ogg",
+      "archive_member": "train_audio/litegr/XC706847.ogg",
+      "normalized_author": "llu\u00eds brotons",
+      "sha256": "14d604834fcd0d69c0e8b45ca2fc738a8dc7b323decc974f98668945671f5c88",
+      "bytes": 77032
+    },
+    {
+      "filename": "XC574140.ogg",
+      "archive_member": "train_audio/litegr/XC574140.ogg",
+      "normalized_author": "samuel levy",
+      "sha256": "d680e3510d35cda1b4fa94a9b2ca15db3ba53b400cf60160efbde4911cb9394b",
+      "bytes": 41751
+    },
+    {
+      "filename": "XC688770.ogg",
+      "archive_member": "train_audio/litegr/XC688770.ogg",
+      "normalized_author": "c pal",
+      "sha256": "684da36756718198a8f63e27a01bb67e01fa571aea2a30d5c8bbd3709a065589",
+      "bytes": 35128
+    },
+    {
+      "filename": "XC629839.ogg",
+      "archive_member": "train_audio/litegr/XC629839.ogg",
+      "normalized_author": "sunny tseng",
+      "sha256": "c0b23dfa588dcdefd8c039e70261b024144910daeb5a7db13d148b6196a11ddf",
+      "bytes": 107808
+    },
+    {
+      "filename": "XC481452.ogg",
+      "archive_member": "train_audio/litegr/XC481452.ogg",
+      "normalized_author": "aladdin",
+      "sha256": "ff331e647a54c9db133e78019728c979423116f77faf2e2ea2958b66866b44d7",
+      "bytes": 46447
+    },
+    {
+      "filename": "XC518943.ogg",
+      "archive_member": "train_audio/greegr/XC518943.ogg",
+      "normalized_author": "vincent pourchaire",
+      "sha256": "607549da98bbff6274186f804204964ece9bffde9b3d50d587ae2d6d499b246c",
+      "bytes": 82452
+    },
+    {
+      "filename": "XC147337.ogg",
+      "archive_member": "train_audio/greegr/XC147337.ogg",
+      "normalized_author": "paul marvin",
+      "sha256": "82602d86acb2152ec18c1125a530a4375a1b68dbc7f92a74e8c7d0420bce71ea",
+      "bytes": 86295
+    },
+    {
+      "filename": "XC609186.ogg",
+      "archive_member": "train_audio/greegr/XC609186.ogg",
+      "normalized_author": "guillermo treboux",
+      "sha256": "84947e00b27c60ed5bd0466627a567a591aaa99c81967cd8ead7f9698b77a63d",
+      "bytes": 126682
+    },
+    {
+      "filename": "XC580865.ogg",
+      "archive_member": "train_audio/greegr/XC580865.ogg",
+      "normalized_author": "javier ricardo salamanca-reyes",
+      "sha256": "b78a8eb15e83d66bae2b79108acaa185e25a2b526d3e30320e594edc80657c9e",
+      "bytes": 45748
+    },
+    {
+      "filename": "XC532749.ogg",
+      "archive_member": "train_audio/greegr/XC532749.ogg",
+      "normalized_author": "thomas g. graves",
+      "sha256": "50a2798091daabff4cb3fface5d56e2b94e65e24f06afe065e9132824ba0039b",
+      "bytes": 73017
+    },
+    {
+      "filename": "XC131650.ogg",
+      "archive_member": "train_audio/greegr/XC131650.ogg",
+      "normalized_author": "jonathon jongsma",
+      "sha256": "9c5d91440e43b490008de0e493a35aa5e2db76160478c7eb1e5bdb349b2e9032",
+      "bytes": 51044
+    },
+    {
+      "filename": "XC686664.ogg",
+      "archive_member": "train_audio/greegr/XC686664.ogg",
+      "normalized_author": "jayrson araujo de oliveira",
+      "sha256": "4d941a8a6225ffa3e9047de84cd6681941f18246b3710fc3a50cb26af738508b",
+      "bytes": 210063
+    },
+    {
+      "filename": "XC285219.ogg",
+      "archive_member": "train_audio/greegr/XC285219.ogg",
+      "normalized_author": "j\u00e9r\u00e9my simar",
+      "sha256": "c0c76d11d379b98c308383df2ff6b51a1df53c68250fdb7dd6844b100a9208ae",
+      "bytes": 101414
+    },
+    {
+      "filename": "XC338696.ogg",
+      "archive_member": "train_audio/greegr/XC338696.ogg",
+      "normalized_author": "bruno durand",
+      "sha256": "21a90b6ab888bdc47f959829eb8a32252b013803380e446b16d109f1627f5784",
+      "bytes": 54554
+    },
+    {
+      "filename": "XC705413.ogg",
+      "archive_member": "train_audio/greegr/XC705413.ogg",
+      "normalized_author": "paul driver",
+      "sha256": "e542417df41d24bb7ec5aa555fa94771c887f01125b33b5078d673d096d0f7e8",
+      "bytes": 450823
+    },
+    {
+      "filename": "XC309401.ogg",
+      "archive_member": "train_audio/blakit1/XC309401.ogg",
+      "normalized_author": "jerome fischer",
+      "sha256": "fc4d84a019671e71c5113d7cda254c67abf5a0dc41d1e3eb1639cfce976982d8",
+      "bytes": 628749
+    },
+    {
+      "filename": "XC129824.ogg",
+      "archive_member": "train_audio/blakit1/XC129824.ogg",
+      "normalized_author": "alexandre renaudier",
+      "sha256": "77d45c618f2870d52cadf9c870aba214545d555dbb34d65ef25581c068c71d9f",
+      "bytes": 176397
+    },
+    {
+      "filename": "XC745869.ogg",
+      "archive_member": "train_audio/blakit1/XC745869.ogg",
+      "normalized_author": "giuseppe speranza",
+      "sha256": "35111682f57b80ee9a42570b72a0e78798270d9b7c7c3ea861f09c639560dedd",
+      "bytes": 247695
+    },
+    {
+      "filename": "XC695515.ogg",
+      "archive_member": "train_audio/blakit1/XC695515.ogg",
+      "normalized_author": "gianluca congi",
+      "sha256": "37285ab73d74e1daebdd7ba145b6cf22c4a75afb5c8e035817021356b0df67e1",
+      "bytes": 289060
+    },
+    {
+      "filename": "XC323761.ogg",
+      "archive_member": "train_audio/blakit1/XC323761.ogg",
+      "normalized_author": "espen quinto-ashman",
+      "sha256": "59d53a2ef0b3e74246056adc1c63b31fc9731dc03ebdcca131393fd42276bc57",
+      "bytes": 108908
+    },
+    {
+      "filename": "XC414948.ogg",
+      "archive_member": "train_audio/blakit1/XC414948.ogg",
+      "normalized_author": "ross gallardy",
+      "sha256": "70acce4441cf4317163897ac88e01c6c7837004f1ae4f4cbf42a85a19523df64",
+      "bytes": 64161
+    },
+    {
+      "filename": "XC442940.ogg",
+      "archive_member": "train_audio/blakit1/XC442940.ogg",
+      "normalized_author": "jacqueline leigh",
+      "sha256": "5b51cbad818761ae65be6705f97964f353fd13610b7a8f08017c80a9b8e026ea",
+      "bytes": 604923
+    },
+    {
+      "filename": "XC442334.ogg",
+      "archive_member": "train_audio/blakit1/XC442334.ogg",
+      "normalized_author": "vivek puliyeri",
+      "sha256": "65bd0152aba106f17aeb5b7a3b12b2c354576a1b2b3a2153c6d3f3bf2ee4c914",
+      "bytes": 69859
+    },
+    {
+      "filename": "XC411133.ogg",
+      "archive_member": "train_audio/blakit1/XC411133.ogg",
+      "normalized_author": "thomas l\u00fcthi",
+      "sha256": "8543a81fd16346332b6a224075fbc774947107f3f70aea45f4eb56059523efc2",
+      "bytes": 139719
+    },
+    {
+      "filename": "XC572731.ogg",
+      "archive_member": "train_audio/blakit1/XC572731.ogg",
+      "normalized_author": "jacobo ramil millarengo",
+      "sha256": "7a6df6e925ab214200e06f520caf72486ba3d02daaf0381ff40dafd2932bbec5",
+      "bytes": 403118
+    },
+    {
+      "filename": "XC709786.ogg",
+      "archive_member": "train_audio/gargan/XC709786.ogg",
+      "normalized_author": "alessandro pavesi",
+      "sha256": "047ddfd623170be9c3adfe2cb112a2ed7951fb0ac24b827bf243bcb435ae543e",
+      "bytes": 69450
+    },
+    {
+      "filename": "XC644644.ogg",
+      "archive_member": "train_audio/gargan/XC644644.ogg",
+      "normalized_author": "audevard aur\u00e9lien",
+      "sha256": "196430ed047d8912ebf07c288e6d70849e3310b5f67b9b0cf51e2d95592c4239",
+      "bytes": 29984
+    },
+    {
+      "filename": "XC542666.ogg",
+      "archive_member": "train_audio/gargan/XC542666.ogg",
+      "normalized_author": "w. agster",
+      "sha256": "5ab3244c81331a42c8025b30cbcce70940f91755f7f2fc180d68e325a6edf205",
+      "bytes": 46311
+    },
+    {
+      "filename": "XC164818.ogg",
+      "archive_member": "train_audio/gargan/XC164818.ogg",
+      "normalized_author": "antero lindholm",
+      "sha256": "078e325151ea11c8d9a95d7c3d0091ab2e00d61549d8c55292535c8876d228ad",
+      "bytes": 328147
+    },
+    {
+      "filename": "XC466025.ogg",
+      "archive_member": "train_audio/gargan/XC466025.ogg",
+      "normalized_author": "mats rellmar",
+      "sha256": "2c84b620b827aa7d32122309b1da48559cdcce4e74225ce2ca4da53db7b08815",
+      "bytes": 219452
+    },
+    {
+      "filename": "XC711488.ogg",
+      "archive_member": "train_audio/gargan/XC711488.ogg",
+      "normalized_author": "elias engel",
+      "sha256": "33bf34eaa15009c283d9ac6ee7879410e81ac1ce979635d59c2db83922084bbb",
+      "bytes": 72937
+    },
+    {
+      "filename": "XC715150.ogg",
+      "archive_member": "train_audio/gargan/XC715150.ogg",
+      "normalized_author": "rapha\u00ebl bussi\u00e8re",
+      "sha256": "7bbb96b33b42fde22d6d14299e8819a5d06b0467843b239ca0f2b8c3f36a2c13",
+      "bytes": 95370
+    },
+    {
+      "filename": "XC630146.ogg",
+      "archive_member": "train_audio/gargan/XC630146.ogg",
+      "normalized_author": "albert subir\u00e0",
+      "sha256": "a4585245f186a41b4eb7e1287b3b585b03d6b61600611c16a13443353265ffac",
+      "bytes": 141765
+    },
+    {
+      "filename": "XC545714.ogg",
+      "archive_member": "train_audio/gargan/XC545714.ogg",
+      "normalized_author": "robbin van dijk",
+      "sha256": "fc144bce55bd14e3d1253b418007c568ed149cb483bab750697f27dc586cd8e4",
+      "bytes": 39785
+    },
+    {
+      "filename": "XC279683.ogg",
+      "archive_member": "train_audio/gargan/XC279683.ogg",
+      "normalized_author": "agostinho tom\u00e1s",
+      "sha256": "c7895b50f9fa489feafaa17e4af11656938de732c98d1085e5a65e42a0820c26",
+      "bytes": 825494
+    },
+    {
+      "filename": "XC499784.ogg",
+      "archive_member": "train_audio/egygoo/XC499784.ogg",
+      "normalized_author": "peter van vlaardingen",
+      "sha256": "6f70ec30bb8b1745678f633455d0212d40b930d984341f1a06c769219f0deb1e",
+      "bytes": 237190
+    },
+    {
+      "filename": "XC208157.ogg",
+      "archive_member": "train_audio/egygoo/XC208157.ogg",
+      "normalized_author": "jeremy hegge",
+      "sha256": "ff3462c239a3c28cc83f270d3dbe8d7c4ff21dbb4b400c26318c8aba9ede7000",
+      "bytes": 813561
+    },
+    {
+      "filename": "XC460321.ogg",
+      "archive_member": "train_audio/egygoo/XC460321.ogg",
+      "normalized_author": "jessica peruzzo",
+      "sha256": "3f74e248c85f656196f5f9a605636e1b2d3d77cdeaa8003afaa775b878138097",
+      "bytes": 131266
+    },
+    {
+      "filename": "XC715981.ogg",
+      "archive_member": "train_audio/egygoo/XC715981.ogg",
+      "normalized_author": "susanne kuijpers",
+      "sha256": "df16dcc70ae107feab20be458ed08e92e6a286fc2a709c8fc056554b22daae6b",
+      "bytes": 82825
+    },
+    {
+      "filename": "XC696985.ogg",
+      "archive_member": "train_audio/egygoo/XC696985.ogg",
+      "normalized_author": "manuelle fran\u00e7ois",
+      "sha256": "2e58dd4c8fc8f46aa71b41784faa87e68de4ea0a86caaef7a60b8e571afe3a8a",
+      "bytes": 100787
+    },
+    {
+      "filename": "XC348217.ogg",
+      "archive_member": "train_audio/egygoo/XC348217.ogg",
+      "normalized_author": "andrea simoncini",
+      "sha256": "93901b4358ae7e41bd9725d76ac2d1c1120622c5107d82c951003db5f7c42f5f",
+      "bytes": 159654
+    },
+    {
+      "filename": "XC342286.ogg",
+      "archive_member": "train_audio/egygoo/XC342286.ogg",
+      "normalized_author": "timo tschentscher",
+      "sha256": "5b9cc28a09e38a5b2e16006d07e6a4189e0fda2f84aa3d4ab49956b73c86b5ba",
+      "bytes": 134651
+    },
+    {
+      "filename": "XC692549.ogg",
+      "archive_member": "train_audio/egygoo/XC692549.ogg",
+      "normalized_author": "santiago caballero carrera",
+      "sha256": "9f3eef38d2472934f3c393f259e7267b6db643934e49b6cd148166848ecda574",
+      "bytes": 120964
+    },
+    {
+      "filename": "XC663455.ogg",
+      "archive_member": "train_audio/egygoo/XC663455.ogg",
+      "normalized_author": "frank pierik",
+      "sha256": "a743834b1cc51bfa48c4dda751417a335ab06fe7bf85e302071257e6d0bd27cd",
+      "bytes": 139093
+    },
+    {
+      "filename": "XC666058.ogg",
+      "archive_member": "train_audio/egygoo/XC666058.ogg",
+      "normalized_author": "david bissett",
+      "sha256": "1c491642dae0830e213edb1b5130a6740b5a0b72c589b990ae9de2d386aabb49",
+      "bytes": 1007333
+    },
+    {
+      "filename": "XC157743.ogg",
+      "archive_member": "train_audio/categr/XC157743.ogg",
+      "normalized_author": "rajgopal patil",
+      "sha256": "86f19a0fb491352d3732432acaea095ba6b68d7986a80ea04463bc08d0440392",
+      "bytes": 79907
+    },
+    {
+      "filename": "XC411144.ogg",
+      "archive_member": "train_audio/categr/XC411144.ogg",
+      "normalized_author": "manuel schweizer",
+      "sha256": "a1d4111e28a908ec52e355ebd8f480470c1e804eb69ce018a5e96e88c562375d",
+      "bytes": 44908
+    },
+    {
+      "filename": "XC113766.ogg",
+      "archive_member": "train_audio/categr/XC113766.ogg",
+      "normalized_author": "no\u00e9 eiterer",
+      "sha256": "0e513f0aa56b398362a2c13c2ab3f0979f6101247df75ab977e842618bd4894b",
+      "bytes": 18877
+    },
+    {
+      "filename": "XC26215.ogg",
+      "archive_member": "train_audio/categr/XC26215.ogg",
+      "normalized_author": "daniel lane",
+      "sha256": "2d0ac4857506135d7429a87eb893dc43dd63f2496ec9301176cee7f6585c74cc",
+      "bytes": 566776
+    },
+    {
+      "filename": "XC368935.ogg",
+      "archive_member": "train_audio/categr/XC368935.ogg",
+      "normalized_author": "cristian pinto",
+      "sha256": "c4f8c36f9f254e7a5f29fc0520616b35348b3d25adba6fe734584e5eab25af47",
+      "bytes": 13839
+    },
+    {
+      "filename": "XC131326.ogg",
+      "archive_member": "train_audio/categr/XC131326.ogg",
+      "normalized_author": "eric defonso",
+      "sha256": "b4491c2cdab4edadf83e2f9a693e4cc28a7f02697941a25a7d70986d0d2d569b",
+      "bytes": 691206
+    },
+    {
+      "filename": "XC45473.ogg",
+      "archive_member": "train_audio/categr/XC45473.ogg",
+      "normalized_author": "bernabe lopez-lanus",
+      "sha256": "f8aabb2f47a1d0833d1018345072f757d9a0f0a5bf536beec38057442cd88038",
+      "bytes": 59918
+    },
+    {
+      "filename": "XC610382.ogg",
+      "archive_member": "train_audio/categr/XC610382.ogg",
+      "normalized_author": "christian kerihuel",
+      "sha256": "b39d6c49db48fdf1208d12d8b6871da1ad87e8ec62296c2e9638e63f737cd878",
+      "bytes": 58304
+    },
+    {
+      "filename": "XC327832.ogg",
+      "archive_member": "train_audio/categr/XC327832.ogg",
+      "normalized_author": "francesco sottile",
+      "sha256": "09e2f1ba0c850ef98d3f3a164d2566372123f9c2255a733005794a6b95e69812",
+      "bytes": 646940
+    },
+    {
+      "filename": "XC129098.ogg",
+      "archive_member": "train_audio/categr/XC129098.ogg",
+      "normalized_author": "douglas meyer",
+      "sha256": "16ed95986db4064dc4b43e1fac9cbf2261c16c5f31a293a8233e5a6d3f5fba28",
+      "bytes": 271329
+    },
+    {
+      "filename": "XC703758.ogg",
+      "archive_member": "train_audio/grecor/XC703758.ogg",
+      "normalized_author": "geoff carey",
+      "sha256": "ff3b383a91d550a463521c80dac3c3c8422d48bba9d166bedc1911154b5b8c06",
+      "bytes": 948552
+    },
+    {
+      "filename": "XC386005.ogg",
+      "archive_member": "train_audio/grecor/XC386005.ogg",
+      "normalized_author": "afr",
+      "sha256": "0c7442fc6549fb1cd5c30fb35f6d9fe0d378cbb4fd7d4eabbf64cc42a7c2bfc3",
+      "bytes": 339061
+    },
+    {
+      "filename": "XC750728.ogg",
+      "archive_member": "train_audio/grecor/XC750728.ogg",
+      "normalized_author": "oliver fowler",
+      "sha256": "ee15758ff204d1b1202fc37e8a69e4915c49a500cb6fa92e3b0943bc6779eaae",
+      "bytes": 209808
+    },
+    {
+      "filename": "XC386235.ogg",
+      "archive_member": "train_audio/grecor/XC386235.ogg",
+      "normalized_author": "jonas buddemeier",
+      "sha256": "4c4188a2377b93a43c36adb0a53547b37711710b76ed73e9a3a25a72def6f6fa",
+      "bytes": 235274
+    },
+    {
+      "filename": "XC715841.ogg",
+      "archive_member": "train_audio/grecor/XC715841.ogg",
+      "normalized_author": "ray tsu \u8bf8\u4ec1",
+      "sha256": "5c2e17fc9fdaae6c98947a01ac35e0aefffc8c38bc3ae33f3c7b7ff1f4afed12",
+      "bytes": 1291421
+    },
+    {
+      "filename": "XC309573.ogg",
+      "archive_member": "train_audio/grecor/XC309573.ogg",
+      "normalized_author": "dmitry kulakov",
+      "sha256": "4b83c15bc21d29e7f7bb9f7a8cc0b090fdd71d9f0b68758d091af7a3a065a414",
+      "bytes": 232131
+    },
+    {
+      "filename": "XC316374.ogg",
+      "archive_member": "train_audio/grecor/XC316374.ogg",
+      "normalized_author": "jens kirkeby",
+      "sha256": "731a32ee68ffd988c7ffdb51847c87b898448c7c8690077d43a9bce7f807eedb",
+      "bytes": 1215042
+    },
+    {
+      "filename": "XC431885.ogg",
+      "archive_member": "train_audio/grecor/XC431885.ogg",
+      "normalized_author": "regina eidner",
+      "sha256": "92448f03b15ff4c4e3c2961a73d3685a3940e633147f8c57fc9f3cca370973d7",
+      "bytes": 370439
+    },
+    {
+      "filename": "XC122902.ogg",
+      "archive_member": "train_audio/grecor/XC122902.ogg",
+      "normalized_author": "vir joshi",
+      "sha256": "56284ec0e72944746abc7071cb833404c33d7c142b7119f7fe4b353588e1ce4c",
+      "bytes": 54763
+    },
+    {
+      "filename": "XC37544.ogg",
+      "archive_member": "train_audio/grecor/XC37544.ogg",
+      "normalized_author": "david farrow",
+      "sha256": "e965c9fcbd2ab23fe1e8f13ff73ea14bbff64789f212dfd8b7673a620546bb1c",
+      "bytes": 457713
+    },
+    {
+      "filename": "XC654366.ogg",
+      "archive_member": "train_audio/strher/XC654366.ogg",
+      "normalized_author": "dante buzzetti",
+      "sha256": "d901190be06b2999c9e1ac7517cf7f3413f63d3651571aa3d857d2ea948152e9",
+      "bytes": 50892
+    },
+    {
+      "filename": "XC257322.ogg",
+      "archive_member": "train_audio/strher/XC257322.ogg",
+      "normalized_author": "john v. moore",
+      "sha256": "d5cd2001201efca4f92132008d5e8bca0d28cb171f609d172e84df3df06f7980",
+      "bytes": 189517
+    },
+    {
+      "filename": "XC393274.ogg",
+      "archive_member": "train_audio/strher/XC393274.ogg",
+      "normalized_author": "nick komar",
+      "sha256": "e3806ea45979a4dd54951fc345a713e37186fac2698bfa2dce194b719143824d",
+      "bytes": 59038
+    },
+    {
+      "filename": "XC582181.ogg",
+      "archive_member": "train_audio/strher/XC582181.ogg",
+      "normalized_author": "ricardo gagliardi",
+      "sha256": "a2d6014651ecd2c9253db569112ade5f2bda8ef9b7ec284647ec21366045ebf6",
+      "bytes": 169017
+    },
+    {
+      "filename": "XC84961.ogg",
+      "archive_member": "train_audio/strher/XC84961.ogg",
+      "normalized_author": "jeremy minns",
+      "sha256": "3c980e62565a5b192bf8900dfdb7c15c06e4d0508cd56b1d2260af0df14ad13f",
+      "bytes": 28366
+    },
+    {
+      "filename": "XC435967.ogg",
+      "archive_member": "train_audio/strher/XC435967.ogg",
+      "normalized_author": "fernando igor de godoy",
+      "sha256": "53b613f5443fb18121b1284b7204f20f1710f9ab4288d2f6938d1f8f801ef170",
+      "bytes": 11039
+    },
+    {
+      "filename": "XC292352.ogg",
+      "archive_member": "train_audio/strher/XC292352.ogg",
+      "normalized_author": "luiz c. silva",
+      "sha256": "60d0243813158c3bd7f68a0eba08090f24ccc61fe4810299b067d7ee681a4b4a",
+      "bytes": 171351
+    },
+    {
+      "filename": "XC508070.ogg",
+      "archive_member": "train_audio/strher/XC508070.ogg",
+      "normalized_author": "yeo sb",
+      "sha256": "4f723e21a7ed888e3c31c91845ac42691c46c14306f05ed2435ed62b7f334882",
+      "bytes": 93021
+    },
+    {
+      "filename": "XC550062.ogg",
+      "archive_member": "train_audio/strher/XC550062.ogg",
+      "normalized_author": "mauricio cuellar ramirez (@birding.travel)",
+      "sha256": "4ee7a60ea250b969a1ecb6a442d222b0f20ea4e73bc3314709e15311e4233cac",
+      "bytes": 37868
+    },
+    {
+      "filename": "XC723737.ogg",
+      "archive_member": "train_audio/strher/XC723737.ogg",
+      "normalized_author": "jiahua x.",
+      "sha256": "d6a977ec6deb15c8df2b7f52fec3e30b9377f79e576050525ba8cb6581cde676",
+      "bytes": 39780
+    },
+    {
+      "filename": "XC672468.ogg",
+      "archive_member": "train_audio/rerswa1/XC672468.ogg",
+      "normalized_author": "xavier riera",
+      "sha256": "7bdd9fb01ae80686c6e01f9eade823e4c81445b00698179882c636df5906e925",
+      "bytes": 36692
+    },
+    {
+      "filename": "XC463164.ogg",
+      "archive_member": "train_audio/rerswa1/XC463164.ogg",
+      "normalized_author": "boris delahaie",
+      "sha256": "8ef0c3889b66c307f46e1b056fedb4e43f298ff8f4a83616ff370ac5a6638fa6",
+      "bytes": 1196251
+    },
+    {
+      "filename": "XC145578.ogg",
+      "archive_member": "train_audio/rerswa1/XC145578.ogg",
+      "normalized_author": "simone todisco",
+      "sha256": "04abe463bfb6fbf5bba89f5a2beb1666a849552fd24d4545bc28877fcfed9015",
+      "bytes": 106307
+    },
+    {
+      "filename": "XC384434.ogg",
+      "archive_member": "train_audio/rerswa1/XC384434.ogg",
+      "normalized_author": "alexandre moreira",
+      "sha256": "1cfcabe8c6a299f4fc9b7d7ccd827d2f322923c3609511d308d8308183fe28e2",
+      "bytes": 32494
+    },
+    {
+      "filename": "XC411312.ogg",
+      "archive_member": "train_audio/rerswa1/XC411312.ogg",
+      "normalized_author": "tassos sakoulis",
+      "sha256": "a24cb9051991dd78ed86f13244749daf3a23c437a3efc56bb895808fb6f9a294",
+      "bytes": 372319
+    },
+    {
+      "filename": "XC436340.ogg",
+      "archive_member": "train_audio/rerswa1/XC436340.ogg",
+      "normalized_author": "danuta peplowska-marczak",
+      "sha256": "2ca30ac51131c3fbd0a5e4b8861747276cb67672062502e004d3de83ed9a7f47",
+      "bytes": 251140
+    },
+    {
+      "filename": "XC379520.ogg",
+      "archive_member": "train_audio/rerswa1/XC379520.ogg",
+      "normalized_author": "guy kirwan",
+      "sha256": "16f93a115f4c47935ccca880ce875cf44cadf1fb4e17983f63eed9f8b99aedb5",
+      "bytes": 191297
+    },
+    {
+      "filename": "XC611239.ogg",
+      "archive_member": "train_audio/rerswa1/XC611239.ogg",
+      "normalized_author": "rombout de wijs",
+      "sha256": "01a74261f5d9a7617871848c7b3cb3bee5560ad32a0e4eaeeea9fe16d2d49eed",
+      "bytes": 919919
+    },
+    {
+      "filename": "XC133800.ogg",
+      "archive_member": "train_audio/rerswa1/XC133800.ogg",
+      "normalized_author": "marc",
+      "sha256": "3a4cef38a636da0ce68c4555965294d7bd4e37b265a2477e5777128ee3775ef6",
+      "bytes": 73578
+    },
+    {
+      "filename": "XC196655.ogg",
+      "archive_member": "train_audio/rerswa1/XC196655.ogg",
+      "normalized_author": "andrew mascarenhas",
+      "sha256": "d5f6e239e201e63136960679074a1b1898e9593cc4e893d3119bd055899f1d60",
+      "bytes": 735679
+    },
+    {
+      "filename": "XC334281.ogg",
+      "archive_member": "train_audio/laudov1/XC334281.ogg",
+      "normalized_author": "yoann blanchon",
+      "sha256": "4ad9a87ff2da025c280b1edff1d08fc63a9274b9a46a743dec49bf89c601cd8c",
+      "bytes": 191442
+    },
+    {
+      "filename": "XC514027.ogg",
+      "archive_member": "train_audio/laudov1/XC514027.ogg",
+      "normalized_author": "ramesh desai",
+      "sha256": "ea6861983080908246a653d231f73e3be19cd60306861af4610ebf60835ba6b9",
+      "bytes": 390883
+    },
+    {
+      "filename": "XC234881.ogg",
+      "archive_member": "train_audio/laudov1/XC234881.ogg",
+      "normalized_author": "vivek m",
+      "sha256": "35867d8afbf1c584daa040416f2ef41942ca3ae89210e11e24e8fab49f490fef",
+      "bytes": 159598
+    },
+    {
+      "filename": "XC738670.ogg",
+      "archive_member": "train_audio/laudov1/XC738670.ogg",
+      "normalized_author": "gr\u00e9goire chauvot",
+      "sha256": "8c9abd761171fc067ca878c506e4a0f47285b62fe8bc86c9a16ece0ece69d800",
+      "bytes": 338925
+    },
+    {
+      "filename": "XC398671.ogg",
+      "archive_member": "train_audio/laudov1/XC398671.ogg",
+      "normalized_author": "diego caiafa",
+      "sha256": "2028d2a532511bb672cea5729bab3a518d79e3a2c06621e5ef005d215461529b",
+      "bytes": 570502
+    },
+    {
+      "filename": "XC198588.ogg",
+      "archive_member": "train_audio/laudov1/XC198588.ogg",
+      "normalized_author": "sudipto roy",
+      "sha256": "77befd6901e9fdbc49aad076a671ddbed2e0ca4197717dcb380bc9307d94b9d3",
+      "bytes": 441262
+    },
+    {
+      "filename": "XC665554.ogg",
+      "archive_member": "train_audio/laudov1/XC665554.ogg",
+      "normalized_author": "jelle scharringa",
+      "sha256": "5a96ea356674577021be6d466f3fcb2ac908f75a6e4758dfb4422c17df46493b",
+      "bytes": 387728
+    },
+    {
+      "filename": "XC410269.ogg",
+      "archive_member": "train_audio/laudov1/XC410269.ogg",
+      "normalized_author": "jonathan farooqi",
+      "sha256": "15ce3fcef91679745abd9c3a45d6adc2f9c55b342b6c437b7771ac8bda77be08",
+      "bytes": 92763
+    },
+    {
+      "filename": "XC155911.ogg",
+      "archive_member": "train_audio/laudov1/XC155911.ogg",
+      "normalized_author": "daniel parker",
+      "sha256": "389b9706c967789558a7656f1122dcbea31abad882eaf42ad4cbc5b9cee22553",
+      "bytes": 51945
+    },
+    {
+      "filename": "XC374007.ogg",
+      "archive_member": "train_audio/laudov1/XC374007.ogg",
+      "normalized_author": "odedlewy",
+      "sha256": "8d6c4f7492466491d744d0b240e1f2efbdaee1113751eb28a5630472c5f53ed3",
+      "bytes": 640526
+    },
+    {
+      "filename": "XC400918.ogg",
+      "archive_member": "train_audio/combul2/XC400918.ogg",
+      "normalized_author": "barry ritson",
+      "sha256": "92d1edc19566971304950b9d7483bda914b66412e231944fd7db4bc5c02d37e6",
+      "bytes": 391372
+    },
+    {
+      "filename": "XC650878.ogg",
+      "archive_member": "train_audio/combul2/XC650878.ogg",
+      "normalized_author": "paul bourdin",
+      "sha256": "2b31555e98bf9a90d27c84b24dd4385f026728d0e6355e1747ef14cf23c926a5",
+      "bytes": 35073
+    },
+    {
+      "filename": "XC438492.ogg",
+      "archive_member": "train_audio/combul2/XC438492.ogg",
+      "normalized_author": "cameron meyer",
+      "sha256": "e14295917483bda9f36932ac93944f254c2d5c1f1693d58488194929585fd615",
+      "bytes": 201860
+    },
+    {
+      "filename": "XC498611.ogg",
+      "archive_member": "train_audio/combul2/XC498611.ogg",
+      "normalized_author": "kyle finn",
+      "sha256": "75664ed43af6c4e47e9081fba1b1dc8e426b722f47eafc51a3ed62b8d2c90473",
+      "bytes": 221192
+    },
+    {
+      "filename": "XC152750.ogg",
+      "archive_member": "train_audio/combul2/XC152750.ogg",
+      "normalized_author": "igmar grewar",
+      "sha256": "f09ae059272960e4811f313e316bdebb2012c2c717414b174f33bc61986668e6",
+      "bytes": 156041
+    },
+    {
+      "filename": "XC529246.ogg",
+      "archive_member": "train_audio/combul2/XC529246.ogg",
+      "normalized_author": "maudoc",
+      "sha256": "3efa602dbe1850f196c6f8b0d50b4a23a164338fef12a045a77f13c82ff97954",
+      "bytes": 303463
+    },
+    {
+      "filename": "XC530951.ogg",
+      "archive_member": "train_audio/combul2/XC530951.ogg",
+      "normalized_author": "fernando del valle",
+      "sha256": "4eff54f40e8403811859bdb27ae175cdd55f5e107302f53164567b77dd174eeb",
+      "bytes": 324845
+    },
+    {
+      "filename": "XC146316.ogg",
+      "archive_member": "train_audio/combul2/XC146316.ogg",
+      "normalized_author": "catriona leven",
+      "sha256": "4415329f4f9088227715aeefc6a25a8d5183847b5cc00e0a28872209227bf236",
+      "bytes": 126192
+    },
+    {
+      "filename": "XC465125.ogg",
+      "archive_member": "train_audio/combul2/XC465125.ogg",
+      "normalized_author": "morvan corentin",
+      "sha256": "a34d0aec38b775f379d584e69cfd153a44e99b0b2639636cc5c96828fe234117",
+      "bytes": 109369
+    },
+    {
+      "filename": "XC577035.ogg",
+      "archive_member": "train_audio/combul2/XC577035.ogg",
+      "normalized_author": "garry bakker",
+      "sha256": "b17a9370e298a77f5fd3c5626f7253abb27e818d56c8d23420a64bcb5728d373",
+      "bytes": 226168
+    },
+    {
+      "filename": "XC471025.ogg",
+      "archive_member": "train_audio/piekin1/XC471025.ogg",
+      "normalized_author": "chie-jen jerome ko",
+      "sha256": "aa10666cf6c4a0d7439f0371c4995fb7c099c03f29ab16f818baadeefb0e8d8c",
+      "bytes": 570138
+    },
+    {
+      "filename": "XC392130.ogg",
+      "archive_member": "train_audio/piekin1/XC392130.ogg",
+      "normalized_author": "lakshmikant rajaram neve",
+      "sha256": "387f1d6803c943c3a702e76fa4fa2b3801f63d6125ed1e85beda4a75eb87a911",
+      "bytes": 322706
+    },
+    {
+      "filename": "XC211621.ogg",
+      "archive_member": "train_audio/piekin1/XC211621.ogg",
+      "normalized_author": "krishna khan",
+      "sha256": "22f5eafe47227deb768cc02ee7dae0831e6da245686abdf18633a415ddaba64c",
+      "bytes": 29716
+    },
+    {
+      "filename": "XC753248.ogg",
+      "archive_member": "train_audio/piekin1/XC753248.ogg",
+      "normalized_author": "oriental stork",
+      "sha256": "45fa84693bd001ddce23b4f4b387e1c06d5e1e67347cc716f6367cdcb73addfb",
+      "bytes": 132352
+    },
+    {
+      "filename": "XC548741.ogg",
+      "archive_member": "train_audio/piekin1/XC548741.ogg",
+      "normalized_author": "kalyan singh sajwan",
+      "sha256": "15fee54b50c7d75836c3bc737bfe9826024bba80e6df39f1940d54ee4373616e",
+      "bytes": 143732
+    },
+    {
+      "filename": "XC721366.ogg",
+      "archive_member": "train_audio/piekin1/XC721366.ogg",
+      "normalized_author": "bo shunqi",
+      "sha256": "ce388ec3d473adcb4c178d82a9282a13a6e90581e39caa9d3c6deafa674e31e1",
+      "bytes": 201324
+    },
+    {
+      "filename": "XC476480.ogg",
+      "archive_member": "train_audio/piekin1/XC476480.ogg",
+      "normalized_author": "alex borrini",
+      "sha256": "7b21cdcc45d35191d5735293d27b0693001d4b5ea2c80e5fb80504868c414252",
+      "bytes": 100582
+    },
+    {
+      "filename": "XC686233.ogg",
+      "archive_member": "train_audio/piekin1/XC686233.ogg",
+      "normalized_author": "thet zaw naing",
+      "sha256": "4b384171c330b556c6838ff875ce938888cc38c9d7ac5cc1ecb48ba1b355d069",
+      "bytes": 36332
+    },
+    {
+      "filename": "XC441889.ogg",
+      "archive_member": "train_audio/piekin1/XC441889.ogg",
+      "normalized_author": "asher warkentin",
+      "sha256": "ecea1ed0c80691ae3f75173e272b90ce1c58ddf4e0a026252bb63d68a95484e1",
+      "bytes": 128834
+    },
+    {
+      "filename": "XC142725.ogg",
+      "archive_member": "train_audio/piekin1/XC142725.ogg",
+      "normalized_author": "gajus scheltema",
+      "sha256": "2ff547311cd92dba4df3a23747423c22ec4cbf7aff25acccbb1f830792bbea7c",
+      "bytes": 103910
+    },
+    {
+      "filename": "XC131635.ogg",
+      "archive_member": "train_audio/wbrcha2/XC131635.ogg",
+      "normalized_author": "mark harper",
+      "sha256": "84cd42033ea7741f3a549257ccedcd9298bd0bd1f20bb2e7099c5f595786bb78",
+      "bytes": 465781
+    },
+    {
+      "filename": "XC461437.ogg",
+      "archive_member": "train_audio/wbrcha2/XC461437.ogg",
+      "normalized_author": "rick nuttall",
+      "sha256": "eda0ab61910ef1e34a16e58df15a5c2f0e81248941bd526f28b19820911bcfd8",
+      "bytes": 543577
+    },
+    {
+      "filename": "XC207005.ogg",
+      "archive_member": "train_audio/wbrcha2/XC207005.ogg",
+      "normalized_author": "christoph groenewald",
+      "sha256": "e211db683805ca589a90e1dde3acb21a4e11fbc21144a9e0ff80d5e277493522",
+      "bytes": 363871
+    },
+    {
+      "filename": "XC446340.ogg",
+      "archive_member": "train_audio/wbrcha2/XC446340.ogg",
+      "normalized_author": "toby esplin",
+      "sha256": "503f00c9a115863014966ec2c6133aaed89d441ac397408b00c2f99fcfb9d9ac",
+      "bytes": 1228099
+    },
+    {
+      "filename": "XC405655.ogg",
+      "archive_member": "train_audio/wbrcha2/XC405655.ogg",
+      "normalized_author": "seth musker",
+      "sha256": "243310799e3645d2624baf4cc5ff252480b5fbad98f02febab526b468aa342ce",
+      "bytes": 954763
+    },
+    {
+      "filename": "XC394803.ogg",
+      "archive_member": "train_audio/wbrcha2/XC394803.ogg",
+      "normalized_author": "menno schilthuizen",
+      "sha256": "aa9c3d699392372b3b6f0d021f8bcbd37649673504a185e4a72983cf3a2ff5ca",
+      "bytes": 172970
+    },
+    {
+      "filename": "XC731938.ogg",
+      "archive_member": "train_audio/wbrcha2/XC731938.ogg",
+      "normalized_author": "cameron blair",
+      "sha256": "147bfa1920d5bdafcebe485865ebc3505d0a87390c92c162b4812dc60d4ee6c5",
+      "bytes": 104457
+    },
+    {
+      "filename": "XC147048.ogg",
+      "archive_member": "train_audio/wbrcha2/XC147048.ogg",
+      "normalized_author": "michael cronje",
+      "sha256": "3e9fe646f8b6e99ba0f3c9e2cd8925ea6026741dde1a80ea49b3cdbed29b6413",
+      "bytes": 163736
+    },
+    {
+      "filename": "XC518690.ogg",
+      "archive_member": "train_audio/wbrcha2/XC518690.ogg",
+      "normalized_author": "lien rag",
+      "sha256": "6fd2c7d98574077135b8fbb4e9ca6b9248cc2b2534f8ff17a3e7f64fcefceb2b",
+      "bytes": 160718
+    },
+    {
+      "filename": "XC601230.ogg",
+      "archive_member": "train_audio/wbrcha2/XC601230.ogg",
+      "normalized_author": "paulo kivuyo",
+      "sha256": "d41990b2d4c8e9e5161c18b0b6a633b2d09f3cf560459dd2fff9eee07eb69ea9",
+      "bytes": 679057
+    },
+    {
+      "filename": "XC320618.ogg",
+      "archive_member": "train_audio/somgre1/XC320618.ogg",
+      "normalized_author": "liana isabel",
+      "sha256": "0a3ddbe1881524da168af8af9ab9b36e6c4164b6539f3f69f1c5db7dc27d83fa",
+      "bytes": 83819
+    },
+    {
+      "filename": "XC595796.ogg",
+      "archive_member": "train_audio/somgre1/XC595796.ogg",
+      "normalized_author": "tendekayi guni",
+      "sha256": "9a05a36251af179c52bb7ba372e062d5ddf9969e4912c7dd0deee3a0cd9874da",
+      "bytes": 112294
+    },
+    {
+      "filename": "XC606255.ogg",
+      "archive_member": "train_audio/somgre1/XC606255.ogg",
+      "normalized_author": "sidney shema",
+      "sha256": "6619089f899dd3602b5b8ce3416b14d7ffff01688f4579a0d03cf6ba629589e2",
+      "bytes": 212035
+    },
+    {
+      "filename": "XC383337.ogg",
+      "archive_member": "train_audio/somgre1/XC383337.ogg",
+      "normalized_author": "simon carter",
+      "sha256": "854a3ccdfbc57600c6038e348da145d8ecd04fbea14314f349eaa816da8ed1f8",
+      "bytes": 433802
+    },
+    {
+      "filename": "XC701003.ogg",
+      "archive_member": "train_audio/somgre1/XC701003.ogg",
+      "normalized_author": "pieter vantieghem",
+      "sha256": "68409f6739635f1a6f27f914789de09db74424029980f275304061b29e171f33",
+      "bytes": 24433
+    },
+    {
+      "filename": "XC524800.ogg",
+      "archive_member": "train_audio/somgre1/XC524800.ogg",
+      "normalized_author": "jorge de leon cardozo & susan hochgraf",
+      "sha256": "7585671ad6fc10caeb6ad18a5ef977ee401b91519931c00bf9fb9879d8a4c5b7",
+      "bytes": 353067
+    },
+    {
+      "filename": "XC349566.ogg",
+      "archive_member": "train_audio/somgre1/XC349566.ogg",
+      "normalized_author": "lisa boocock",
+      "sha256": "c8a4f514f701601ac5bd1312c584f10c4d926c4cceca3690fe6ad496ae8ee05d",
+      "bytes": 297228
+    },
+    {
+      "filename": "XC358343.ogg",
+      "archive_member": "train_audio/somgre1/XC358343.ogg",
+      "normalized_author": "jan linn\u00e9r",
+      "sha256": "cfcf567698fea7468791391944fcfd034924c74435c5c39950daee73d1fbc799",
+      "bytes": 136540
+    },
+    {
+      "filename": "XC725221.ogg",
+      "archive_member": "train_audio/somgre1/XC725221.ogg",
+      "normalized_author": "albert :-)",
+      "sha256": "e5ae50b0feba137d5ea57ae1dd6c454577b7ceac714874aa929f6177d1c848f0",
+      "bytes": 197398
+    },
+    {
+      "filename": "XC563927.ogg",
+      "archive_member": "train_audio/somgre1/XC563927.ogg",
+      "normalized_author": "world birdwatch",
+      "sha256": "f6ebf4bf3589a8323f0251ed94c43f6b01d08f3700ed2b29a5b77490f4084096",
+      "bytes": 128331
+    },
+    {
+      "filename": "XC355733.ogg",
+      "archive_member": "train_audio/btweye2/XC355733.ogg",
+      "normalized_author": "theo kiewiet",
+      "sha256": "bfaaf27937208f1e18a7b3153e9c0117c6a79e58919395c9faf3048ac1b6c77b",
+      "bytes": 481524
+    },
+    {
+      "filename": "XC666375.ogg",
+      "archive_member": "train_audio/btweye2/XC666375.ogg",
+      "normalized_author": "abdulrahman adam",
+      "sha256": "bde1c048fc5db5d7f0d4f63a0ab00f1237e8dde30300942a798479175afd7e6d",
+      "bytes": 436920
+    },
+    {
+      "filename": "XC357114.ogg",
+      "archive_member": "train_audio/btweye2/XC357114.ogg",
+      "normalized_author": "paul van els",
+      "sha256": "05b4533b257e429355f74f6aa82b43adbdb045686d9c11d6512a4012966f8e77",
+      "bytes": 835822
+    },
+    {
+      "filename": "XC735137.ogg",
+      "archive_member": "train_audio/btweye2/XC735137.ogg",
+      "normalized_author": "alwin van lubeck",
+      "sha256": "90c67f25dfeb9098764785271616c840d16cd0a154374f2da9422b6f45747637",
+      "bytes": 52966
+    },
+    {
+      "filename": "XC634733.ogg",
+      "archive_member": "train_audio/btweye2/XC634733.ogg",
+      "normalized_author": "alessandra",
+      "sha256": "4e951e1c6da30064d3b35af59a6339988f3b8a1475bf91b5b813f2855d5515c7",
+      "bytes": 62780
+    },
+    {
+      "filename": "XC34023.ogg",
+      "archive_member": "train_audio/btweye2/XC34023.ogg",
+      "normalized_author": "ole jakobsen and niels krabbe",
+      "sha256": "83cc16dd97abd198f03cc354707718d6aa938095aa02fab14b3bf6fde221433b",
+      "bytes": 73794
+    },
+    {
+      "filename": "XC357570.ogg",
+      "archive_member": "train_audio/btweye2/XC357570.ogg",
+      "normalized_author": "wouter rommens",
+      "sha256": "3433ce0d46f07743de4ea9b2847c57772c662ed04d9e82fbd02e1087b11b91db",
+      "bytes": 345390
+    },
+    {
+      "filename": "XC115264.ogg",
+      "archive_member": "train_audio/btweye2/XC115264.ogg",
+      "normalized_author": "giovanni boano",
+      "sha256": "b0d88f90b38671ea07938e8aa110fcd72d20acb01cc0b8b4bbf9045e9e09bac1",
+      "bytes": 249140
+    },
+    {
+      "filename": "XC529890.ogg",
+      "archive_member": "train_audio/btweye2/XC529890.ogg",
+      "normalized_author": "fredelie liehekke",
+      "sha256": "4e8fdca0b3dc76c8f0a2980e3d97f5866a8ed75b0f423df8015eee00565f3d24",
+      "bytes": 81409
+    },
+    {
+      "filename": "XC505425.ogg",
+      "archive_member": "train_audio/btweye2/XC505425.ogg",
+      "normalized_author": "oluwadamilare ajayi",
+      "sha256": "aac84ad3859d5661f75bda2380f1ab97c086a35fa59b62f1ff06555e615062fe",
+      "bytes": 185039
+    }
+  ]
+}
