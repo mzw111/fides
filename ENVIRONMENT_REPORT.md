@@ -1,5 +1,7 @@
 # FIDES environment validation report
 
+**Historical Step 1 snapshot.** This report describes the global interpreter before research execution. A later repo-local `birdnet==1.4.0`/LiteRT environment and official BirdNET 2.4 FP32 model now run successfully; see `research/BIRDNET_RUNTIME.md` and the verified score caches. The original snapshot below is retained for provenance.
+
 Audit date: 2026-11-15. No packages were installed, upgraded, or removed. No BirdNET inference or research experiment was run.
 
 ## Observed runtime

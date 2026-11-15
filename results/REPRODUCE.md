@@ -1,5 +1,7 @@
 # Reproduce the executed budget experiments
 
+The later BirdNET stage is documented with exact model, environment, manifests and commands in `research/BIRDNET_RUNTIME.md` and `research/BIRDNET_PROTOCOL_V1.md`. Its saved 150, 225 and 250 file score caches and model-policy comparisons are under `results/birdnet_scores_*_v1/` and `results/birdnet_budget_*_v1/`. Run `research/verify_birdnet_budget.py` against each model result directory to independently reconstruct every metric from selected IDs. The third collection's reservation/extraction rule and documented 30 × 10 feasibility failure are in `research/THIRD_COHORT_PROTOCOL_V2.md` and `research/THIRD_COHORT_ATTEMPT.md`; its acoustic baseline is `results/third_budget_v1/` with an exact command in its `REPRODUCE.md`.
+
 The generated `REPORT.md` in `reserved_budget_v1` contains a pilot-default command. Use the exact reserved command below. That report is preserved as an executed artifact; this note corrects its instruction without changing the saved result tables or executed-source hash.
 
 Use Python 3.11 and the versions in `research/requirements.txt`. From the repository root:

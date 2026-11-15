@@ -1,5 +1,11 @@
 # FIDES master project handover
 
+## Current execution checkpoint, 16 November 2026
+
+The context-transfer and Step 1 audits below are preserved as historical baseline. Subsequent local research executed frozen, original-OGG-byte selection protocols on three **separate** collections: 150/14 labels, 225/8 labels and a newly reserved 250/25-label collection with 250 globally unique authors absent from the earlier two. The official BirdNET acoustic 2.4 FP32 model now runs locally through `birdnet==1.4.0`/LiteRT; its extracted model SHA-256 is `55f3e4055b1a13bfa9a2452731d0d34f6a02d6b775a334362665892794165e4c`. All 625 audio files were hashed, fully decoded and scored. The four frozen BirdNET selection policies and the existing acoustic/random/size-aware baselines were compared at nine common byte caps within each collection, with independent reconstruction of all model-policy metrics. See `research/BIRDNET_FINDINGS_V1.md`, `research/BIRDNET_PROTOCOL_V1.md` and `results/birdnet_budget_*_v1/` before planning new experiments.
+
+The narrow verified observation is that **predicted-label coverage per byte** retains more metadata primary species labels than smallest-first at several low caps in all three collections; in the new 250-file collection it retains 23/25 versus 21/25 at 5%, but has lower macro per-species recording retention. The original FIDES-inspired confidence/novelty score does not consistently dominate. This is a fixed curated-collection result, not complete FIDES validation, classifier generalization, field ecology, STRC, or network performance. BirdNET may have trained on Xeno-canto material. Do not turn this result into an unsupported broad superiority claim.
+
 Prepared 15 November 2026 from the supplied handover text, simulation plan, notebooks, data archives, metadata, BirdNET Analyzer checkout, reports, slide decks, and prior audit notes. This file is the persistent entry point for future Codex sessions.
 
 ## Project identity and purpose
@@ -56,9 +62,11 @@ See RESULTS_AUDIT.md for every claim and status.
 
 Primary hypothesis: under identical byte limits and a common candidate set, can redundancy-aware selection preserve more known biodiversity information than random, BirdNET-confidence-only, and size-aware selection?
 
-The hypothesis is untested. The best near-term dataset is the 150-file, 14-species local subset, and the endpoint should be called taxonomic-label coverage/retention unless stronger event labels are established. STRC requires a separate leakage-safe synthetic benchmark with source-grouped variants. Do not conflate species-label retention with rare-event detection or field ecology.
+The narrow taxonomic-label coverage hypothesis has now been tested on three curated collections and supported at several low byte caps for the new predicted-label coverage policy, with a recording-depth trade-off. The broader FIDES/field claim remains unverified. STRC still requires a separate leakage-safe synthetic benchmark with source-grouped variants. Do not conflate species-label retention with rare-event detection or field ecology.
 
 ## Next work sequence
+
+The original sequence below is retained as the audit-era plan; steps 1, 3 and the direct byte-budget comparison in step 4 have now been completed in versioned research scripts, not by changing notebooks. A fresh clean venv reproduced the complete 150-file BirdNET scores, selections and metrics byte-for-byte. Next prioritize an external, independently annotated sensor/soundscape collection, paper methods/figures from the saved tables, and the separate grouped STRC benchmark only if it supports the paper question. Do not tune on the three already inspected collections.
 
 1. Use the supplied archive/data; freeze a hash-based manifest and recover the exact 196 list only if needed for historical reproduction.
 2. Build a versioned audit runner, not edits to original notebooks. Evaluate exact copies and declared perturbations with source-grouped outer folds, train-only scaling and reference banks, and train-only threshold selection.

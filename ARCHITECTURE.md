@@ -1,5 +1,11 @@
 # FIDES architecture and implementation status
 
+## Executed research system, 16 November 2026
+
+The new reproducible path is an **offline recording selector and evaluator**: original OGG files → SHA-256/metadata manifest → fixed log-mel acoustic features and/or pinned BirdNET 2.4 top-five segment scores → label-blind whole-file policy selection at nine original-OGG-byte caps → metadata primary-label coverage, per-species recording retention and actual-byte accounting → saved tables, verifier records and figures. `research/selection_benchmark.py` implements the acoustic/random/smallest/artificial-order baselines. `research/birdnet_score_cache.py` saves full BirdNET outputs, while `research/birdnet_budget_compare.py` implements four frozen model-output policies. This path has been executed on separate 150, 225 and 250 file collections. It is transductive/offline and assumes all candidate audio and model scores are available at selection time. Results and trade-offs are in `research/BIRDNET_FINDINGS_V1.md`.
+
+This implemented research path does not include the historical STRC filter, an edge capture device, real sensor/event identities, cloud transmission, latency/energy measurements, or Unity playback. The intended deployment diagram and historical prototype descriptions below remain useful design context, not evidence those components are now integrated.
+
 ## Intended system
 
 ```mermaid

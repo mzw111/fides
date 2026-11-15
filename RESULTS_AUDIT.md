@@ -1,5 +1,17 @@
 # FIDES results audit
 
+## Verified execution results, 15–16 November 2026
+
+These are new runs, separate from the historical claims audited below. The complete nine-cap tables and independent verifier records are in `results/birdnet_budget_150_v1/`, `results/birdnet_budget_225_v1/`, and `results/birdnet_budget_250_v1/`; interpretation is in `research/BIRDNET_FINDINGS_V1.md`.
+
+| Run / denominator | Verified result at 5% original OGG byte cap | Verification status and limit |
+|---|---|---|
+| 150 recordings / 14 metadata primary labels | Predicted-label coverage per byte 13/14 labels, 20 files; smallest-first 12/14, 29 files; FIDES-inspired heuristic 11/14, 25 files. | **Verified** from all input hashes, saved BirdNET segments, selected IDs, output hashes and independent reconstruction of 36 model-policy/cap runs. Curated XC subset; not a classifier-generalization result. |
+| 225 recordings / 8 labels | Predicted-label coverage 8/8, 30 files; smallest-first 7/8, 47 files; FIDES-inspired 7/8, 42 files. | **Verified** by the same protocol, independently reconstructed. Author/ID disjoint from the 150 collection but curated from the same source archive. |
+| 250 recordings / 25 labels | Predicted-label coverage 23/25, 44 files; smallest-first 21/25, 68 files; FIDES-inspired 23/25, 61 files. At 1%, predicted 15/25 versus smallest 9/25. | **Verified** by full decode/hash/metadata checks and independent reconstruction. The rule was frozen before model outcomes; 250 unique authors with zero overlap against the earlier collections. Still BirdCLEF/Xeno-canto material. |
+
+The predicted-label policy has lower macro per-species recording retention than smallest-first at 5% in all three collections (0.1391 versus 0.2156; 0.1815 versus 0.2121; 0.1760 versus 0.2720). The observed gain is label breadth under fixed caps, not overall ecological benefit or validated FIDES superiority. BirdNET may have trained on Xeno-canto recordings. No historical 196/161/50/8-file metric is merged with these denominators.
+
 Audit date: 2026-11-15. Status terms: **verified** means recomputed directly from supplied files; **unverified** means saved output or slide exists without independent reproduction; **invalidated** means the method cannot support the claimed generalization; **unreproducible** means the exact data selection/lineage/output is absent. Notebook output text is historical evidence, not a clean rerun.
 
 | Reported result | Evidence and exact source | Reproducibility / finding |

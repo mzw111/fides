@@ -1,18 +1,30 @@
 # FIDES paper and publication direction
 
+## Execution-based manuscript direction, 16 November 2026
+
+The strongest verified result is a **coverage/depth trade-off** in byte-constrained selection of curated bird recordings. A fixed BirdNET-predicted-label coverage policy, chosen before local model outcomes, retained more independent metadata primary labels than smallest-first at several tight original-OGG-byte caps in three distinct collections. In the newly reserved author-disjoint 250-file/25-label collection, at 1% it retained 15 labels with 17 files versus 9 labels with 21 smallest-first files; at 5% it retained 23 labels with 44 files versus 21 labels with 68 files. The policy retained fewer recordings per species. The historical FIDES-inspired confidence/novelty rule did not consistently dominate. See `research/BIRDNET_FINDINGS_V1.md` and the saved full curves, all selected IDs, exact bytes and independent verification records.
+
+The paper can ask: **Under fixed transmission-byte caps, how does diversity-aware selection using pretrained bird-label outputs trade metadata species breadth against within-species recording depth, compared with size-aware, confidence and acoustic baselines?** This is a reproducible offline selection study. The method is a facility-style objective over model predictions, so do not claim a new optimization algorithm or validated complete FIDES architecture. The 250 collection is author-disjoint from the earlier two, but all are curated BirdCLEF/Xeno-canto clips and some may have been seen during BirdNET training. The evidence does not establish classifier generalization, independent field biodiversity retention, duplicate-event detection, or network/energy gains.
+
+The most promising next validity gate is the official expert-annotated BirdCLEF+ 2026 soundscape subset. Access, label-completeness checks, a frozen bird-only endpoint and stop conditions are specified in `research/EXTERNAL_VALIDATION_PLAN.md`. No such external result exists yet.
+
+For a submission, make the three collection definitions, frozen protocols and full nine-cap curves central; report the negative macro recording retention result alongside label coverage. A stronger external claim requires independently annotated sensor/soundscape recordings that were not in model training, a frozen evaluation protocol, and event-level measures. Do not tune the existing policies on the now inspected three collections. A clean venv reproduced the complete 150-file scores, selections and metrics byte-for-byte; clean reruns of the other two collections and citation verification remain before manuscript submission.
+
 ## Current research question
 
 Primary hypothesis: under identical transmission-byte budgets and on the same candidate recordings, does a FIDES selection policy preserve more independently labeled biodiversity information than random, size-aware, and BirdNET-confidence-only policies?
 
-This is a hypothesis, not a result. The phrase “biodiversity information” needs an operational definition before results are interpreted. With the available curated clips, the immediate measurable endpoint is species-label coverage/retention, not ecological-event recall, rarity, or conservation value.
+The broad FIDES hypothesis remains unverified. A narrower primary-label coverage hypothesis has now been tested under the frozen execution study above. “Biodiversity information” here means only metadata primary-label coverage, not ecological-event recall, rarity, or conservation value.
 
 ## Candidate contribution
 
 The algorithms used (MFCCs, Euclidean/cosine distance, pretrained BirdNET) are established. Combining them is not sufficient novelty. The potentially defensible contribution is a reproducible evaluation method for redundancy-aware, byte-constrained ecoacoustic selection, with a leakage-safe duplicate benchmark and an independent-label retention-versus-bytes comparison.
 
-At present no performance contribution is established. If a baseline comparison is not favorable or is statistically inconclusive, report the negative result and frame the paper as a transparent pipeline evaluation/reproducibility case study rather than a superiority claim.
+The verified performance observation is limited to metadata primary-label breadth on fixed curated cohorts; the depth trade-off and negative historical-heuristic comparison are equally important. Publication framing should remain a transparent selection evaluation unless external field data and stronger uncertainty analysis support broader claims.
 
 ## Data and methods candidate
+
+The bullets below record the audit-era candidate design. The executed comparison used the frozen nine caps, original OGG bytes and policies in `research/BIRDNET_PROTOCOL_V1.md`; prefer its exact run records for methods text.
 
 - Primary data candidate: the supplied 150-file OGG subset joined to train_metadata.csv. It contains 14 species (one represented once), 38 authors, and mixed CC BY-NC-SA 3.0/4.0 licenses. It is curated Xeno-Canto/BirdCLEF metadata audio, not continuous forest sensor audio.
 - Use independent metadata species labels as label truth. Preserve missing coordinate and license fields; do not infer sensor identity or event pairing from IDs/species/location.
@@ -45,4 +57,4 @@ Do not create a figure from values typed into a slide. Generate each from saved 
 
 ## Venue and manuscript status
 
-No target venue is selected and no paper-ready results are verified. First complete the experiment and freeze a reproducibility package. Then select a venue appropriate to a small curated-data systems evaluation and verify every literature citation against the original source. Do not reuse unsupported literature performance claims from the phase-one report or slide decks.
+No target venue is selected. Versioned research results and figures now exist, but the manuscript is not complete and external field validity is not established. Select a venue appropriate to a curated-data systems evaluation, reproduce in a clean environment, and verify every literature citation against the original source. Do not reuse unsupported literature performance claims from the phase-one report or slide decks.

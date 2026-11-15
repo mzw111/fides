@@ -4,6 +4,7 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .venv-birdnet/
+.venv-birdnet-clean/
 models/birdnet_cache/
 venv/
 .env

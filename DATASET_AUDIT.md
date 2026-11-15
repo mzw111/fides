@@ -1,5 +1,11 @@
 # FIDES dataset audit
 
+## Execution collections added after the initial audit
+
+- The separately reserved 225-file collection is under `dataset/reserved_author_disjoint/`. It has eight metadata primary species, 56,775,522 original OGG bytes, complete audio/metadata joins and unique hashes. Its authors and XC IDs were absent from the initial 150-file collection; the full validation report and archive-member map are saved there.
+- The third collection is under `dataset/third_author_disjoint/`. The first frozen 30 species × 10 authors design failed a metadata-only feasibility gate at 25 species; this is preserved in `research/THIRD_COHORT_ATTEMPT.md`. Version 2 fixed 25 × 10 before model outcomes. All 250 original OGG files fully decoded, hashed, uniquely joined to metadata and have distinct SHA-256 hashes; none was excluded. They span 25 primary labels, 250 unique normalized authors and 70,440,802 bytes. No author string or XC ID overlaps either earlier collection. Three records lack coordinates; species, author, license and source URL are present. Audio is ignored by Git, while its manifest, source-member map, metadata and validation report are tracked. The original 5.27 GB archive was read only.
+- All three collections are curated BirdCLEF/Xeno-canto clips. Author disjointness is a useful but limited proxy for source independence; it does not establish distinct sites/events or independence from BirdNET training. They have separate denominators and byte totals. See `research/BIRDNET_FINDINGS_V1.md` for results.
+
 Audit date: 2026-11-15. Original audio and metadata were not modified.
 
 ## Supplied audio collections

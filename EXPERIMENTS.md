@@ -1,5 +1,19 @@
 # FIDES experiment registry
 
+## Executed, versioned studies
+
+| ID | Collection | Frozen method and artifacts | Verified outcome / interpretation |
+|---|---|---|---|
+| PILOT-BUDGET-150-v1 | 150 OGG, 14 labels | `research/PROTOCOL_V1.md`; `research/selection_benchmark.py`; `results/pilot_budget_v1/` | All 927 policy/seed/cap runs independently reconstructed. Acoustic facility 10/14 versus smallest-first 12/14 at 5%; negative at that cap. |
+| RESERVED-BUDGET-225-v1 | 225 OGG, 8 labels, author/ID disjoint from 150 | Same frozen acoustic policy; `results/reserved_budget_v1/` | All 927 runs independently reconstructed. Acoustic facility 8/8 versus smallest-first 7/8 at 5%; lower macro recording retention. |
+| THIRD-BUDGET-250-v1 | 250 OGG, 25 labels, 250 authors disjoint from earlier collections | Frozen third-cohort v2 reservation; same acoustic policy; `results/third_budget_v1/` | 250/250 fully validated. All 927 runs and 2,700 equal-count diagnostics independently reconstructed. Acoustic facility 21/25, tied with smallest-first at 5%; lower macro retention. |
+| BIRDNET-BUDGET-150-v1 | Same 150 | `research/BIRDNET_PROTOCOL_V1.md`, official acoustic 2.4 FP32 model SHA-256 `55f3e405...794165e4c`, `birdnet==1.4.0`; `results/birdnet_scores_150_v1/`, `results/birdnet_budget_150_v1/` | 150/150 model files scored. All 36 model-policy/cap runs and 5,400 selection rows independently reconstructed. Predicted-label coverage 13/14 versus smallest-first 12/14 at 5%. Exploratory. |
+| BIRDNET-BUDGET-225-v1 | Same 225 | Identical model/config/policies; `results/birdnet_scores_225_v1/`, `results/birdnet_budget_225_v1/` | 225/225 scored; 36 runs and 8,100 rows verified. Predicted-label coverage 8/8 versus smallest-first 7/8 at 5%. Exploratory. |
+| BIRDNET-BUDGET-250-v1 | New 250 | Identical frozen model/config/policies; `results/birdnet_scores_250_v1/`, `results/birdnet_budget_250_v1/` | 250/250 scored; 36 runs and 9,000 rows verified. Predicted-label coverage 23/25 versus smallest-first 21/25 at 5%, with lower macro recording retention. Author-disjoint within the supplied archive; not a field-generalization test. |
+| BIRDNET-CLEAN-150-v1 | Same 150, fresh isolated venv | `research/birdnet_clean_lock.txt`; `results/birdnet_clean_scores_150_v1/`, `results/birdnet_clean_budget_150_v1/` | `pip check` passed. All 150 segment and file score CSVs, selections and metric tables are byte-identical to the original 150 run; independent verifier passed. |
+
+The four BirdNET policies are confidence-first, confidence per byte, predicted-label facility coverage per byte, and a declared FIDES-inspired confidence/novelty per byte reconstruction. All are compared at 0, 1, 2, 5, 10, 25, 50, 75 and 100% original OGG byte caps to the saved random (100 seeds), smallest-first, artificial filename-order and acoustic facility baselines. Complete results and all limitations are in `research/BIRDNET_FINDINGS_V1.md`. The earlier historical registry below is retained verbatim as its original audit context.
+
 Registry initialized 2026-11-15. Historical entries are reconstructed from saved notebook code/output; no fresh notebook execution was performed during context transfer.
 
 | ID | Date/version | Notebook/data | Protocol | Result as saved | Status/notes |

@@ -1,0 +1,29 @@
+# Resolved with CPython 3.11.9 on Windows x64 in a clean project-local venv.
+# Exact packages that passed pip check and reproduced 150-file BirdNET scores.
+ai-edge-litert==2.3.0
+backports.strenum==1.2.8
+birdnet==1.4.0
+certifi==2026.10.23
+cffi==2.1.1
+charset-normalizer==3.5.2
+colorama==0.4.6
+flatbuffers==25.12.19
+idna==3.20
+ml_dtypes==0.5.4
+numpy==1.26.4
+onnxruntime==1.32.0
+ordered-set==4.1.0
+packaging==26.3
+pandas==3.0.6
+protobuf==7.36.2
+psutil==7.2.2
+pyarrow==26.0.1
+pycparser==3.12
+python-dateutil==4.0.0
+requests==2.34.2
+scipy==1.14.1
+soundfile==0.13.1
+tqdm==4.70.1
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
