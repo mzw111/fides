@@ -75,12 +75,18 @@ def load_scores(score_dir, manifest, names):
         raise ValueError("BirdNET score cohort mismatch")
     if provenance["segment_csv_sha256"] != digest(score_dir / "segment_predictions.csv"):
         raise ValueError("BirdNET score hash mismatch")
+    if provenance["file_scores_csv_sha256"] != digest(score_dir / "file_scores.csv"):
+        raise ValueError("BirdNET file-score hash mismatch")
     if provenance["birdnet_package"] != "1.4.0" or provenance["model_version"] != "2.4":
         raise ValueError("BirdNET runtime mismatch")
     file_scores = {r["filename"]: r for r in rows(score_dir / "file_scores.csv")}
     if set(file_scores) != set(names):
         raise ValueError("Incomplete BirdNET scores")
+    input_hashes = {r["filename"]: r["sha256"] for r in rows(manifest)}
+    if any(file_scores[n]["input_sha256"] != input_hashes[n] for n in names):
+        raise ValueError("BirdNET scores do not match the source FLAC hashes")
     profiles = defaultdict(dict)
+    segment_counts = Counter()
     for hit in rows(score_dir / "segment_predictions.csv"):
         name = Path(hit["input"]).name
         if name not in file_scores:
@@ -89,9 +95,12 @@ def load_scores(score_dir, manifest, names):
         if not label or not np.isfinite(score) or not 0 <= score <= 1:
             raise ValueError("Invalid BirdNET prediction")
         profiles[name][label] = max(score, profiles[name].get(label, 0.0))
+        segment_counts[name] += 1
     labels = sorted(set().union(*(set(profiles[n]) for n in names)))
     if not labels or any(not profiles[n] for n in names):
         raise ValueError("Missing BirdNET segment scores")
+    if any(int(file_scores[n]["segment_detection_rows"]) != segment_counts[n] for n in names):
+        raise ValueError("BirdNET segment count mismatch")
     matrix = np.array([[profiles[name].get(label, 0.0) for label in labels] for name in names])
     confidence = np.array([float(file_scores[name]["max_confidence"]) for name in names])
     if not np.allclose(confidence, matrix.max(axis=1), atol=1e-6, rtol=0):
