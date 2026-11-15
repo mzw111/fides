@@ -26,9 +26,14 @@ accurate historical observation. The acoustic budget pilots in
   `birdnet` loader from Zenodo record 15050749 to ignored
   `models/birdnet_cache`. The package source specifies the archive as
   `BirdNET_v2.4_tflite.zip`, 76,822,925 bytes, with a 51,726,412-byte model
-  member. The model and label file SHA-256 hashes must be captured after a
-  complete download. The package checks the expected extracted model size and
-  label files; our score-cache script records SHA-256 of all files it uses.
+  member. The archive download completed and the loader opened the extracted
+  `model-fp32.tflite`. Its SHA-256 is
+  `55f3e4055b1a13bfa9a2452731d0d34f6a02d6b775a334362665892794165e4c`.
+  The package checks the expected extracted model size and label files; our
+  score-cache script records SHA-256 of all 28 model/label files it uses.
+- A one-file inference smoke run completed on `XC113292.ogg` with 45 saved
+  top-five segment rows, source file hash verification and full provenance in
+  `results/birdnet_smoke_v1`. This smoke output is not an accuracy estimate.
 
 ## Fixed local commands
 
