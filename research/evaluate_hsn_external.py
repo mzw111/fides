@@ -5,8 +5,10 @@ from collections import Counter, defaultdict
 import argparse
 import csv
 import hashlib
+import importlib.metadata as md
 import json
 from pathlib import Path
+import sys
 
 import numpy as np
 
@@ -199,6 +201,8 @@ def main():
                   "selection_code_sha256": digest(Path(__file__).with_name("birdnet_budget_compare.py")),
                   "baseline_code_sha256": digest(Path(__file__).with_name("selection_benchmark.py")),
                   "feature_config": FEATURE_CONFIG, "scaling": scaling,
+                  "python": sys.version, "numpy": md.version("numpy"),
+                  "scipy": md.version("scipy"), "soundfile": md.version("soundfile"),
                   "files": 100, "source_annotation_rows": 10976,
                   "source_zero_duration_annotation_rows": point_events,
                   "source_unidentified_annotation_rows": 680,
