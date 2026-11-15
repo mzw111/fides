@@ -100,8 +100,9 @@ def load_inputs(manifest: Path, baseline: Path, scores: Path, protocol: Path):
         raise ValueError("BirdNET package/model version differs from frozen protocol")
     if not protocol.exists():
         raise FileNotFoundError(protocol)
-    score_rows = {r["filename"]: r for r in read_csv(scores / "file_scores.csv")}
-    if set(score_rows) != set(names):
+    all_scores = read_csv(scores / "file_scores.csv")
+    score_rows = {r["filename"]: r for r in all_scores}
+    if len(score_rows) != len(all_scores) or set(score_rows) != set(names):
         raise ValueError("Missing or extra file score")
     profiles = defaultdict(dict)
     segment_counts = Counter()
