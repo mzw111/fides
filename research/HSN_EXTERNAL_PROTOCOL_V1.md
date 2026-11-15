@@ -4,7 +4,7 @@ Frozen 16 November 2026 **before any BirdNET scores or selection outcomes on thi
 
 ## Fixed cohort and denominator
 
-- Use **all 100 original, complete, 10-minute FLAC files**, with no outcome-based exclusions. A complete original FLAC is one indivisible transmission item; cost is its actual FLAC byte size. This is a distinct cost basis from the OGG cohorts.
+- Use **all 100 original, complete, source-described ten-minute FLAC files**, with no outcome-based exclusions. The full-audio audit found 18 slightly short files (596.005344–597.002687 seconds); all others are 600 seconds and no annotation extends beyond its actual file. A complete original FLAC is one indivisible transmission item; cost is its actual FLAC byte size. This is a distinct cost basis from the OGG cohorts.
 - Fail the primary experiment if any source file cannot be range-extracted, ZIP-CRC-verified, SHA256-hashed, completely decoded, joined to annotations, or scored by BirdNET. Report failures; do not silently change the 100-file denominator.
 - The source CSV has 10,976 annotation rows over all 100 filenames. It includes 680 `????` unidentified calls, excluded from named-bird species coverage and counted separately. `species.csv` has 21 named species plus `????`.
 - There are 63 annotation rows whose start equals end after source rounding. They still establish **file-level expert presence**. They cannot establish duration. For any secondary five-second-window count, assign a point event to `floor(start_s/5)` (clamped to the last window); for positive-duration boxes, count every intersected 5-second window. Preserve a separate count of point events.

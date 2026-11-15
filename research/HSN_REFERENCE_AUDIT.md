@@ -22,6 +22,6 @@ The published archive `soundscape_data.zip` is 1,417,361,859 bytes and has MD5 `
 - All frequency bounds fall within 0–16,000 Hz, with no inverted range. One box has equal low/high frequency after source rounding. The 63 time-point boxes occur in 18 files.
 - Every file has at least one named species; the per-file distinct named-species count ranges from 1 to 8. No file or label has been excluded.
 
-## Current gate
+## Completed full-audio gate
 
-The full-audio gate is still running. `dataset/external_hsn/manifest.csv` is valid only after all 100 source FLACs have passed ZIP CRC, SHA-256, full decode and duration/channel/rate extraction. No BirdNET result or selection outcome is claimed by this audit.
+`dataset/external_hsn/manifest.csv` has exactly 100 rows and 100 distinct SHA-256 hashes. All 100 source FLACs passed ZIP CRC, size, full decode, duration/channel/rate extraction and annotation join, with **zero excluded files**. The sum of actual original FLAC bytes is **1,419,134,791**. All files are mono 32 kHz. Eighteen are 596.005344–597.002687 seconds rather than exactly 600; the other 82 are 600 seconds. No annotation extends beyond its file's actual duration. `manifest_for_birdnet.csv` adds an empty `xc_recording_id` field solely for the existing score-cache script; HSN files are not Xeno-canto recordings. A clean-runtime single-file smoke check processed a complete HSN FLAC with zero unprocessed files. No BirdNET prediction or selection outcome is claimed by this audit.
