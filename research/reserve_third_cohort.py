@@ -1,4 +1,4 @@
-"""Reserve 300 author-distinct BirdCLEF recordings by a fixed metadata rule."""
+"""Reserve 250 author-distinct BirdCLEF recordings by the fixed v2 rule."""
 from __future__ import annotations
 
 from collections import Counter, defaultdict
@@ -96,12 +96,12 @@ def main() -> None:
             selected.extend(group)
             chosen_authors.update(local_authors)
             chosen_species.append(species)
-            if len(chosen_species) == 30:
+            if len(chosen_species) == 25:
                 break
-        if len(selected) != 300 or len(chosen_species) != 30 or len(chosen_authors) != 300:
-            raise RuntimeError(f"Fixed 30x10 design unavailable: {len(chosen_species)} species, {len(selected)} files")
+        if len(selected) != 250 or len(chosen_species) != 25 or len(chosen_authors) != 250:
+            raise RuntimeError(f"Fixed 25x10 design unavailable: {len(chosen_species)} species, {len(selected)} files")
         names = [Path(member).name for _, _, member in selected]
-        if len(set(names)) != 300 or {Path(name).stem for name in names} & used_ids:
+        if len(set(names)) != 250 or {Path(name).stem for name in names} & used_ids:
             raise AssertionError("Selected ID collision")
         output = args.output_dir
         audio_dir = output / "audio"
@@ -118,7 +118,7 @@ def main() -> None:
                               "normalized_author": author, "sha256": sha256(target),
                               "bytes": target.stat().st_size})
             if index % 50 == 0:
-                print(f"Extracted and hashed {index}/300", flush=True)
+                print(f"Extracted and hashed {index}/250", flush=True)
     # Metadata is copied as source rows for inspection; validate_dataset.py
     # independently rejoins all extracted files to the original metadata CSV.
     selected_rows = [row for row, _, _ in selected]
@@ -128,7 +128,7 @@ def main() -> None:
         "archive_path": str(args.archive), "archive_bytes": args.archive.stat().st_size,
         "archive_sha256": archive_digest, "files": extracted}, indent=2) + "\n", encoding="utf-8")
     (output / "reservation.json").write_text(json.dumps({
-        "rule": "research/THIRD_COHORT_PROTOCOL.md", "seed": SEED,
+        "rule": "research/THIRD_COHORT_PROTOCOL_V2.md", "seed": SEED,
         "recordings": len(selected), "species": len(chosen_species),
         "species_names": chosen_species, "authors": len(chosen_authors),
         "prior_pilot_manifest_sha256": sha256(args.pilot_manifest),
@@ -136,7 +136,7 @@ def main() -> None:
         "metadata_sha256": sha256(args.metadata),
         "archive_sha256": archive_digest,
         "script_sha256": sha256(Path(__file__)),
-        "protocol_sha256": sha256(Path(__file__).with_name("THIRD_COHORT_PROTOCOL.md")),
+        "protocol_sha256": sha256(Path(__file__).with_name("THIRD_COHORT_PROTOCOL_V2.md")),
         "eligibility_rejection_counts": dict(failure_counts),
         "note": "No model or policy outcomes used in selection; decode validation follows separately."},
         indent=2) + "\n", encoding="utf-8")
