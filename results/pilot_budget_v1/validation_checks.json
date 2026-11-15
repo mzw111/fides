@@ -1,0 +1,11 @@
+{
+  "all_input_audio_hashes_verified": true,
+  "all_metadata_labels_reconciled": true,
+  "all_byte_caps": true,
+  "zero_budget": true,
+  "full_budget": true,
+  "deterministic_repetition": true,
+  "label_permutation_invariance": true,
+  "permutation_seed": 20261115,
+  "repeated_policy_runs": 927
+}

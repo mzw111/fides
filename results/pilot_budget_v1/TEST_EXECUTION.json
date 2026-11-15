@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-15T17:52:49.080268+00:00",
+  "command": [
+    "C:\\Users\\mzwad\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_selection_benchmark.py",
+    "-v"
+  ],
+  "cwd": "C:\\Users\\mzwad\\OneDrive\\Desktop\\Documents\\ChatGPT\\Fides\\repo_publish",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "test_audio_features_finite_deterministic_and_nontrivial (test_selection_benchmark.SelectionTests.test_audio_features_finite_deterministic_and_nontrivial) ... ok\ntest_corpus_similarity_bounded_symmetric_and_constant_safe (test_selection_benchmark.SelectionTests.test_corpus_similarity_bounded_symmetric_and_constant_safe) ... ok\ntest_every_cap_and_indivisible_files (test_selection_benchmark.SelectionTests.test_every_cap_and_indivisible_files) ... ok\ntest_facility_prefers_coverage_per_byte_and_not_duplicate (test_selection_benchmark.SelectionTests.test_facility_prefers_coverage_per_byte_and_not_duplicate) ... ok\ntest_filename_ties_and_input_order_invariance (test_selection_benchmark.SelectionTests.test_filename_ties_and_input_order_invariance) ... ok\ntest_invalid_costs_duplicates_and_unknown_policy_rejected (test_selection_benchmark.SelectionTests.test_invalid_costs_duplicates_and_unknown_policy_rejected) ... ok\ntest_randomized_label_permutation_never_changes_selections (test_selection_benchmark.SelectionTests.test_randomized_label_permutation_never_changes_selections) ... ok\ntest_species_metrics_have_independent_denominators (test_selection_benchmark.SelectionTests.test_species_metrics_have_independent_denominators) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.181s\n\nOK\n",
+  "development_history": "First development test invocation failed an overstrict test-only expectation that each policy's coverage vary under label permutation. A randomly selected single file necessarily always represents one label. Corrected assertion to require variation for at least one multi-file policy; all eight final tests pass. No data-run policy parameter changed."
+}

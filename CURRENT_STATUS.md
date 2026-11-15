@@ -1,5 +1,7 @@
 # FIDES current status
 
+Execution update, 15 November 2026: a new fixed acoustic byte-budget pilot has run on the 150-recording collection and a separate 225-recording author-disjoint collection. Results are mixed against smallest-first; no overall FIDES superiority established. See research/FINDINGS_V1.md and results/{pilot_budget_v1,reserved_budget_v1}/. Runtime load/MFCC checks now pass with a workspace Numba cache; TensorFlow/model acquisition remains outstanding. The historical audit below is retained as its original evidence context.
+
 Audit date: 2026-11-15. Status is based on supplied notebook source, saved outputs, metadata, and presentation text. Historical slides are not treated as verified implementation evidence.
 
 ## Step 1: dataset/environment validation

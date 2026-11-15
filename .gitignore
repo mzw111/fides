@@ -23,3 +23,8 @@ birdclef-2023.zip
 # Local generated scratch output
 *.log
 *.tmp
+
+# Regenerable runtime caches and locally extracted evaluation audio
+**/numba_cache/
+**/runtime_cache/
+dataset/reserved_author_disjoint/audio/

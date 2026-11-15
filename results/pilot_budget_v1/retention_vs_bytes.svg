@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640">
+<rect width="1100" height="640" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#222">
+<text x="40" y="28" font-size="20">150-recording fixed-policy study: actual OGG bytes vs metadata-label retention</text>
+<text x="40" y="51">14 species; no BirdNET, STRC, sensor/event labels, or held-out generalization claim</text>
+<text x="70" y="92" font-size="16">Species-label coverage / 14</text>
+<path d="M70,400.0H520" stroke="#eeeeee"/>
+<text x="35" y="405.0">0%</text>
+<text x="58.0" y="423">0%</text>
+<path d="M70,328.75H520" stroke="#eeeeee"/>
+<text x="35" y="333.75">25%</text>
+<text x="170.5" y="423">25%</text>
+<path d="M70,257.5H520" stroke="#eeeeee"/>
+<text x="35" y="262.5">50%</text>
+<text x="283.0" y="423">50%</text>
+<path d="M70,186.25H520" stroke="#eeeeee"/>
+<text x="35" y="191.25">75%</text>
+<text x="395.5" y="423">75%</text>
+<path d="M70,115.0H520" stroke="#eeeeee"/>
+<text x="35" y="120.0">100%</text>
+<text x="508.0" y="423">100%</text>
+<path d="M70,115V400H520" fill="none" stroke="#333"/>
+<text x="120" y="448">Selected bytes / 32,626,231 original OGG bytes</text>
+<polygon points="70.000,400.000 74.395,369.973 78.892,359.286 92.395,318.571 114.893,277.857 182.389,176.071 294.863,155.714 407.294,135.357 520.000,115.000 520.000,115.000 407.294,115.000 294.863,115.000 182.389,115.000 114.893,155.714 92.395,216.786 78.892,277.857 74.395,298.214 70.000,400.000" fill="#666666" opacity="0.15"/>
+<polyline points="70.000,400.000 74.395,340.150 78.892,316.129 92.395,260.350 114.893,204.775 182.389,146.350 294.863,127.621 407.294,119.275 520.000,115.000" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="70.000,400.000 74.292,277.857 78.511,237.143 92.350,155.714 113.586,135.357 180.216,135.357 292.058,135.357 400.673,115.000 520.000,115.000" fill="none" stroke="#be6418" stroke-width="2"/>
+<polyline points="70.000,400.000 74.362,359.286 78.967,338.929 92.410,277.857 114.921,257.500 182.310,196.429 294.791,176.071 407.411,155.714 520.000,115.000" fill="none" stroke="#368848" stroke-width="2"/>
+<polyline points="70.000,400.000 74.252,257.500 78.480,257.500 92.033,196.429 114.719,135.357 182.415,135.357 294.999,115.000 407.170,115.000 520.000,115.000" fill="none" stroke="#2464b4" stroke-width="2"/>
+<text x="605" y="92" font-size="16">Macro per-species recording retention</text>
+<path d="M605,400.0H1055" stroke="#eeeeee"/>
+<text x="570" y="405.0">0%</text>
+<text x="593.0" y="423">0%</text>
+<path d="M605,328.75H1055" stroke="#eeeeee"/>
+<text x="570" y="333.75">25%</text>
+<text x="705.5" y="423">25%</text>
+<path d="M605,257.5H1055" stroke="#eeeeee"/>
+<text x="570" y="262.5">50%</text>
+<text x="818.0" y="423">50%</text>
+<path d="M605,186.25H1055" stroke="#eeeeee"/>
+<text x="570" y="191.25">75%</text>
+<text x="930.5" y="423">75%</text>
+<path d="M605,115.0H1055" stroke="#eeeeee"/>
+<text x="570" y="120.0">100%</text>
+<text x="1043.0" y="423">100%</text>
+<path d="M605,115V400H1055" fill="none" stroke="#333"/>
+<text x="655" y="448">Selected bytes / 32,626,231 original OGG bytes</text>
+<polygon points="605.000,400.000 609.395,397.500 613.892,396.316 627.395,391.603 649.893,382.784 717.389,344.009 829.863,286.258 942.294,208.711 1055.000,115.000 1055.000,115.000 942.294,156.453 829.863,224.478 717.389,292.180 649.893,341.591 627.395,363.486 613.892,383.676 609.395,387.963 605.000,400.000" fill="#666666" opacity="0.15"/>
+<polyline points="605.000,400.000 609.395,393.721 613.892,391.034 627.395,380.996 649.893,366.224 717.389,322.916 829.863,252.585 942.294,181.695 1055.000,115.000" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="605.000,400.000 609.292,384.272 613.511,372.795 627.350,338.547 648.586,311.585 715.216,244.220 827.058,182.718 935.673,132.555 1055.000,115.000" fill="none" stroke="#be6418" stroke-width="2"/>
+<polyline points="605.000,400.000 609.362,395.476 613.967,391.364 627.410,385.362 649.921,371.655 717.310,322.007 829.791,254.253 942.411,213.663 1055.000,115.000" fill="none" stroke="#368848" stroke-width="2"/>
+<polyline points="605.000,400.000 609.252,384.248 613.480,373.764 627.033,355.098 649.719,316.306 717.415,260.140 829.999,167.555 942.170,135.041 1055.000,115.000" fill="none" stroke="#2464b4" stroke-width="2"/>
+<path d="M50,500h26" stroke="#666666" stroke-width="3"/>
+<text x="85" y="505">random</text>
+<path d="M50,525h26" stroke="#be6418" stroke-width="3"/>
+<text x="85" y="530">smallest_first</text>
+<path d="M50,550h26" stroke="#368848" stroke-width="3"/>
+<text x="85" y="555">fifo_filename_artificial</text>
+<path d="M50,575h26" stroke="#2464b4" stroke-width="3"/>
+<text x="85" y="580">acoustic_facility_per_byte</text>
+<text x="590" y="505">Random: mean and 2.5–97.5 percentile seed envelope (100 seeds).</text>
+<text x="590" y="530">Envelope describes ordering variability, not population uncertainty.</text>
+<text x="590" y="555">Caps: 0, 1, 2, 5, 10, 25, 50, 75, 100% of original bytes.</text>
+</g></svg>

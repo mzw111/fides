@@ -1,0 +1,12 @@
+{
+  "status": "verified from saved artifacts by independent table reconstruction",
+  "utc": "2026-11-15T17:52:50.086539+00:00",
+  "verification_script_sha256": "583101359505b3d9092845e7896fe43c79b2cb17430d80313658f5cb8e8e700f",
+  "original_artifact_hashes_verified": 15,
+  "selected_file_rows_checked": 139050,
+  "policy_runs_reconstructed": 927,
+  "equal_count_diagnostic_runs_reconstructed": 2700,
+  "source_snapshot_matches_executed_hash": true,
+  "tests_passed": 8,
+  "errors": []
+}

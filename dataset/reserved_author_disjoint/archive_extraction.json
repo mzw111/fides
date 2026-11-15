@@ -1,0 +1,1358 @@
+{
+  "archive_name": "birdclef-2023.zip",
+  "archive_bytes": 5273565355,
+  "note": "Per-member CRC verified and SHA256 computed. Whole archive hash not computed.",
+  "candidate_manifest_sha256": "65ad41700b2f13a2fcab0eb73aa0d9c1a133517535a7d851b93c4a6a9fd6fd7b",
+  "files": [
+    {
+      "filename": "XC18223.ogg",
+      "archive_member": "train_audio/afpwag1/XC18223.ogg",
+      "sha256": "4f92bdcaafc001a8f30a78585b205a509e0a56ef5d7dd8c8426907e81511c603",
+      "bytes": 97431
+    },
+    {
+      "filename": "XC233910.ogg",
+      "archive_member": "train_audio/afpwag1/XC233910.ogg",
+      "sha256": "8fed2b48f08dcc1a9e20757e5de36658227f53a7b884ec3f802a2522cf8c5e47",
+      "bytes": 173893
+    },
+    {
+      "filename": "XC233911.ogg",
+      "archive_member": "train_audio/afpwag1/XC233911.ogg",
+      "sha256": "bdec6cb6008fbe0acf8799563b28c7eef304b6aaf158b7082691cb9f16b0e01c",
+      "bytes": 124853
+    },
+    {
+      "filename": "XC246213.ogg",
+      "archive_member": "train_audio/afpwag1/XC246213.ogg",
+      "sha256": "6e10123d3746e92449c436715d261ca81a6e2775bd99c73a48a2a6d24427eb6c",
+      "bytes": 115427
+    },
+    {
+      "filename": "XC323352.ogg",
+      "archive_member": "train_audio/afpwag1/XC323352.ogg",
+      "sha256": "e6bf65458dc806dbb0a7c7bd4bdefc9515023b129869ef33305b28c4a8de36e2",
+      "bytes": 447710
+    },
+    {
+      "filename": "XC332024.ogg",
+      "archive_member": "train_audio/afpwag1/XC332024.ogg",
+      "sha256": "288f0ccf340d17d44a0718fe3e486b211060252fc06711114fab1c32186f8b4f",
+      "bytes": 218056
+    },
+    {
+      "filename": "XC366687.ogg",
+      "archive_member": "train_audio/afpwag1/XC366687.ogg",
+      "sha256": "f93b87691732e39be9023224f0b3085a2b67668e288c6a11dfd5610e8ab51e7a",
+      "bytes": 424049
+    },
+    {
+      "filename": "XC370112.ogg",
+      "archive_member": "train_audio/afpwag1/XC370112.ogg",
+      "sha256": "969cf0429313664c188eaeb1c67446d6620774ec695fea80fc782e91bbc4aa65",
+      "bytes": 449377
+    },
+    {
+      "filename": "XC370113.ogg",
+      "archive_member": "train_audio/afpwag1/XC370113.ogg",
+      "sha256": "469bd7a445147a88412a20161558a5005449e1e1f771687868929085a2b8c4a8",
+      "bytes": 139019
+    },
+    {
+      "filename": "XC370905.ogg",
+      "archive_member": "train_audio/afpwag1/XC370905.ogg",
+      "sha256": "05ab884bf2865b6212334d3486524b88b1dc1ecb73879411f0b602f03fb1404d",
+      "bytes": 426738
+    },
+    {
+      "filename": "XC392051.ogg",
+      "archive_member": "train_audio/afpwag1/XC392051.ogg",
+      "sha256": "535c7a673390fdd286f7e09045d8a5c173318de29f5f80cb06786bd2b256bba6",
+      "bytes": 315230
+    },
+    {
+      "filename": "XC396348.ogg",
+      "archive_member": "train_audio/afpwag1/XC396348.ogg",
+      "sha256": "21f370b6352ecd8f762832f55af7be478ce7ab57739a4df20d8630e3fdf7fc79",
+      "bytes": 198613
+    },
+    {
+      "filename": "XC397161.ogg",
+      "archive_member": "train_audio/afpwag1/XC397161.ogg",
+      "sha256": "c317fa05240f731b6a98b5092036078e6987dc615569f09fbc509223b8564a7c",
+      "bytes": 98817
+    },
+    {
+      "filename": "XC403666.ogg",
+      "archive_member": "train_audio/afpwag1/XC403666.ogg",
+      "sha256": "996e49aa10d2b451e005d511db92f5c1ca9d6b771c4fe9f63bbc3eb52cc5fc2d",
+      "bytes": 456928
+    },
+    {
+      "filename": "XC419349.ogg",
+      "archive_member": "train_audio/afpwag1/XC419349.ogg",
+      "sha256": "a6756156bea012b186849519c730b1442c7158f0c818379a9e4badfe10376827",
+      "bytes": 185528
+    },
+    {
+      "filename": "XC429064.ogg",
+      "archive_member": "train_audio/afpwag1/XC429064.ogg",
+      "sha256": "2c834335ccb6ac42a59917bea3a1c7d9c887eb21610752ca87be19f8ace98d94",
+      "bytes": 33595
+    },
+    {
+      "filename": "XC431274.ogg",
+      "archive_member": "train_audio/afpwag1/XC431274.ogg",
+      "sha256": "b8b59d0b3aaa9b0055f15b55a5101bd8d388721f3734857066deec8fc6fe23b9",
+      "bytes": 212274
+    },
+    {
+      "filename": "XC432505.ogg",
+      "archive_member": "train_audio/afpwag1/XC432505.ogg",
+      "sha256": "5cec824a4e66c86d49f0bdc419f0d3ddd2fcc35f64d04a8db921f3cab3a19f4d",
+      "bytes": 213231
+    },
+    {
+      "filename": "XC433299.ogg",
+      "archive_member": "train_audio/afpwag1/XC433299.ogg",
+      "sha256": "cdf222f4b2727e3247d1c2d9881899c7d48c6fbd282f228a06bd01c7643714e6",
+      "bytes": 580205
+    },
+    {
+      "filename": "XC442060.ogg",
+      "archive_member": "train_audio/afpwag1/XC442060.ogg",
+      "sha256": "8bced095fd72710f058579172fac794d7f074c1df7b36af1a7e7c245d9af0625",
+      "bytes": 493314
+    },
+    {
+      "filename": "XC455551.ogg",
+      "archive_member": "train_audio/afpwag1/XC455551.ogg",
+      "sha256": "8f135ba8f5d368f9231e1a4557488b618e563e40a42d886cb6606d49389bf8fa",
+      "bytes": 30928
+    },
+    {
+      "filename": "XC475106.ogg",
+      "archive_member": "train_audio/afpwag1/XC475106.ogg",
+      "sha256": "635b7499506de0b5596de65e3e3838aaffef97ed7c7f26dd6478ecd4476b5a93",
+      "bytes": 441083
+    },
+    {
+      "filename": "XC502733.ogg",
+      "archive_member": "train_audio/afpwag1/XC502733.ogg",
+      "sha256": "3429eb776e5f2adc5079844c71529646644089e9d7aaa2451f08193c085b08db",
+      "bytes": 228334
+    },
+    {
+      "filename": "XC532296.ogg",
+      "archive_member": "train_audio/afpwag1/XC532296.ogg",
+      "sha256": "093f71296b4776155bed9ed396725f2752d5c1f63c13c8948256b07bab79c9e2",
+      "bytes": 246208
+    },
+    {
+      "filename": "XC608028.ogg",
+      "archive_member": "train_audio/afpwag1/XC608028.ogg",
+      "sha256": "6ddd3d12199cbaab80d9fb78f834e346dc83833383c2dc28ce812f3f14f6d15f",
+      "bytes": 42086
+    },
+    {
+      "filename": "XC608513.ogg",
+      "archive_member": "train_audio/afpwag1/XC608513.ogg",
+      "sha256": "7c702644251ed85fd4a9d01d32e521a9efdced07448bec7e4aca68149ead8d64",
+      "bytes": 202670
+    },
+    {
+      "filename": "XC610243.ogg",
+      "archive_member": "train_audio/afpwag1/XC610243.ogg",
+      "sha256": "6920dd454d5da5606dca0e77be8b29fc5ac57f3849b9c3c7c79b621fcd1d0d33",
+      "bytes": 263789
+    },
+    {
+      "filename": "XC620809.ogg",
+      "archive_member": "train_audio/afpwag1/XC620809.ogg",
+      "sha256": "585970613ddaf5a8766ac917b2c0aefd19b750fe45c9971b7a2efb0c91ad584f",
+      "bytes": 122206
+    },
+    {
+      "filename": "XC669331.ogg",
+      "archive_member": "train_audio/afpwag1/XC669331.ogg",
+      "sha256": "1fa6d860d3cbbce49f73acd548353a679d4ea3943ea4fdd5e26c213030dd4717",
+      "bytes": 117530
+    },
+    {
+      "filename": "XC745648.ogg",
+      "archive_member": "train_audio/afpwag1/XC745648.ogg",
+      "sha256": "51ef287a475748d70d7028b617fd465a41d36cf8b2cf01a79026ed8bf96e5fef",
+      "bytes": 27760
+    },
+    {
+      "filename": "XC181844.ogg",
+      "archive_member": "train_audio/bkctch1/XC181844.ogg",
+      "sha256": "aca53cabe1283644b44abb6e51a7b87320f49abe11f64ef45bccf97e99bdad56",
+      "bytes": 95637
+    },
+    {
+      "filename": "XC200587.ogg",
+      "archive_member": "train_audio/bkctch1/XC200587.ogg",
+      "sha256": "6a10040ec19fdf5cef243af5f6c8f565e15315825f39b70cb48272ba5b7d33a5",
+      "bytes": 120852
+    },
+    {
+      "filename": "XC237234.ogg",
+      "archive_member": "train_audio/bkctch1/XC237234.ogg",
+      "sha256": "dd44055fe4e45a534c149a8c69d58190f65eda690e703254fa7b5565c29d9245",
+      "bytes": 416288
+    },
+    {
+      "filename": "XC246610.ogg",
+      "archive_member": "train_audio/bkctch1/XC246610.ogg",
+      "sha256": "dc9fc1095712f82f59adb5616a494744cce6cf49a1943593208e871c8e8a31eb",
+      "bytes": 514461
+    },
+    {
+      "filename": "XC310323.ogg",
+      "archive_member": "train_audio/bkctch1/XC310323.ogg",
+      "sha256": "bbda83c1332b2e84e09731b8f0175ea86456de902091103d9cbbb67ad653c515",
+      "bytes": 104545
+    },
+    {
+      "filename": "XC347144.ogg",
+      "archive_member": "train_audio/bkctch1/XC347144.ogg",
+      "sha256": "08bf23f85d2b53017530d8e12b6d3c00799f5a484386f611db1349f0e06c25c7",
+      "bytes": 339654
+    },
+    {
+      "filename": "XC352045.ogg",
+      "archive_member": "train_audio/bkctch1/XC352045.ogg",
+      "sha256": "bebc7b9cdf1811c1bf822461c709e717e180969e163a2643bad0afe6ff5a7ded",
+      "bytes": 442228
+    },
+    {
+      "filename": "XC371453.ogg",
+      "archive_member": "train_audio/bkctch1/XC371453.ogg",
+      "sha256": "f71618cdefc59f0bc166a3be493096d562ec56c37186841b6625bbaaffc0e5d6",
+      "bytes": 174708
+    },
+    {
+      "filename": "XC371454.ogg",
+      "archive_member": "train_audio/bkctch1/XC371454.ogg",
+      "sha256": "203a818a481a1b2ec535b5a29f1c635987c31d551260690643654cb7b0b54b10",
+      "bytes": 267991
+    },
+    {
+      "filename": "XC371456.ogg",
+      "archive_member": "train_audio/bkctch1/XC371456.ogg",
+      "sha256": "c1b614137b13c109a31e451fc1864393f73e91f8b0eb625225eaebd41873de28",
+      "bytes": 382621
+    },
+    {
+      "filename": "XC391299.ogg",
+      "archive_member": "train_audio/bkctch1/XC391299.ogg",
+      "sha256": "aa927e01e590e8111049c657f2ed872e9028597866ad276402425c05d9ae51fd",
+      "bytes": 88452
+    },
+    {
+      "filename": "XC392019.ogg",
+      "archive_member": "train_audio/bkctch1/XC392019.ogg",
+      "sha256": "e07a3091a5f13cad896fc988f51c168c77dec73fba75d162a8d547bb4076f701",
+      "bytes": 207829
+    },
+    {
+      "filename": "XC398405.ogg",
+      "archive_member": "train_audio/bkctch1/XC398405.ogg",
+      "sha256": "826e57e3bfd0129b824ac98cdde4f7f5d506f73b748e2c58d88c8aff2a700af7",
+      "bytes": 353651
+    },
+    {
+      "filename": "XC402050.ogg",
+      "archive_member": "train_audio/bkctch1/XC402050.ogg",
+      "sha256": "c7b4f6fe12ebf8ef4eb066ac85be8308b84337145544245ef310e62e33e2a0a0",
+      "bytes": 80622
+    },
+    {
+      "filename": "XC404433.ogg",
+      "archive_member": "train_audio/bkctch1/XC404433.ogg",
+      "sha256": "78827481ee9d80ed0830c9d7110e1fe6c20d5af3af494d41625565eaf0f13c60",
+      "bytes": 275899
+    },
+    {
+      "filename": "XC409427.ogg",
+      "archive_member": "train_audio/bkctch1/XC409427.ogg",
+      "sha256": "6b653259beb953b10a2c324c3b94715163f74a9bb59c5169f009ed024ecb5217",
+      "bytes": 156725
+    },
+    {
+      "filename": "XC410710.ogg",
+      "archive_member": "train_audio/bkctch1/XC410710.ogg",
+      "sha256": "abee802294de9fae0a7eb79f65aab16acd0b4438a7b6a9eea49190c9ca75461f",
+      "bytes": 376076
+    },
+    {
+      "filename": "XC432086.ogg",
+      "archive_member": "train_audio/bkctch1/XC432086.ogg",
+      "sha256": "11884bc389b8c31b00b68a223e64ffad2dd595f2fca4e5e2a29bc056bb327264",
+      "bytes": 154472
+    },
+    {
+      "filename": "XC440189.ogg",
+      "archive_member": "train_audio/bkctch1/XC440189.ogg",
+      "sha256": "8e1d8a2a5910c4946810635f9608870902417b0f6aa42feb9d21007ab78365e0",
+      "bytes": 650136
+    },
+    {
+      "filename": "XC440835.ogg",
+      "archive_member": "train_audio/bkctch1/XC440835.ogg",
+      "sha256": "0e0a7e1de89a389ad266c55d4fd738f54da1c27a06f2f4e5064e0cdaaeb0de56",
+      "bytes": 261125
+    },
+    {
+      "filename": "XC441086.ogg",
+      "archive_member": "train_audio/bkctch1/XC441086.ogg",
+      "sha256": "ba42f9608f3098e06812df2680469c39dce1713038a7f5f51861a5e9d6e5835e",
+      "bytes": 779968
+    },
+    {
+      "filename": "XC442370.ogg",
+      "archive_member": "train_audio/bkctch1/XC442370.ogg",
+      "sha256": "9c597a52a152564ea703ae241d15d483f661efdbdf862fe96dd2e5b0a1d77908",
+      "bytes": 132165
+    },
+    {
+      "filename": "XC447389.ogg",
+      "archive_member": "train_audio/bkctch1/XC447389.ogg",
+      "sha256": "408ca6551848732f540c81679bde3dcf59d4e82243d2e1a1f5b079e8f0717ffb",
+      "bytes": 110247
+    },
+    {
+      "filename": "XC490907.ogg",
+      "archive_member": "train_audio/bkctch1/XC490907.ogg",
+      "sha256": "c59da01782366354a6d99d90239b442fc67deb1d01a790b058360ec10ddf71d4",
+      "bytes": 150919
+    },
+    {
+      "filename": "XC490909.ogg",
+      "archive_member": "train_audio/bkctch1/XC490909.ogg",
+      "sha256": "e4f07c2edaf620a3fb9e3644c3e464a67d43e32e28fc5cdcc22e6b529bd51ccf",
+      "bytes": 451281
+    },
+    {
+      "filename": "XC506641.ogg",
+      "archive_member": "train_audio/bkctch1/XC506641.ogg",
+      "sha256": "c9ccadb117d71793830bf515e96c69013202872a883570d04f583a52b90213a4",
+      "bytes": 69143
+    },
+    {
+      "filename": "XC519876.ogg",
+      "archive_member": "train_audio/bkctch1/XC519876.ogg",
+      "sha256": "fca6472894595c3cd0b60b4533766bbbc35789a0ba9d828d21d80a275f112ece",
+      "bytes": 91260
+    },
+    {
+      "filename": "XC527567.ogg",
+      "archive_member": "train_audio/bkctch1/XC527567.ogg",
+      "sha256": "8791d88d761918add017b97496273e4506e699998921b00152dc589f84bf2a4b",
+      "bytes": 37836
+    },
+    {
+      "filename": "XC569107.ogg",
+      "archive_member": "train_audio/bkctch1/XC569107.ogg",
+      "sha256": "372d6fb401f3c67ac5fa26b456eb200c8d2859f0e3ba512fca0bdff5446253f5",
+      "bytes": 296616
+    },
+    {
+      "filename": "XC584045.ogg",
+      "archive_member": "train_audio/bkctch1/XC584045.ogg",
+      "sha256": "bcfcdc3250c38b24d8b90a7469d01c51280f87cdcfc2118a7c6d09a730651623",
+      "bytes": 412533
+    },
+    {
+      "filename": "XC618467.ogg",
+      "archive_member": "train_audio/bkctch1/XC618467.ogg",
+      "sha256": "2f8da1a1080ac14ea1cc6b634fd34363c7a974076bc8adeda8f91c87ac9d9be8",
+      "bytes": 334002
+    },
+    {
+      "filename": "XC640830.ogg",
+      "archive_member": "train_audio/bkctch1/XC640830.ogg",
+      "sha256": "b289ca59d97bef5fe0969e1f0add53fc6f97f50679e293641bf2b1a431251b24",
+      "bytes": 51251
+    },
+    {
+      "filename": "XC650951.ogg",
+      "archive_member": "train_audio/bkctch1/XC650951.ogg",
+      "sha256": "3242ab295d96607319bdcef398b68c1591c4513ba4c2ab35aa1bfaf125a290e4",
+      "bytes": 308886
+    },
+    {
+      "filename": "XC669621.ogg",
+      "archive_member": "train_audio/bkctch1/XC669621.ogg",
+      "sha256": "bbc8c6f7f4a9f182001ee1118631ccbd47202b19124ce60ade03f0e3d6d84f02",
+      "bytes": 417531
+    },
+    {
+      "filename": "XC669798.ogg",
+      "archive_member": "train_audio/bkctch1/XC669798.ogg",
+      "sha256": "43aa82a2544034d70e5754772a8fc025ab79f753dba5668083af0c9c282f28b3",
+      "bytes": 474979
+    },
+    {
+      "filename": "XC669802.ogg",
+      "archive_member": "train_audio/bkctch1/XC669802.ogg",
+      "sha256": "08fb9a85f34ffec857ff2a20078d702e3762471a121f5f1dece2c1cbc1c863e2",
+      "bytes": 226093
+    },
+    {
+      "filename": "XC684330.ogg",
+      "archive_member": "train_audio/bkctch1/XC684330.ogg",
+      "sha256": "d46a71feb86c124e93e8762ec933aa5f80d34a0c670f0d18eb0b67accab89c0b",
+      "bytes": 146814
+    },
+    {
+      "filename": "XC697093.ogg",
+      "archive_member": "train_audio/bkctch1/XC697093.ogg",
+      "sha256": "1d68e1fc4efdb03079b46f9c33b756f6e3d14fdd6607e5533a4bb4a8c1beacf4",
+      "bytes": 68632
+    },
+    {
+      "filename": "XC703441.ogg",
+      "archive_member": "train_audio/bkctch1/XC703441.ogg",
+      "sha256": "23ae9e97625b564f2f2a167ac17d3fa563127f8bfb9b6d61f1626ff2dfa594a6",
+      "bytes": 152399
+    },
+    {
+      "filename": "XC709757.ogg",
+      "archive_member": "train_audio/bkctch1/XC709757.ogg",
+      "sha256": "0e527c2e5dcac66cc2f421a4a283ce13759e8ec1896760c7170d986707cd6ce1",
+      "bytes": 148893
+    },
+    {
+      "filename": "XC711307.ogg",
+      "archive_member": "train_audio/bkctch1/XC711307.ogg",
+      "sha256": "ea49b3fcdf89a73aa3c3210560eaa083ffb3fd39e4c7749dea1f313e027cdcfb",
+      "bytes": 111252
+    },
+    {
+      "filename": "XC712509.ogg",
+      "archive_member": "train_audio/bkctch1/XC712509.ogg",
+      "sha256": "e46ae7c1b730d015ec0b17e78dfb37467d11184ddf9f4aa6d9063233313527f5",
+      "bytes": 137316
+    },
+    {
+      "filename": "XC718064.ogg",
+      "archive_member": "train_audio/bkctch1/XC718064.ogg",
+      "sha256": "48a1bfbdd4d0d0fd492cfea639ddc79cd4dffb33854d2075f3ffdc932a1de7e5",
+      "bytes": 120038
+    },
+    {
+      "filename": "XC719766.ogg",
+      "archive_member": "train_audio/bkctch1/XC719766.ogg",
+      "sha256": "4e55ded2f966ae094d02a28288d47bb9ed6c99a93923753d1fce46d3b56fec26",
+      "bytes": 725069
+    },
+    {
+      "filename": "XC721974.ogg",
+      "archive_member": "train_audio/bkctch1/XC721974.ogg",
+      "sha256": "4d088abe239c921fdf72b2d28ad69fe7a17ed4ae09af7ec0e6740c0434feadd3",
+      "bytes": 58940
+    },
+    {
+      "filename": "XC735026.ogg",
+      "archive_member": "train_audio/bkctch1/XC735026.ogg",
+      "sha256": "484f37ab86535b1c20d8a85b2a16287358eafa644735e7e340d32dcf586b6c93",
+      "bytes": 178861
+    },
+    {
+      "filename": "XC326584.ogg",
+      "archive_member": "train_audio/broman1/XC326584.ogg",
+      "sha256": "1db3d47ae19d17e06d24a2eeea2acc5a156a1b80485dd5978a9969c205209106",
+      "bytes": 55711
+    },
+    {
+      "filename": "XC348467.ogg",
+      "archive_member": "train_audio/broman1/XC348467.ogg",
+      "sha256": "071018523eb5ef18f8260e817b16cd405a296d930cddcc5483338541fe1fe667",
+      "bytes": 52259
+    },
+    {
+      "filename": "XC368136.ogg",
+      "archive_member": "train_audio/broman1/XC368136.ogg",
+      "sha256": "e34f76201dd28bfa1623bce4cb125486cee99127cb06ad17b6ac269f94ded764",
+      "bytes": 1015776
+    },
+    {
+      "filename": "XC429753.ogg",
+      "archive_member": "train_audio/broman1/XC429753.ogg",
+      "sha256": "86901ed1db099b3e0aa875519535f3bd9a5ab67215337193f2562b5d55973d75",
+      "bytes": 522422
+    },
+    {
+      "filename": "XC429755.ogg",
+      "archive_member": "train_audio/broman1/XC429755.ogg",
+      "sha256": "a22d43b2ca07a761eedc82a51245d8e21b96274e8f5a4d4b2338f261929add40",
+      "bytes": 428572
+    },
+    {
+      "filename": "XC445070.ogg",
+      "archive_member": "train_audio/broman1/XC445070.ogg",
+      "sha256": "063c3d5d8d17670ab22f5f4cb4f46f00241de5ba77b95fbd1429bf238f333537",
+      "bytes": 195479
+    },
+    {
+      "filename": "XC453157.ogg",
+      "archive_member": "train_audio/broman1/XC453157.ogg",
+      "sha256": "87d05efa97d5bb7f32308031bf5ec0827c8091966dc994480059d845eaaeabf2",
+      "bytes": 416711
+    },
+    {
+      "filename": "XC482963.ogg",
+      "archive_member": "train_audio/broman1/XC482963.ogg",
+      "sha256": "665fe706239a27b9765f255a1843ba9af764988e3526fa86c4e6f6ac00205b5b",
+      "bytes": 33505
+    },
+    {
+      "filename": "XC585261.ogg",
+      "archive_member": "train_audio/broman1/XC585261.ogg",
+      "sha256": "706c5ecbcd859c309c10f56c5b2a6ebd098c81b68d451dfdfaefaf22fb087c4b",
+      "bytes": 110131
+    },
+    {
+      "filename": "XC605875.ogg",
+      "archive_member": "train_audio/broman1/XC605875.ogg",
+      "sha256": "5e022b9d9317a07bd711faf5f658dded1c8f8a9fddd3da2b258c824dd9384c24",
+      "bytes": 581582
+    },
+    {
+      "filename": "XC645337.ogg",
+      "archive_member": "train_audio/broman1/XC645337.ogg",
+      "sha256": "ea244f5f7634cd0c86d777cb68b28f364c03ba085cc564099274805f0853087f",
+      "bytes": 154167
+    },
+    {
+      "filename": "XC659643.ogg",
+      "archive_member": "train_audio/broman1/XC659643.ogg",
+      "sha256": "57747cdf9e26c9bedcf26499c4be6d81a48abe03d9a0cf13096972e38ed9eb9c",
+      "bytes": 100248
+    },
+    {
+      "filename": "XC667407.ogg",
+      "archive_member": "train_audio/broman1/XC667407.ogg",
+      "sha256": "96362b1d5a723e5a031ea4bf01bc0e0a6bb99e78d7bf8ca59e4f9f80f5f521a4",
+      "bytes": 51877
+    },
+    {
+      "filename": "XC755468.ogg",
+      "archive_member": "train_audio/broman1/XC755468.ogg",
+      "sha256": "50df1ffc86aad9bbc210688fbb1f25ce27ef219e7171c4cab39b7addcbfa7dff",
+      "bytes": 681971
+    },
+    {
+      "filename": "XC419749.ogg",
+      "archive_member": "train_audio/chtapa3/XC419749.ogg",
+      "sha256": "6f191f75971b63d704cd3359d922d95d90917ea0934485110b196d73c17afc22",
+      "bytes": 139008
+    },
+    {
+      "filename": "XC433321.ogg",
+      "archive_member": "train_audio/chtapa3/XC433321.ogg",
+      "sha256": "943219412f20249e57ecee23fd7c018ea24141864313879a9886d769976100b6",
+      "bytes": 291481
+    },
+    {
+      "filename": "XC467604.ogg",
+      "archive_member": "train_audio/chtapa3/XC467604.ogg",
+      "sha256": "0aba7d96a63379a30e509a6f63ef71d3be067a612607cb137859ff0f5780fa0d",
+      "bytes": 105157
+    },
+    {
+      "filename": "XC541546.ogg",
+      "archive_member": "train_audio/chtapa3/XC541546.ogg",
+      "sha256": "623ac66e8282fc62fd774f634a0a073258f8bca27be2a53ed2362ee0e40a122c",
+      "bytes": 171433
+    },
+    {
+      "filename": "XC608263.ogg",
+      "archive_member": "train_audio/chtapa3/XC608263.ogg",
+      "sha256": "83608de64dc8ab2be500c7d8acac2866c6d4eba23292c17de3c5ad7d9bfb15c1",
+      "bytes": 366662
+    },
+    {
+      "filename": "XC701935.ogg",
+      "archive_member": "train_audio/chtapa3/XC701935.ogg",
+      "sha256": "3f24594aee4e3b27e3d2ac4c18ea452cf6db6483515492d092c742b423ebbcc8",
+      "bytes": 105949
+    },
+    {
+      "filename": "XC703424.ogg",
+      "archive_member": "train_audio/chtapa3/XC703424.ogg",
+      "sha256": "0daf2554bd8212d42c874df6e51bc6925052fce6646f991e178f4e51186717a7",
+      "bytes": 148526
+    },
+    {
+      "filename": "XC703484.ogg",
+      "archive_member": "train_audio/chtapa3/XC703484.ogg",
+      "sha256": "cc15ca3bcbbcc09b0e4f142d62591895aca6a3ade334fd2e86efe67784eb97ea",
+      "bytes": 380515
+    },
+    {
+      "filename": "XC703486.ogg",
+      "archive_member": "train_audio/chtapa3/XC703486.ogg",
+      "sha256": "281aa98812c03b266d9039eeec3f73d24ddd10adb1c86c19bc08aad13727f8de",
+      "bytes": 214148
+    },
+    {
+      "filename": "XC704473.ogg",
+      "archive_member": "train_audio/chtapa3/XC704473.ogg",
+      "sha256": "b03dd0ae7e66fa26ad281a8e1739a495b58b4b6c8bcaba923086a401d8b83cad",
+      "bytes": 303524
+    },
+    {
+      "filename": "XC470844.ogg",
+      "archive_member": "train_audio/chucis1/XC470844.ogg",
+      "sha256": "8d03b38d095e816d89e2ac8df7547406c6583bacd3b44d4962b2ea20768260f9",
+      "bytes": 79627
+    },
+    {
+      "filename": "XC537319.ogg",
+      "archive_member": "train_audio/chucis1/XC537319.ogg",
+      "sha256": "438d15f6ff1c0a74415c59e7762a38956d27a9d00fa04434abcde17b44ffb3f8",
+      "bytes": 123472
+    },
+    {
+      "filename": "XC703489.ogg",
+      "archive_member": "train_audio/chucis1/XC703489.ogg",
+      "sha256": "9e77e668fff19c6dbfc6cfabd95f683a12c026fcaf7d38a9d5cc2fb2f1ced29a",
+      "bytes": 322124
+    },
+    {
+      "filename": "XC704484.ogg",
+      "archive_member": "train_audio/chucis1/XC704484.ogg",
+      "sha256": "c504ebd4100f074bdb8706957ff2339cb731bde29ced78f660edddfdf5ffae9c",
+      "bytes": 275213
+    },
+    {
+      "filename": "XC213628.ogg",
+      "archive_member": "train_audio/eswdov1/XC213628.ogg",
+      "sha256": "cb21b50fbdeb978ccda12132952af2360276127d6a900a894ee511cbc89615d1",
+      "bytes": 119431
+    },
+    {
+      "filename": "XC221545.ogg",
+      "archive_member": "train_audio/eswdov1/XC221545.ogg",
+      "sha256": "c4f3f75608843d986e4e7cdcd0744711fa6384b621d7dbfc95d35f45d8b483ee",
+      "bytes": 106796
+    },
+    {
+      "filename": "XC240625.ogg",
+      "archive_member": "train_audio/eswdov1/XC240625.ogg",
+      "sha256": "2084d8996ae2034cf8c6f7f27f6392556ea3e60bedbad9cb4538f91bd6f9363a",
+      "bytes": 249174
+    },
+    {
+      "filename": "XC336628.ogg",
+      "archive_member": "train_audio/eswdov1/XC336628.ogg",
+      "sha256": "8177b86f9f6a739ddecffabdc16e9cdfc787d8729a4a1daa539d380a75d82950",
+      "bytes": 231759
+    },
+    {
+      "filename": "XC341997.ogg",
+      "archive_member": "train_audio/eswdov1/XC341997.ogg",
+      "sha256": "330ef07528433e37692a84cb76252ac4ccbc8e68f8f3abd3d9ab042fe102a3fd",
+      "bytes": 168863
+    },
+    {
+      "filename": "XC364462.ogg",
+      "archive_member": "train_audio/eswdov1/XC364462.ogg",
+      "sha256": "4d087ca03ed044e99d1e667e9016c87d8690afdac29fc141dea6a81da8a1588e",
+      "bytes": 381921
+    },
+    {
+      "filename": "XC382276.ogg",
+      "archive_member": "train_audio/eswdov1/XC382276.ogg",
+      "sha256": "a5c892c0438089214598c2d9dcd2032e7b848361fd4798267f686ef714b92e70",
+      "bytes": 555718
+    },
+    {
+      "filename": "XC382938.ogg",
+      "archive_member": "train_audio/eswdov1/XC382938.ogg",
+      "sha256": "06aac6afc648b6b906239cd03270528ea30b5fe6cad8bc0ba513d78837b41374",
+      "bytes": 303662
+    },
+    {
+      "filename": "XC382939.ogg",
+      "archive_member": "train_audio/eswdov1/XC382939.ogg",
+      "sha256": "58cd81c43ed6bb125808bdc3f15c11dc96c4e50ce7c5c63a981a290494f49b43",
+      "bytes": 502933
+    },
+    {
+      "filename": "XC442488.ogg",
+      "archive_member": "train_audio/eswdov1/XC442488.ogg",
+      "sha256": "06b3712793dfc3fe1e40c9754ac0f1884a7df480951d90c057a4f857fce26903",
+      "bytes": 288102
+    },
+    {
+      "filename": "XC442490.ogg",
+      "archive_member": "train_audio/eswdov1/XC442490.ogg",
+      "sha256": "886d5d6f537d81700adb2e58dad8dfc4095909f48be37c7bd15b9bfe6de344d1",
+      "bytes": 249446
+    },
+    {
+      "filename": "XC442491.ogg",
+      "archive_member": "train_audio/eswdov1/XC442491.ogg",
+      "sha256": "f25aaa67512ceeda4ba297cdb565bd8c709a3212999689b7e7b1c18bdfc2b587",
+      "bytes": 535865
+    },
+    {
+      "filename": "XC442494.ogg",
+      "archive_member": "train_audio/eswdov1/XC442494.ogg",
+      "sha256": "81ed1bf1e728ee2d25a6818cd3efef00180fc910c98eb273ee7b8aacd523bc89",
+      "bytes": 423869
+    },
+    {
+      "filename": "XC460597.ogg",
+      "archive_member": "train_audio/eswdov1/XC460597.ogg",
+      "sha256": "5071798bc8d5ea820c58296439bb48d67b7c8de6c9dde73ed3a32168a4c89bec",
+      "bytes": 224285
+    },
+    {
+      "filename": "XC492925.ogg",
+      "archive_member": "train_audio/eswdov1/XC492925.ogg",
+      "sha256": "3ab5b0897848d010ae9b29b3fefac5f8a7555c3c937d0907a3e445283cbac0e0",
+      "bytes": 84403
+    },
+    {
+      "filename": "XC494682.ogg",
+      "archive_member": "train_audio/eswdov1/XC494682.ogg",
+      "sha256": "9d74cee92e069089d6b796f1e6a3bf020171082e1ac57531462012adeef758ad",
+      "bytes": 314158
+    },
+    {
+      "filename": "XC496881.ogg",
+      "archive_member": "train_audio/eswdov1/XC496881.ogg",
+      "sha256": "459bfa28131766382633d643417a98dd46ddfe4b4d0aabb11abc468a080c48af",
+      "bytes": 88170
+    },
+    {
+      "filename": "XC504237.ogg",
+      "archive_member": "train_audio/eswdov1/XC504237.ogg",
+      "sha256": "f6a8e628364ce74f616a2a3f1f3ea887df47f2957697cb0356d78cfc2180f074",
+      "bytes": 220871
+    },
+    {
+      "filename": "XC505568.ogg",
+      "archive_member": "train_audio/eswdov1/XC505568.ogg",
+      "sha256": "e4b497a2f85ee66a2e806cf33a6632864beebe7f016799b7da0a06e28fbfab0e",
+      "bytes": 88480
+    },
+    {
+      "filename": "XC513800.ogg",
+      "archive_member": "train_audio/eswdov1/XC513800.ogg",
+      "sha256": "ad4a87682de298810c173aec95b28e097885a70395968519aa9c7c9426396bde",
+      "bytes": 89827
+    },
+    {
+      "filename": "XC532294.ogg",
+      "archive_member": "train_audio/eswdov1/XC532294.ogg",
+      "sha256": "67a325def9bb0ffffaa6a9c663e182f552c0ddf7db7915bf37ab95969ad2c9ee",
+      "bytes": 216146
+    },
+    {
+      "filename": "XC608031.ogg",
+      "archive_member": "train_audio/eswdov1/XC608031.ogg",
+      "sha256": "33daa4531ffed6335956f6ac0e75cc4471fc039198216deb41907cc05adb7d5a",
+      "bytes": 105225
+    },
+    {
+      "filename": "XC608036.ogg",
+      "archive_member": "train_audio/eswdov1/XC608036.ogg",
+      "sha256": "6d6e2225a2e81b5069e25cfdfbe2194c4734ac3b8f98abb2193dc909dc386fa5",
+      "bytes": 279654
+    },
+    {
+      "filename": "XC632124.ogg",
+      "archive_member": "train_audio/eswdov1/XC632124.ogg",
+      "sha256": "b222682fae72644a18638acdaa4ebb7bea4fe52ae1953c15f3bfa89eec298f01",
+      "bytes": 189219
+    },
+    {
+      "filename": "XC633777.ogg",
+      "archive_member": "train_audio/eswdov1/XC633777.ogg",
+      "sha256": "af37bbb3083bf8750bb5ed5167d685ad4b1fcbd24a0711a8319186016766cf38",
+      "bytes": 291844
+    },
+    {
+      "filename": "XC633778.ogg",
+      "archive_member": "train_audio/eswdov1/XC633778.ogg",
+      "sha256": "ed631034e86edbd7af1f14ee4e9868d7abef861d3d7f29f3d940baad85047d13",
+      "bytes": 464848
+    },
+    {
+      "filename": "XC304824.ogg",
+      "archive_member": "train_audio/yertin1/XC304824.ogg",
+      "sha256": "a01e6fc3e2625b03b6ad391668463d75657ac6e67add8ce33ba1c7ef110af624",
+      "bytes": 118758
+    },
+    {
+      "filename": "XC323393.ogg",
+      "archive_member": "train_audio/yertin1/XC323393.ogg",
+      "sha256": "e26bef3f7ae1f8e24cad99fa38e92a2cd783e26e6818e354a67259c4a898b474",
+      "bytes": 71214
+    },
+    {
+      "filename": "XC343629.ogg",
+      "archive_member": "train_audio/yertin1/XC343629.ogg",
+      "sha256": "00a8fc1784097177cfbc728eb3c1f2316ee21274fc93e7f361eadeb0ed3cce03",
+      "bytes": 174811
+    },
+    {
+      "filename": "XC356230.ogg",
+      "archive_member": "train_audio/yertin1/XC356230.ogg",
+      "sha256": "65b2e6ebc85c100c67d811e5840ef0d846a0ecdf395fce71b3623c729fa54ca2",
+      "bytes": 60491
+    },
+    {
+      "filename": "XC356232.ogg",
+      "archive_member": "train_audio/yertin1/XC356232.ogg",
+      "sha256": "c6c782b17fa639aa72a2042f4403890cf409871a90b8a10b94b6a996d19df934",
+      "bytes": 264271
+    },
+    {
+      "filename": "XC361407.ogg",
+      "archive_member": "train_audio/yertin1/XC361407.ogg",
+      "sha256": "b25ccdf72ac8bf1c7cf3e337e3f6dc4db5d117f7801017becfdcf49072cca8b0",
+      "bytes": 183151
+    },
+    {
+      "filename": "XC371859.ogg",
+      "archive_member": "train_audio/yertin1/XC371859.ogg",
+      "sha256": "7ceeab1b4e41e5a5f4af1a73d143ab6057f8a4995cdbf780939410959469d4a4",
+      "bytes": 399418
+    },
+    {
+      "filename": "XC419636.ogg",
+      "archive_member": "train_audio/yertin1/XC419636.ogg",
+      "sha256": "61aaf0a75d3ea48caeb7a54dd0b8a47456ee67c45164a2ecb6fd6d36f46e37ca",
+      "bytes": 727473
+    },
+    {
+      "filename": "XC442036.ogg",
+      "archive_member": "train_audio/yertin1/XC442036.ogg",
+      "sha256": "8af2ada5b3b55363445213547a81a26cb3a0b0a5986163c6619605ef211cf85f",
+      "bytes": 88994
+    },
+    {
+      "filename": "XC460510.ogg",
+      "archive_member": "train_audio/yertin1/XC460510.ogg",
+      "sha256": "98a9783efeed3c70eca263586100204bfa231ddb9046088095d6cbbdcae26d34",
+      "bytes": 56486
+    },
+    {
+      "filename": "XC467158.ogg",
+      "archive_member": "train_audio/yertin1/XC467158.ogg",
+      "sha256": "8a7a2d63e0bd32be2a8260712f3059ff14d706b7593e959aa4815ba4704326d0",
+      "bytes": 316529
+    },
+    {
+      "filename": "XC467987.ogg",
+      "archive_member": "train_audio/yertin1/XC467987.ogg",
+      "sha256": "7c5b0420da83141e038a6f1af445f4655bee0559e7efdc615683d7aae0046115",
+      "bytes": 156043
+    },
+    {
+      "filename": "XC467988.ogg",
+      "archive_member": "train_audio/yertin1/XC467988.ogg",
+      "sha256": "4aa0d3cbeafd958ee4a96f4c5a729fe6f1c4534675245c9780cfa608429febba",
+      "bytes": 134107
+    },
+    {
+      "filename": "XC468000.ogg",
+      "archive_member": "train_audio/yertin1/XC468000.ogg",
+      "sha256": "a7eafcfd6fb3b0770e89c7b40ce33d6ed9ae0d35580c181caa46bdc503be48c9",
+      "bytes": 21051
+    },
+    {
+      "filename": "XC468001.ogg",
+      "archive_member": "train_audio/yertin1/XC468001.ogg",
+      "sha256": "b7755523ac8314464ae5b96161ec2eaa20f7e14c5481b5199d5c70b058b4dc4d",
+      "bytes": 222963
+    },
+    {
+      "filename": "XC488148.ogg",
+      "archive_member": "train_audio/yertin1/XC488148.ogg",
+      "sha256": "441430ef61dd5415490366dd3056d12a17d2755ed00cacac094e0fb6d51e1bd7",
+      "bytes": 688837
+    },
+    {
+      "filename": "XC489010.ogg",
+      "archive_member": "train_audio/yertin1/XC489010.ogg",
+      "sha256": "e26f9f3bf86e75dc3206bdeb1e333172eb0087057953e79296d91817b3c51a62",
+      "bytes": 53151
+    },
+    {
+      "filename": "XC492366.ogg",
+      "archive_member": "train_audio/yertin1/XC492366.ogg",
+      "sha256": "bd0cad61ff2e70c0a7e5177468f7c99efb5298ec1aa48b8400a99c62da4bcc6f",
+      "bytes": 65792
+    },
+    {
+      "filename": "XC498562.ogg",
+      "archive_member": "train_audio/yertin1/XC498562.ogg",
+      "sha256": "ef99bc7b9e089861f0b66247607f875796a46bf19834f4c2aa7775ce43e536ee",
+      "bytes": 457936
+    },
+    {
+      "filename": "XC504171.ogg",
+      "archive_member": "train_audio/yertin1/XC504171.ogg",
+      "sha256": "11e94627e7788ef115541c721fd3464bf92af42873f6a685ff3aa2e2de768a91",
+      "bytes": 153731
+    },
+    {
+      "filename": "XC530155.ogg",
+      "archive_member": "train_audio/yertin1/XC530155.ogg",
+      "sha256": "62e975c99d78d3688005e4eb0aeca57687ef37f89992d9afab1e62c04c70e5ef",
+      "bytes": 200427
+    },
+    {
+      "filename": "XC530239.ogg",
+      "archive_member": "train_audio/yertin1/XC530239.ogg",
+      "sha256": "af36901d4e903eee3e35c2986869526d1747ba12d5f5ea0cd417e1587660f51a",
+      "bytes": 118421
+    },
+    {
+      "filename": "XC539461.ogg",
+      "archive_member": "train_audio/yertin1/XC539461.ogg",
+      "sha256": "4c97ec47ed5865332239067f5c5c0150375389e2eb096e8d6a287afc0aa9e188",
+      "bytes": 126428
+    },
+    {
+      "filename": "XC567857.ogg",
+      "archive_member": "train_audio/yertin1/XC567857.ogg",
+      "sha256": "65a707eebe1a6311b13b00f55d159bc7b8b62f1f0d419582bbfccf5a60fe8159",
+      "bytes": 289669
+    },
+    {
+      "filename": "XC605848.ogg",
+      "archive_member": "train_audio/yertin1/XC605848.ogg",
+      "sha256": "83623aa4857c4dcbfbea62431605c3d1191b852195f1493fecddb4d5758caca3",
+      "bytes": 104887
+    },
+    {
+      "filename": "XC608039.ogg",
+      "archive_member": "train_audio/yertin1/XC608039.ogg",
+      "sha256": "2f13b9ee410411b8d0c363cf39495249c9a3c879b9e418aaf2192db86a959de2",
+      "bytes": 433513
+    },
+    {
+      "filename": "XC608040.ogg",
+      "archive_member": "train_audio/yertin1/XC608040.ogg",
+      "sha256": "6876deb8715a9e528f87fa845019c10a06014cbf89b1feb3cc9dd93804bb0a27",
+      "bytes": 632574
+    },
+    {
+      "filename": "XC608590.ogg",
+      "archive_member": "train_audio/yertin1/XC608590.ogg",
+      "sha256": "677e0acf8866591e17a48714ac8c660e6b10630c779051147af5826b2dcc0739",
+      "bytes": 68828
+    },
+    {
+      "filename": "XC620815.ogg",
+      "archive_member": "train_audio/yertin1/XC620815.ogg",
+      "sha256": "26da35581a5bf4090f20ec77fe48b223c8f733f13370496e71d18e78fc3ab942",
+      "bytes": 151257
+    },
+    {
+      "filename": "XC620987.ogg",
+      "archive_member": "train_audio/yertin1/XC620987.ogg",
+      "sha256": "c20f56992425dbd8f85af913561f702bf387bf79246f35984401f0b271f70b27",
+      "bytes": 77088
+    },
+    {
+      "filename": "XC621156.ogg",
+      "archive_member": "train_audio/yertin1/XC621156.ogg",
+      "sha256": "3f2dab5218b8d331b4c901edee4ef06ff0dc3ca57d7291a4f7bb3c82c5863ba4",
+      "bytes": 244891
+    },
+    {
+      "filename": "XC633669.ogg",
+      "archive_member": "train_audio/yertin1/XC633669.ogg",
+      "sha256": "3521463516bbb4df07ed43784c7f9bace508760c927cd28ac0b6324b675c8b7f",
+      "bytes": 813367
+    },
+    {
+      "filename": "XC633670.ogg",
+      "archive_member": "train_audio/yertin1/XC633670.ogg",
+      "sha256": "80dd915b420cc2d85e1457e1cf33d43c256a7bb99c7d1af18a6bc96ef055a205",
+      "bytes": 216114
+    },
+    {
+      "filename": "XC633671.ogg",
+      "archive_member": "train_audio/yertin1/XC633671.ogg",
+      "sha256": "52cece568d443ebcf6e799d39c4b00085577b9da2562237e5298ffa45cdd20c8",
+      "bytes": 2056043
+    },
+    {
+      "filename": "XC633674.ogg",
+      "archive_member": "train_audio/yertin1/XC633674.ogg",
+      "sha256": "7e179a10d70f713c052a3985d1a36a5387a37836c658ae0d773480c527653e07",
+      "bytes": 599455
+    },
+    {
+      "filename": "XC633675.ogg",
+      "archive_member": "train_audio/yertin1/XC633675.ogg",
+      "sha256": "aad8366fc7a91d15a96df21343660b97e4ed3777fbc3d198d47aab2c443a5c38",
+      "bytes": 711691
+    },
+    {
+      "filename": "XC633677.ogg",
+      "archive_member": "train_audio/yertin1/XC633677.ogg",
+      "sha256": "4859e3b683e653b89b846a75ce3495f0aab7ce93565ad8cdf38898f670e39d5c",
+      "bytes": 416555
+    },
+    {
+      "filename": "XC633678.ogg",
+      "archive_member": "train_audio/yertin1/XC633678.ogg",
+      "sha256": "6d1f306da128b88791248e1d45e477d7423e841e69265044b36387a5b15975ee",
+      "bytes": 328861
+    },
+    {
+      "filename": "XC633679.ogg",
+      "archive_member": "train_audio/yertin1/XC633679.ogg",
+      "sha256": "9bfa820d885c4516759aa2cb956ae1dc55acd1240c59b28769519e6a7078048d",
+      "bytes": 521650
+    },
+    {
+      "filename": "XC633680.ogg",
+      "archive_member": "train_audio/yertin1/XC633680.ogg",
+      "sha256": "4cff0e7a2c936f8a637354e23119f510682c2eb15c307b29706d1b660c639741",
+      "bytes": 427216
+    },
+    {
+      "filename": "XC633683.ogg",
+      "archive_member": "train_audio/yertin1/XC633683.ogg",
+      "sha256": "382a456b5e981e561d3dc24b69a15a5313372fcf6d335ed6929162c7820e7f8c",
+      "bytes": 169820
+    },
+    {
+      "filename": "XC633684.ogg",
+      "archive_member": "train_audio/yertin1/XC633684.ogg",
+      "sha256": "7c7ce5e466869a2e90d2398405fdda551434ae6d79757b25d1aa6b603e223e5b",
+      "bytes": 28917
+    },
+    {
+      "filename": "XC633685.ogg",
+      "archive_member": "train_audio/yertin1/XC633685.ogg",
+      "sha256": "a4dbafdb560dac9d9bc0c29df2d17b79c36ee57f3231459c7f4cc73ddf32a3ff",
+      "bytes": 153053
+    },
+    {
+      "filename": "XC633687.ogg",
+      "archive_member": "train_audio/yertin1/XC633687.ogg",
+      "sha256": "e0f47844100ff612aa91b14a110d14be3fe0993b4805da88654b150746bc2dda",
+      "bytes": 83425
+    },
+    {
+      "filename": "XC633706.ogg",
+      "archive_member": "train_audio/yertin1/XC633706.ogg",
+      "sha256": "f80978ff840f148fc462e9ece0069091e59737d0cabcea171bcf63b926f06e43",
+      "bytes": 62033
+    },
+    {
+      "filename": "XC633718.ogg",
+      "archive_member": "train_audio/yertin1/XC633718.ogg",
+      "sha256": "e5132f76922ca385e76329213d033278194471196e593bbe4f5f95c36eb793cd",
+      "bytes": 36115
+    },
+    {
+      "filename": "XC633720.ogg",
+      "archive_member": "train_audio/yertin1/XC633720.ogg",
+      "sha256": "99af5614a81c2da28b89f0b2a62db71ef3cfa6c0c01f0cc71040cf69601f9694",
+      "bytes": 138574
+    },
+    {
+      "filename": "XC633721.ogg",
+      "archive_member": "train_audio/yertin1/XC633721.ogg",
+      "sha256": "ebdf0b53733266894158848648e0e245be935e89069a5c28cb4fdbbbdac96232",
+      "bytes": 149881
+    },
+    {
+      "filename": "XC633722.ogg",
+      "archive_member": "train_audio/yertin1/XC633722.ogg",
+      "sha256": "04c487be90e7ad60898e326ceaf8eef525f66c682720a465b7e3b6ebebc7fc38",
+      "bytes": 43878
+    },
+    {
+      "filename": "XC633768.ogg",
+      "archive_member": "train_audio/yertin1/XC633768.ogg",
+      "sha256": "a5f3a4201b3091795aa4c8d71d9d003e843bb36f9ce80ebfa3249e5804265264",
+      "bytes": 122464
+    },
+    {
+      "filename": "XC633772.ogg",
+      "archive_member": "train_audio/yertin1/XC633772.ogg",
+      "sha256": "d7afae0b01fe6459922cc7fda7a62bf0b985cea8b210ce290a75ae799233e6d4",
+      "bytes": 703082
+    },
+    {
+      "filename": "XC633774.ogg",
+      "archive_member": "train_audio/yertin1/XC633774.ogg",
+      "sha256": "23ae8f898b0e295ce151944900075f9a64be2618fa720eba73cb940835d446a6",
+      "bytes": 65090
+    },
+    {
+      "filename": "XC633812.ogg",
+      "archive_member": "train_audio/yertin1/XC633812.ogg",
+      "sha256": "f97df0dbb785a9dc18657d287b82e7d2dac123f9bd0cebaf7ab3bef8f2b28f7d",
+      "bytes": 132088
+    },
+    {
+      "filename": "XC633813.ogg",
+      "archive_member": "train_audio/yertin1/XC633813.ogg",
+      "sha256": "87f0ba04b9d73042b50bdbae80c260e4c0ad1d49307033d49fb31291adf5a8c7",
+      "bytes": 224320
+    },
+    {
+      "filename": "XC633814.ogg",
+      "archive_member": "train_audio/yertin1/XC633814.ogg",
+      "sha256": "081da2185b3779aff3be508bc1aef27fadb861c677964736a1913f1683a688db",
+      "bytes": 292047
+    },
+    {
+      "filename": "XC633815.ogg",
+      "archive_member": "train_audio/yertin1/XC633815.ogg",
+      "sha256": "b205f903ad0945cbf97b79d2bdcfaf8d708d81e6286ddc8f6ac19c21e6ae0d19",
+      "bytes": 430028
+    },
+    {
+      "filename": "XC633816.ogg",
+      "archive_member": "train_audio/yertin1/XC633816.ogg",
+      "sha256": "84247ea21e60408d41683ddf2424db29d521d8eb9ede34349793c9343b483c64",
+      "bytes": 180884
+    },
+    {
+      "filename": "XC633818.ogg",
+      "archive_member": "train_audio/yertin1/XC633818.ogg",
+      "sha256": "a54d3703573c343218196838d1260e1c5ce7713a8a577db46bc5c75102529e94",
+      "bytes": 67274
+    },
+    {
+      "filename": "XC633821.ogg",
+      "archive_member": "train_audio/yertin1/XC633821.ogg",
+      "sha256": "1160e22403913fddce2be0d051f08e0b0105a38af0b531788379b2a18222913c",
+      "bytes": 89331
+    },
+    {
+      "filename": "XC633838.ogg",
+      "archive_member": "train_audio/yertin1/XC633838.ogg",
+      "sha256": "b13cee8ed0ca7aabb531026d90edd72c53eb45376fded2c78ca0eb748e1cad36",
+      "bytes": 361386
+    },
+    {
+      "filename": "XC633841.ogg",
+      "archive_member": "train_audio/yertin1/XC633841.ogg",
+      "sha256": "84f7d2f3ec04c074579415de3026f47bffe057b8fd002eddbb274a26372f6df2",
+      "bytes": 95581
+    },
+    {
+      "filename": "XC633842.ogg",
+      "archive_member": "train_audio/yertin1/XC633842.ogg",
+      "sha256": "48dbfffeaab54bc327d63a1554b6db3e30dfa7028bd9797e53d72b4335190ff8",
+      "bytes": 122675
+    },
+    {
+      "filename": "XC633850.ogg",
+      "archive_member": "train_audio/yertin1/XC633850.ogg",
+      "sha256": "cae85cb3901da854e150ae06e5811deb6ad463911349054e83ecc6048db4480e",
+      "bytes": 380469
+    },
+    {
+      "filename": "XC633858.ogg",
+      "archive_member": "train_audio/yertin1/XC633858.ogg",
+      "sha256": "430485944b13af51eb755e3cf8d0621c7fd80a9e7bfa08e644f65b463e0ceca8",
+      "bytes": 226901
+    },
+    {
+      "filename": "XC633862.ogg",
+      "archive_member": "train_audio/yertin1/XC633862.ogg",
+      "sha256": "a12c9bf091de9c0d0761b43c0a70888a26596eb7a851f4c21d5dc3d8a5aab002",
+      "bytes": 515133
+    },
+    {
+      "filename": "XC633863.ogg",
+      "archive_member": "train_audio/yertin1/XC633863.ogg",
+      "sha256": "a14053d133f5d5d26a62e1b7455d4365ba41f66d035d2f1d40362c60879a616f",
+      "bytes": 234366
+    },
+    {
+      "filename": "XC633871.ogg",
+      "archive_member": "train_audio/yertin1/XC633871.ogg",
+      "sha256": "de46de9f83a40c3239af1ca742d8e8f39e9105d0b53b42fb365059143ce257fe",
+      "bytes": 57798
+    },
+    {
+      "filename": "XC633892.ogg",
+      "archive_member": "train_audio/yertin1/XC633892.ogg",
+      "sha256": "196f21020dc3b1eaa3588d72563086cee14b4f82459cac130a4ba72d281b8f6f",
+      "bytes": 305662
+    },
+    {
+      "filename": "XC634067.ogg",
+      "archive_member": "train_audio/yertin1/XC634067.ogg",
+      "sha256": "d22042ab104440e7db454d4e9eb40bcb466ce1d1a55c313913f36f4f22c27ed7",
+      "bytes": 62242
+    },
+    {
+      "filename": "XC634068.ogg",
+      "archive_member": "train_audio/yertin1/XC634068.ogg",
+      "sha256": "26fae82ba2a779114e1a61ffc3b3f37c0a7b209b6fa24bf28b877d7b3bbc3766",
+      "bytes": 103241
+    },
+    {
+      "filename": "XC634070.ogg",
+      "archive_member": "train_audio/yertin1/XC634070.ogg",
+      "sha256": "728bc4c0c9ed9fb324397c3c9ef16c2a5aaad26e22a8aa8a6f4c31936655642f",
+      "bytes": 193419
+    },
+    {
+      "filename": "XC634071.ogg",
+      "archive_member": "train_audio/yertin1/XC634071.ogg",
+      "sha256": "603625f239dab415a9d07dd46d8d51ab50d30f12517676577a3b3f4272c7a59b",
+      "bytes": 20843
+    },
+    {
+      "filename": "XC634072.ogg",
+      "archive_member": "train_audio/yertin1/XC634072.ogg",
+      "sha256": "a34f890d0f3bd6b50e0b9e95b664ef8cac8fbe69a6748f83d809d7abf2a4c080",
+      "bytes": 104653
+    },
+    {
+      "filename": "XC634073.ogg",
+      "archive_member": "train_audio/yertin1/XC634073.ogg",
+      "sha256": "0ba1630f3f47788b3257f28a63e755a5688be66ca0bcbc69891c26cc56969503",
+      "bytes": 169579
+    },
+    {
+      "filename": "XC634123.ogg",
+      "archive_member": "train_audio/yertin1/XC634123.ogg",
+      "sha256": "97709d82b9e5c647c7db621365edcaaa6fd40274fe0d25524879ba357676602b",
+      "bytes": 1020882
+    },
+    {
+      "filename": "XC634144.ogg",
+      "archive_member": "train_audio/yertin1/XC634144.ogg",
+      "sha256": "b597bbacee3463761eae17f22f6595d5e804fe848cfb93f84cc8cdc8dd6e48d4",
+      "bytes": 436363
+    },
+    {
+      "filename": "XC634148.ogg",
+      "archive_member": "train_audio/yertin1/XC634148.ogg",
+      "sha256": "b241b077cf5e00f7ea991a54caf15b787b341db6268af2d6d0cfd90714bcda27",
+      "bytes": 86232
+    },
+    {
+      "filename": "XC634151.ogg",
+      "archive_member": "train_audio/yertin1/XC634151.ogg",
+      "sha256": "f880631fd966f7b032c5c1f0e12a5fced84457db6b597b62c19ebc3eb9268aac",
+      "bytes": 52624
+    },
+    {
+      "filename": "XC634152.ogg",
+      "archive_member": "train_audio/yertin1/XC634152.ogg",
+      "sha256": "1bda87c1561d7727f79c4fe9e65cfbdce6910af41476e3bbb053dbb4514d7aa9",
+      "bytes": 145987
+    },
+    {
+      "filename": "XC634155.ogg",
+      "archive_member": "train_audio/yertin1/XC634155.ogg",
+      "sha256": "1a3d0dcfb348e1f2d0146e639073435e5e750db62109365252221c84505f61b6",
+      "bytes": 115392
+    },
+    {
+      "filename": "XC634157.ogg",
+      "archive_member": "train_audio/yertin1/XC634157.ogg",
+      "sha256": "06692aae30bdde04bc3d9f8178364272607beb92ac6a23941f29e95adbcc9c7b",
+      "bytes": 111354
+    },
+    {
+      "filename": "XC634159.ogg",
+      "archive_member": "train_audio/yertin1/XC634159.ogg",
+      "sha256": "8914b47cba48ec603f07c7dfdcb1843a35fdded5e1d8cc988be7a81ccaf1da89",
+      "bytes": 241307
+    },
+    {
+      "filename": "XC634191.ogg",
+      "archive_member": "train_audio/yertin1/XC634191.ogg",
+      "sha256": "867f3382abd05f4ed9bd43ccf9e82b0d6cc39d981dfda5d9c5965305a487a52e",
+      "bytes": 137971
+    },
+    {
+      "filename": "XC634196.ogg",
+      "archive_member": "train_audio/yertin1/XC634196.ogg",
+      "sha256": "e6969f45655e6b1ff9f51cacad505580bb550d31ef215aa3deffdc32fe0fc72d",
+      "bytes": 322238
+    },
+    {
+      "filename": "XC634198.ogg",
+      "archive_member": "train_audio/yertin1/XC634198.ogg",
+      "sha256": "c7e8b7b548e0a1d077d3e0f052a5d5d71dddad30b3e256ab2152d9f5359444bc",
+      "bytes": 652096
+    },
+    {
+      "filename": "XC634199.ogg",
+      "archive_member": "train_audio/yertin1/XC634199.ogg",
+      "sha256": "afd21f7febeda2c808396f143ab8376784b772e9c2695670f2716a83d2c8f4fa",
+      "bytes": 331250
+    },
+    {
+      "filename": "XC498853.ogg",
+      "archive_member": "train_audio/yetgre1/XC498853.ogg",
+      "sha256": "77df0d721e24bbfdf2c772cf5ba936731da06667f882794e7e12c403efa4e42a",
+      "bytes": 316134
+    },
+    {
+      "filename": "XC498854.ogg",
+      "archive_member": "train_audio/yetgre1/XC498854.ogg",
+      "sha256": "313eb65b02ee41b6c919af08bf15c6e97eca4817f7804dbf1dd8339fddfe72f1",
+      "bytes": 234094
+    },
+    {
+      "filename": "XC530126.ogg",
+      "archive_member": "train_audio/yetgre1/XC530126.ogg",
+      "sha256": "496e1357b7a77a96957c8c66e94142138650e755a6bf34328152d16f9af323ab",
+      "bytes": 22890
+    },
+    {
+      "filename": "XC530241.ogg",
+      "archive_member": "train_audio/yetgre1/XC530241.ogg",
+      "sha256": "a52bc606843b12d46c4a5727d4433474c33909c24c8ae840411649e0b7db009d",
+      "bytes": 36367
+    },
+    {
+      "filename": "XC530242.ogg",
+      "archive_member": "train_audio/yetgre1/XC530242.ogg",
+      "sha256": "392664c0f95df7646587ff125900c4e38bd617609d3e7e139a0e0d462a74bee7",
+      "bytes": 33364
+    },
+    {
+      "filename": "XC574557.ogg",
+      "archive_member": "train_audio/yetgre1/XC574557.ogg",
+      "sha256": "8f02f7cfa997fb8b6b5183ec3b55322165588662e254938bd9c8742076da96ab",
+      "bytes": 46036
+    },
+    {
+      "filename": "XC574558.ogg",
+      "archive_member": "train_audio/yetgre1/XC574558.ogg",
+      "sha256": "57b236c99715860da071b6103d942ebf6912aa3cfd6c538570224017608de6df",
+      "bytes": 125997
+    },
+    {
+      "filename": "XC574559.ogg",
+      "archive_member": "train_audio/yetgre1/XC574559.ogg",
+      "sha256": "711026011a3982bbdfb7947db1230bcfec3130307f55e2f8c6f9a0c78187c7e4",
+      "bytes": 116522
+    },
+    {
+      "filename": "XC716763.ogg",
+      "archive_member": "train_audio/yetgre1/XC716763.ogg",
+      "sha256": "fab660c3fe4631f3ff163c6541e0bae98562bcc702e1d7721069179ebca987e7",
+      "bytes": 124331
+    }
+  ]
+}

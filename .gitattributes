@@ -10,3 +10,7 @@
 *.py text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
+
+# Executed research artifacts carry exact byte hashes; preserve their line endings.
+results/** -text
+dataset/reserved_author_disjoint/** -text

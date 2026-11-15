@@ -1,0 +1,19 @@
+{
+  "status": "reserved; audio decoding and archive membership not yet validated; no policy results inspected",
+  "rule": "all metadata rows with nonempty normalized author absent from pilot, overlapping primary scientific name, and new basename",
+  "count": 225,
+  "species_counts": {
+    "Apalis porphyrolaema": 10,
+    "Atimastillas flavicollis": 9,
+    "Cisticola chubbi": 4,
+    "Motacilla aguimp": 30,
+    "Pogoniulus bilineatus": 86,
+    "Spermestes cucullata": 14,
+    "Tchagra senegalus": 46,
+    "Turtur chalcospilos": 26
+  },
+  "pilot_manifest_sha256": "9e62918614dff868ee3705110626a033357565bfc1869bcb73e4b60b94cb7831",
+  "metadata_sha256": "f146aab58a87ca053042a63ea0f0b7440c24f8f7f9add1098650214ec4116142",
+  "candidate_csv_sha256": "65ad41700b2f13a2fcab0eb73aa0d9c1a133517535a7d851b93c4a6a9fd6fd7b",
+  "limitation": "Author string disjointness is a proxy, not verified person/event/site independence. Only a subset of pilot species has eligible recordings. This is a candidate evaluation collection, not a representative biodiversity sample."
+}

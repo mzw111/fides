@@ -1,0 +1,5 @@
+# Observed, working CPU stack for the selection benchmark on Python 3.11.9.
+# BirdNET inference requires a separate pinned TensorFlow/model setup.
+numpy==1.26.4
+scipy==1.14.1
+soundfile==0.13.1
