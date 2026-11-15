@@ -29,7 +29,7 @@ def main() -> None:
         rows = list(csv.DictReader(stream))
     if not rows:
         raise ValueError("Empty summary")
-    fig, axes = plt.subplots(1, 2, figsize=(13, 5.1), sharex=True)
+    fig, axes = plt.subplots(1, 2, figsize=(13, 6.3), sharex=True)
     endpoints = (("species_coverage", "Primary-label coverage"),
                  ("macro_species_recording_retention", "Macro recording retention"))
     for ax, (metric, label) in zip(axes, endpoints):
@@ -55,11 +55,11 @@ def main() -> None:
         ax.set_ylabel(label + " (%)")
     fig.suptitle(args.title)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, -0.04),
+    fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, 0.055),
                ncol=2, frameon=False, fontsize=9)
-    fig.text(0.5, 0.02, "Random shading: 2.5–97.5% across order seeds, not a population confidence interval.",
+    fig.text(0.5, 0.015, "Random shading: 2.5–97.5% across order seeds, not a population confidence interval.",
              ha="center", fontsize=8)
-    fig.tight_layout(rect=(0, 0.15, 1, 0.93))
+    fig.tight_layout(rect=(0, 0.28, 1, 0.93))
     args.output_prefix.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(args.output_prefix.with_suffix(".png"), dpi=300, bbox_inches="tight")
     fig.savefig(args.output_prefix.with_suffix(".pdf"), bbox_inches="tight")
