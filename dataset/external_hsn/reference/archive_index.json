@@ -1,0 +1,708 @@
+{
+  "record": "https://zenodo.org/records/7525805",
+  "archive_url": "https://zenodo.org/records/7525805/files/soundscape_data.zip?download=1",
+  "archive_bytes": 1417361859,
+  "archive_md5_reported": "b7796e5e28d1f6b1a8bb16f0ba294c9d",
+  "entries": [
+    {
+      "filename": "HSN_001_20150708_061805.flac",
+      "compressed_bytes": 11499251,
+      "uncompressed_bytes": 11561824,
+      "crc32": "c3a10385",
+      "header_offset": 0
+    },
+    {
+      "filename": "HSN_002_20150708_065805.flac",
+      "compressed_bytes": 11507470,
+      "uncompressed_bytes": 11569001,
+      "crc32": "7ae2dff4",
+      "header_offset": 11499337
+    },
+    {
+      "filename": "HSN_003_20150708_085105.flac",
+      "compressed_bytes": 14464646,
+      "uncompressed_bytes": 14472634,
+      "crc32": "ae1a6f74",
+      "header_offset": 23006893
+    },
+    {
+      "filename": "HSN_004_20150709_061805.flac",
+      "compressed_bytes": 11637689,
+      "uncompressed_bytes": 11689940,
+      "crc32": "e6de2516",
+      "header_offset": 37471625
+    },
+    {
+      "filename": "HSN_005_20150709_063105.flac",
+      "compressed_bytes": 16215033,
+      "uncompressed_bytes": 16223228,
+      "crc32": "18227e9a",
+      "header_offset": 49109400
+    },
+    {
+      "filename": "HSN_006_20150709_063805.flac",
+      "compressed_bytes": 11640978,
+      "uncompressed_bytes": 11692338,
+      "crc32": "44301c45",
+      "header_offset": 65324519
+    },
+    {
+      "filename": "HSN_007_20150709_064805.flac",
+      "compressed_bytes": 11583107,
+      "uncompressed_bytes": 11634494,
+      "crc32": "7408b345",
+      "header_offset": 76965583
+    },
+    {
+      "filename": "HSN_008_20150709_064805.flac",
+      "compressed_bytes": 14055114,
+      "uncompressed_bytes": 14070731,
+      "crc32": "b6030ef5",
+      "header_offset": 88548776
+    },
+    {
+      "filename": "HSN_009_20150709_073805.flac",
+      "compressed_bytes": 14406190,
+      "uncompressed_bytes": 14415397,
+      "crc32": "aac05deb",
+      "header_offset": 102603976
+    },
+    {
+      "filename": "HSN_010_20150709_074105.flac",
+      "compressed_bytes": 14171693,
+      "uncompressed_bytes": 14185726,
+      "crc32": "20b0fa93",
+      "header_offset": 117010252
+    },
+    {
+      "filename": "HSN_011_20150709_075805.flac",
+      "compressed_bytes": 14337778,
+      "uncompressed_bytes": 14347694,
+      "crc32": "2cd3d69e",
+      "header_offset": 131182031
+    },
+    {
+      "filename": "HSN_012_20150709_080105.flac",
+      "compressed_bytes": 16254852,
+      "uncompressed_bytes": 16262023,
+      "crc32": "50bfec39",
+      "header_offset": 145519895
+    },
+    {
+      "filename": "HSN_013_20150709_080105.flac",
+      "compressed_bytes": 15239579,
+      "uncompressed_bytes": 15258838,
+      "crc32": "c31cc4af",
+      "header_offset": 161774833
+    },
+    {
+      "filename": "HSN_014_20150709_081105.flac",
+      "compressed_bytes": 16231980,
+      "uncompressed_bytes": 16239553,
+      "crc32": "85a94151",
+      "header_offset": 177014498
+    },
+    {
+      "filename": "HSN_015_20150709_081805.flac",
+      "compressed_bytes": 11525949,
+      "uncompressed_bytes": 11586690,
+      "crc32": "313f493a",
+      "header_offset": 193246564
+    },
+    {
+      "filename": "HSN_016_20150709_081805.flac",
+      "compressed_bytes": 14117661,
+      "uncompressed_bytes": 14133402,
+      "crc32": "e40fe155",
+      "header_offset": 204772599
+    },
+    {
+      "filename": "HSN_017_20150709_082805.flac",
+      "compressed_bytes": 14116509,
+      "uncompressed_bytes": 14132073,
+      "crc32": "6409301f",
+      "header_offset": 218890346
+    },
+    {
+      "filename": "HSN_018_20150709_083105.flac",
+      "compressed_bytes": 16171699,
+      "uncompressed_bytes": 16180555,
+      "crc32": "b09abfa9",
+      "header_offset": 233006941
+    },
+    {
+      "filename": "HSN_019_20150709_083105.flac",
+      "compressed_bytes": 15229115,
+      "uncompressed_bytes": 15248776,
+      "crc32": "c0674ee8",
+      "header_offset": 249178726
+    },
+    {
+      "filename": "HSN_020_20150709_084105.flac",
+      "compressed_bytes": 14369808,
+      "uncompressed_bytes": 14379119,
+      "crc32": "d9eeeed1",
+      "header_offset": 264407927
+    },
+    {
+      "filename": "HSN_021_20150709_084805.flac",
+      "compressed_bytes": 14299865,
+      "uncompressed_bytes": 14309325,
+      "crc32": "f0d817d3",
+      "header_offset": 278777821
+    },
+    {
+      "filename": "HSN_022_20150709_084805.flac",
+      "compressed_bytes": 14512738,
+      "uncompressed_bytes": 14519525,
+      "crc32": "c17cd4c1",
+      "header_offset": 293077772
+    },
+    {
+      "filename": "HSN_023_20150709_091105.flac",
+      "compressed_bytes": 15081233,
+      "uncompressed_bytes": 15096327,
+      "crc32": "08f2d56c",
+      "header_offset": 307590596
+    },
+    {
+      "filename": "HSN_024_20150709_091105.flac",
+      "compressed_bytes": 16229918,
+      "uncompressed_bytes": 16237534,
+      "crc32": "b6ff357d",
+      "header_offset": 322671915
+    },
+    {
+      "filename": "HSN_025_20150710_061806.flac",
+      "compressed_bytes": 14285023,
+      "uncompressed_bytes": 14295611,
+      "crc32": "28fba12a",
+      "header_offset": 338901919
+    },
+    {
+      "filename": "HSN_026_20150710_062805.flac",
+      "compressed_bytes": 11573239,
+      "uncompressed_bytes": 11629102,
+      "crc32": "c11e39fd",
+      "header_offset": 353187028
+    },
+    {
+      "filename": "HSN_027_20150710_063805.flac",
+      "compressed_bytes": 14309488,
+      "uncompressed_bytes": 14319868,
+      "crc32": "aab49fc4",
+      "header_offset": 364760353
+    },
+    {
+      "filename": "HSN_028_20150710_064105.flac",
+      "compressed_bytes": 14349486,
+      "uncompressed_bytes": 14359340,
+      "crc32": "2d28bc60",
+      "header_offset": 379069927
+    },
+    {
+      "filename": "HSN_029_20150710_064806.flac",
+      "compressed_bytes": 14249611,
+      "uncompressed_bytes": 14258740,
+      "crc32": "5acada74",
+      "header_offset": 393419499
+    },
+    {
+      "filename": "HSN_030_20150710_065105.flac",
+      "compressed_bytes": 14278189,
+      "uncompressed_bytes": 14287687,
+      "crc32": "f133c813",
+      "header_offset": 407669196
+    },
+    {
+      "filename": "HSN_031_20150710_065105.flac",
+      "compressed_bytes": 14029031,
+      "uncompressed_bytes": 14044582,
+      "crc32": "8a0eefe9",
+      "header_offset": 421947471
+    },
+    {
+      "filename": "HSN_032_20150710_071105.flac",
+      "compressed_bytes": 15271251,
+      "uncompressed_bytes": 15286271,
+      "crc32": "7dc124ca",
+      "header_offset": 435976588
+    },
+    {
+      "filename": "HSN_033_20150710_072105.flac",
+      "compressed_bytes": 14526624,
+      "uncompressed_bytes": 14533667,
+      "crc32": "8f9c61d2",
+      "header_offset": 451247925
+    },
+    {
+      "filename": "HSN_034_20150710_075105.flac",
+      "compressed_bytes": 14503758,
+      "uncompressed_bytes": 14510455,
+      "crc32": "c12e25e9",
+      "header_offset": 465774635
+    },
+    {
+      "filename": "HSN_035_20150710_075805.flac",
+      "compressed_bytes": 11590756,
+      "uncompressed_bytes": 11645953,
+      "crc32": "b02cf5de",
+      "header_offset": 480278479
+    },
+    {
+      "filename": "HSN_036_20150710_080105.flac",
+      "compressed_bytes": 15140862,
+      "uncompressed_bytes": 15160058,
+      "crc32": "164ae542",
+      "header_offset": 491869321
+    },
+    {
+      "filename": "HSN_037_20150710_081805.flac",
+      "compressed_bytes": 14274555,
+      "uncompressed_bytes": 14285937,
+      "crc32": "e08f51ad",
+      "header_offset": 507010269
+    },
+    {
+      "filename": "HSN_038_20150710_082105.flac",
+      "compressed_bytes": 14201090,
+      "uncompressed_bytes": 14214545,
+      "crc32": "c89a96ca",
+      "header_offset": 521284910
+    },
+    {
+      "filename": "HSN_039_20150710_084105.flac",
+      "compressed_bytes": 14829903,
+      "uncompressed_bytes": 14838157,
+      "crc32": "42314feb",
+      "header_offset": 535486086
+    },
+    {
+      "filename": "HSN_040_20150710_085105.flac",
+      "compressed_bytes": 14982244,
+      "uncompressed_bytes": 14996881,
+      "crc32": "693755ca",
+      "header_offset": 550316075
+    },
+    {
+      "filename": "HSN_041_20150710_085105.flac",
+      "compressed_bytes": 14480145,
+      "uncompressed_bytes": 14486957,
+      "crc32": "50f0f46a",
+      "header_offset": 565298405
+    },
+    {
+      "filename": "HSN_042_20150710_085805.flac",
+      "compressed_bytes": 14565699,
+      "uncompressed_bytes": 14574665,
+      "crc32": "38e20436",
+      "header_offset": 579778636
+    },
+    {
+      "filename": "HSN_043_20150710_090805.flac",
+      "compressed_bytes": 11500204,
+      "uncompressed_bytes": 11561963,
+      "crc32": "f33688fa",
+      "header_offset": 594344421
+    },
+    {
+      "filename": "HSN_044_20150710_091105.flac",
+      "compressed_bytes": 14863325,
+      "uncompressed_bytes": 14871651,
+      "crc32": "2d901b04",
+      "header_offset": 605844711
+    },
+    {
+      "filename": "HSN_045_20150711_061105.flac",
+      "compressed_bytes": 14209787,
+      "uncompressed_bytes": 14221951,
+      "crc32": "9d9bc4ae",
+      "header_offset": 620708122
+    },
+    {
+      "filename": "HSN_046_20150711_061805.flac",
+      "compressed_bytes": 14187737,
+      "uncompressed_bytes": 14204268,
+      "crc32": "4126b7f2",
+      "header_offset": 634917995
+    },
+    {
+      "filename": "HSN_047_20150711_062105.flac",
+      "compressed_bytes": 14310499,
+      "uncompressed_bytes": 14320803,
+      "crc32": "4727452c",
+      "header_offset": 649105818
+    },
+    {
+      "filename": "HSN_048_20150711_062105.flac",
+      "compressed_bytes": 14991756,
+      "uncompressed_bytes": 15002472,
+      "crc32": "d34476f7",
+      "header_offset": 663416403
+    },
+    {
+      "filename": "HSN_049_20150711_062805.flac",
+      "compressed_bytes": 14497449,
+      "uncompressed_bytes": 14504697,
+      "crc32": "f842f960",
+      "header_offset": 678408245
+    },
+    {
+      "filename": "HSN_050_20150711_063105.flac",
+      "compressed_bytes": 15095786,
+      "uncompressed_bytes": 15113233,
+      "crc32": "742ffe24",
+      "header_offset": 692905780
+    },
+    {
+      "filename": "HSN_051_20150711_063105.flac",
+      "compressed_bytes": 14770350,
+      "uncompressed_bytes": 14776632,
+      "crc32": "a944adc8",
+      "header_offset": 708001652
+    },
+    {
+      "filename": "HSN_052_20150711_064105.flac",
+      "compressed_bytes": 14262821,
+      "uncompressed_bytes": 14273933,
+      "crc32": "72b47c7f",
+      "header_offset": 722772088
+    },
+    {
+      "filename": "HSN_053_20150711_065105.flac",
+      "compressed_bytes": 14835090,
+      "uncompressed_bytes": 14841044,
+      "crc32": "5fe160cd",
+      "header_offset": 737034995
+    },
+    {
+      "filename": "HSN_054_20150711_065805.flac",
+      "compressed_bytes": 11914359,
+      "uncompressed_bytes": 11952950,
+      "crc32": "673bd2a1",
+      "header_offset": 751870171
+    },
+    {
+      "filename": "HSN_055_20150711_065805.flac",
+      "compressed_bytes": 14559974,
+      "uncompressed_bytes": 14566302,
+      "crc32": "a5ccb8f1",
+      "header_offset": 763784616
+    },
+    {
+      "filename": "HSN_056_20150711_070105.flac",
+      "compressed_bytes": 15024924,
+      "uncompressed_bytes": 15038048,
+      "crc32": "2358904b",
+      "header_offset": 778344676
+    },
+    {
+      "filename": "HSN_057_20150711_070105.flac",
+      "compressed_bytes": 15483278,
+      "uncompressed_bytes": 15511082,
+      "crc32": "f07805dc",
+      "header_offset": 793369686
+    },
+    {
+      "filename": "HSN_058_20150711_070105.flac",
+      "compressed_bytes": 14819198,
+      "uncompressed_bytes": 14825407,
+      "crc32": "e4e68ff8",
+      "header_offset": 808853050
+    },
+    {
+      "filename": "HSN_059_20150711_070805.flac",
+      "compressed_bytes": 14046754,
+      "uncompressed_bytes": 14064701,
+      "crc32": "c011fe85",
+      "header_offset": 823672334
+    },
+    {
+      "filename": "HSN_060_20150711_071105.flac",
+      "compressed_bytes": 14217844,
+      "uncompressed_bytes": 14230036,
+      "crc32": "4a2f3af6",
+      "header_offset": 837719174
+    },
+    {
+      "filename": "HSN_061_20150711_071805.flac",
+      "compressed_bytes": 11975737,
+      "uncompressed_bytes": 12011796,
+      "crc32": "ffd5f31d",
+      "header_offset": 851937104
+    },
+    {
+      "filename": "HSN_062_20150711_072105.flac",
+      "compressed_bytes": 14239754,
+      "uncompressed_bytes": 14251760,
+      "crc32": "a38c7af9",
+      "header_offset": 863912927
+    },
+    {
+      "filename": "HSN_063_20150711_073105.flac",
+      "compressed_bytes": 14841742,
+      "uncompressed_bytes": 14848608,
+      "crc32": "1e1cf60e",
+      "header_offset": 878152767
+    },
+    {
+      "filename": "HSN_064_20150711_074105.flac",
+      "compressed_bytes": 15009479,
+      "uncompressed_bytes": 15022343,
+      "crc32": "8c6ad272",
+      "header_offset": 892994595
+    },
+    {
+      "filename": "HSN_065_20150711_074805.flac",
+      "compressed_bytes": 14415643,
+      "uncompressed_bytes": 14422767,
+      "crc32": "dac3f4f8",
+      "header_offset": 908004160
+    },
+    {
+      "filename": "HSN_066_20150711_075105.flac",
+      "compressed_bytes": 14947318,
+      "uncompressed_bytes": 14959965,
+      "crc32": "e808e035",
+      "header_offset": 922419889
+    },
+    {
+      "filename": "HSN_067_20150711_080105.flac",
+      "compressed_bytes": 14225339,
+      "uncompressed_bytes": 14237599,
+      "crc32": "f96b219d",
+      "header_offset": 937367293
+    },
+    {
+      "filename": "HSN_068_20150711_080805.flac",
+      "compressed_bytes": 14598076,
+      "uncompressed_bytes": 14603996,
+      "crc32": "8a80e3fa",
+      "header_offset": 951592718
+    },
+    {
+      "filename": "HSN_069_20150711_082805.flac",
+      "compressed_bytes": 14500654,
+      "uncompressed_bytes": 14507826,
+      "crc32": "3bce9875",
+      "header_offset": 966190880
+    },
+    {
+      "filename": "HSN_070_20150711_082805.flac",
+      "compressed_bytes": 14277121,
+      "uncompressed_bytes": 14288497,
+      "crc32": "1eaa4b89",
+      "header_offset": 980691620
+    },
+    {
+      "filename": "HSN_071_20150711_083805.flac",
+      "compressed_bytes": 14494816,
+      "uncompressed_bytes": 14502279,
+      "crc32": "044f99ba",
+      "header_offset": 994968827
+    },
+    {
+      "filename": "HSN_072_20150711_083805.flac",
+      "compressed_bytes": 14281201,
+      "uncompressed_bytes": 14292439,
+      "crc32": "9b0830db",
+      "header_offset": 1009463729
+    },
+    {
+      "filename": "HSN_073_20150711_085105.flac",
+      "compressed_bytes": 15086202,
+      "uncompressed_bytes": 15100649,
+      "crc32": "006500ad",
+      "header_offset": 1023745016
+    },
+    {
+      "filename": "HSN_074_20150711_090105.flac",
+      "compressed_bytes": 14302014,
+      "uncompressed_bytes": 14312408,
+      "crc32": "f9c72db7",
+      "header_offset": 1038831304
+    },
+    {
+      "filename": "HSN_075_20150712_060805.flac",
+      "compressed_bytes": 14102295,
+      "uncompressed_bytes": 14117927,
+      "crc32": "232c9b71",
+      "header_offset": 1053133404
+    },
+    {
+      "filename": "HSN_076_20150712_061805.flac",
+      "compressed_bytes": 11503505,
+      "uncompressed_bytes": 11564551,
+      "crc32": "320e4732",
+      "header_offset": 1067235785
+    },
+    {
+      "filename": "HSN_077_20150712_062105.flac",
+      "compressed_bytes": 13971910,
+      "uncompressed_bytes": 13992347,
+      "crc32": "9e2e26cc",
+      "header_offset": 1078739376
+    },
+    {
+      "filename": "HSN_078_20150712_063805.flac",
+      "compressed_bytes": 13987221,
+      "uncompressed_bytes": 14007066,
+      "crc32": "c89d2d51",
+      "header_offset": 1092711372
+    },
+    {
+      "filename": "HSN_079_20150712_065105.flac",
+      "compressed_bytes": 14631093,
+      "uncompressed_bytes": 14638405,
+      "crc32": "853f8fa6",
+      "header_offset": 1106698679
+    },
+    {
+      "filename": "HSN_080_20150712_070105.flac",
+      "compressed_bytes": 14303845,
+      "uncompressed_bytes": 14313941,
+      "crc32": "d36b2f94",
+      "header_offset": 1121329858
+    },
+    {
+      "filename": "HSN_081_20150712_070805.flac",
+      "compressed_bytes": 14140068,
+      "uncompressed_bytes": 14154734,
+      "crc32": "7f734d06",
+      "header_offset": 1135633789
+    },
+    {
+      "filename": "HSN_082_20150712_071105.flac",
+      "compressed_bytes": 15198381,
+      "uncompressed_bytes": 15217471,
+      "crc32": "6f58e827",
+      "header_offset": 1149773943
+    },
+    {
+      "filename": "HSN_083_20150712_072105.flac",
+      "compressed_bytes": 15386911,
+      "uncompressed_bytes": 15399049,
+      "crc32": "5f987c82",
+      "header_offset": 1164972410
+    },
+    {
+      "filename": "HSN_084_20150712_072805.flac",
+      "compressed_bytes": 14159329,
+      "uncompressed_bytes": 14173353,
+      "crc32": "d9f6228e",
+      "header_offset": 1180359407
+    },
+    {
+      "filename": "HSN_085_20150712_073105.flac",
+      "compressed_bytes": 14243834,
+      "uncompressed_bytes": 14255292,
+      "crc32": "61532d27",
+      "header_offset": 1194518822
+    },
+    {
+      "filename": "HSN_086_20150712_073105.flac",
+      "compressed_bytes": 14390503,
+      "uncompressed_bytes": 14399337,
+      "crc32": "f7d3944b",
+      "header_offset": 1208762742
+    },
+    {
+      "filename": "HSN_087_20150712_073805.flac",
+      "compressed_bytes": 14041634,
+      "uncompressed_bytes": 14059229,
+      "crc32": "39e9981f",
+      "header_offset": 1223153331
+    },
+    {
+      "filename": "HSN_088_20150712_075105.flac",
+      "compressed_bytes": 14082961,
+      "uncompressed_bytes": 14097959,
+      "crc32": "101c3244",
+      "header_offset": 1237195051
+    },
+    {
+      "filename": "HSN_089_20150712_075805.flac",
+      "compressed_bytes": 14285309,
+      "uncompressed_bytes": 14296381,
+      "crc32": "90aa7651",
+      "header_offset": 1251278098
+    },
+    {
+      "filename": "HSN_090_20150712_080105.flac",
+      "compressed_bytes": 14068844,
+      "uncompressed_bytes": 14086050,
+      "crc32": "1fcdd702",
+      "header_offset": 1265563493
+    },
+    {
+      "filename": "HSN_091_20150712_081105.flac",
+      "compressed_bytes": 14260556,
+      "uncompressed_bytes": 14271643,
+      "crc32": "70f3da51",
+      "header_offset": 1279632423
+    },
+    {
+      "filename": "HSN_092_20150712_084105.flac",
+      "compressed_bytes": 14511281,
+      "uncompressed_bytes": 14518398,
+      "crc32": "5366b679",
+      "header_offset": 1293893065
+    },
+    {
+      "filename": "HSN_093_20150712_085105.flac",
+      "compressed_bytes": 14111739,
+      "uncompressed_bytes": 14125266,
+      "crc32": "7381c5b7",
+      "header_offset": 1308404432
+    },
+    {
+      "filename": "HSN_094_20150712_085805.flac",
+      "compressed_bytes": 11389640,
+      "uncompressed_bytes": 11461508,
+      "crc32": "5191b7d1",
+      "header_offset": 1322516257
+    },
+    {
+      "filename": "HSN_095_20150712_090105.flac",
+      "compressed_bytes": 14310721,
+      "uncompressed_bytes": 14320873,
+      "crc32": "0c2317b2",
+      "header_offset": 1333905983
+    },
+    {
+      "filename": "HSN_096_20150712_090105.flac",
+      "compressed_bytes": 14401457,
+      "uncompressed_bytes": 14411612,
+      "crc32": "96d76e55",
+      "header_offset": 1348216790
+    },
+    {
+      "filename": "HSN_097_20150712_090805.flac",
+      "compressed_bytes": 11391832,
+      "uncompressed_bytes": 11462924,
+      "crc32": "0c97566c",
+      "header_offset": 1362618333
+    },
+    {
+      "filename": "HSN_098_20150712_090805.flac",
+      "compressed_bytes": 14264470,
+      "uncompressed_bytes": 14276139,
+      "crc32": "9c6d2af7",
+      "header_offset": 1374010251
+    },
+    {
+      "filename": "HSN_099_20150712_091105.flac",
+      "compressed_bytes": 14710914,
+      "uncompressed_bytes": 14717559,
+      "crc32": "69cd6d25",
+      "header_offset": 1388274807
+    },
+    {
+      "filename": "HSN_100_20150712_091105.flac",
+      "compressed_bytes": 14366144,
+      "uncompressed_bytes": 14376449,
+      "crc32": "72827575",
+      "header_offset": 1402985807
+    }
+  ]
+}

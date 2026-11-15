@@ -32,3 +32,4 @@ birdclef-2023.zip
 **/runtime_cache/
 dataset/reserved_author_disjoint/audio/
 dataset/third_author_disjoint/audio/
+dataset/external_hsn/audio/
