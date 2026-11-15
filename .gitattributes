@@ -14,3 +14,4 @@
 # Executed research artifacts carry exact byte hashes; preserve their line endings.
 results/** -text
 dataset/reserved_author_disjoint/** -text
+dataset/third_author_disjoint/** -text
