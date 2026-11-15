@@ -1,0 +1,10 @@
+# Recreate in a fresh CPython 3.11 Windows x64 venv. Direct pins used for the
+# BirdNET 2.4 LiteRT stage; pip will resolve transitive dependencies.
+birdnet==1.4.0
+ai-edge-litert==2.3.0
+onnxruntime==1.32.0
+ordered-set==4.1.0
+protobuf==7.36.2
+numpy==1.26.4
+scipy==1.14.1
+soundfile==0.13.1

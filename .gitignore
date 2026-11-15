@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .venv/
+.venv-birdnet/
+models/birdnet_cache/
 venv/
 .env
 .env.*
