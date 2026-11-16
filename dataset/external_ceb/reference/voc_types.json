@@ -1,0 +1,137 @@
+{
+  "_about": "Counts of vocalization (sound) types across the CEB subsets, parsed from the part after '#' in the ebird#voc_type column of the per-subset CSV files. For multi-label annotations (train_soundscape) each '|'-separated label is counted. '(missing)' = annotations with no vocalization type. Computed from the dataset.",
+  "voc_type_counts": {
+    "(missing)": {
+      "train_xenocanto": 562,
+      "train_soundscape": 33934,
+      "test_soundscape": 0,
+      "total": 34496
+    },
+    "song": {
+      "train_xenocanto": 6226,
+      "train_soundscape": 13353,
+      "test_soundscape": 11061,
+      "total": 30640
+    },
+    "contact call": {
+      "train_xenocanto": 5009,
+      "train_soundscape": 5284,
+      "test_soundscape": 2855,
+      "total": 13148
+    },
+    "drumming": {
+      "train_xenocanto": 100,
+      "train_soundscape": 7647,
+      "test_soundscape": 85,
+      "total": 7832
+    },
+    "flight call": {
+      "train_xenocanto": 2322,
+      "train_soundscape": 2146,
+      "test_soundscape": 410,
+      "total": 4878
+    },
+    "begging call": {
+      "train_xenocanto": 323,
+      "train_soundscape": 1147,
+      "test_soundscape": 0,
+      "total": 1470
+    },
+    "alarm call": {
+      "train_xenocanto": 184,
+      "train_soundscape": 341,
+      "test_soundscape": 536,
+      "total": 1061
+    },
+    "excitement call": {
+      "train_xenocanto": 245,
+      "train_soundscape": 83,
+      "test_soundscape": 41,
+      "total": 369
+    },
+    "interaction call": {
+      "train_xenocanto": 167,
+      "train_soundscape": 33,
+      "test_soundscape": 0,
+      "total": 200
+    },
+    "call": {
+      "train_xenocanto": 144,
+      "train_soundscape": 0,
+      "test_soundscape": 5,
+      "total": 149
+    },
+    "sub song": {
+      "train_xenocanto": 40,
+      "train_soundscape": 0,
+      "test_soundscape": 41,
+      "total": 81
+    },
+    "feather/air (with wingbeat)": {
+      "train_xenocanto": 63,
+      "train_soundscape": 0,
+      "test_soundscape": 0,
+      "total": 63
+    },
+    "pecking": {
+      "train_xenocanto": 43,
+      "train_soundscape": 0,
+      "test_soundscape": 0,
+      "total": 43
+    },
+    "something": {
+      "train_xenocanto": 4,
+      "train_soundscape": 0,
+      "test_soundscape": 28,
+      "total": 32
+    },
+    "air alarm call": {
+      "train_xenocanto": 17,
+      "train_soundscape": 0,
+      "test_soundscape": 0,
+      "total": 17
+    },
+    "feather/air (with wingbeat) (display)": {
+      "train_xenocanto": 16,
+      "train_soundscape": 0,
+      "test_soundscape": 0,
+      "total": 16
+    },
+    "secondary song": {
+      "train_xenocanto": 14,
+      "train_soundscape": 0,
+      "test_soundscape": 0,
+      "total": 14
+    },
+    "attack call": {
+      "train_xenocanto": 7,
+      "train_soundscape": 0,
+      "test_soundscape": 0,
+      "total": 7
+    },
+    "bill snapping (series)": {
+      "train_xenocanto": 7,
+      "train_soundscape": 0,
+      "test_soundscape": 0,
+      "total": 7
+    },
+    "call in hand": {
+      "train_xenocanto": 2,
+      "train_soundscape": 0,
+      "test_soundscape": 0,
+      "total": 2
+    },
+    "ground alarm call": {
+      "train_xenocanto": 0,
+      "train_soundscape": 0,
+      "test_soundscape": 1,
+      "total": 1
+    },
+    "whistle": {
+      "train_xenocanto": 0,
+      "train_soundscape": 0,
+      "test_soundscape": 1,
+      "total": 1
+    }
+  }
+}

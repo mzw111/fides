@@ -1,0 +1,249 @@
+{
+ "name": "ceb-schema",
+ "title": "CEB — metadata schema",
+ "description": "Data dictionary for the per-subset CSV label files (train_xenocanto.csv, train_soundscape.csv, test_soundscape.csv). Each row is one annotated sound event. The two soundscape subsets share 17 columns; train_xenocanto adds 5 xc_* Xeno-Canto provenance columns. Several label columns are multi-label: when an event overlaps multiple species, scientific_name, common_name, ebird_code_multilabel and ebird#voc_type hold the values joined by a pipe '|' (this occurs in train_soundscape). Field 'type' values follow Frictionless Table Schema conventions (string, number, integer).",
+ "applies_to": [
+  "train_xenocanto.csv",
+  "train_soundscape.csv",
+  "test_soundscape.csv"
+ ],
+ "primary_unit": "one annotated sound event per row",
+ "multilabel_separator": "|",
+ "multilabel_fields": [
+  "scientific_name",
+  "common_name",
+  "ebird_code_multilabel",
+  "ebird#voc_type"
+ ],
+ "fields": [
+  {
+   "name": "filepath",
+   "group": "File information",
+   "type": "string",
+   "nullable": false,
+   "applies_to": "all",
+   "description": "Anonymized relative path to the audio file within the subset archive, of the form <subset>_project_<NNN>/audio_<NNNNNN>.flac."
+  },
+  {
+   "name": "dataset_name",
+   "group": "File information",
+   "type": "string",
+   "nullable": false,
+   "applies_to": "all",
+   "constraints": {
+    "enum": [
+     "train_xenocanto",
+     "train_soundscape",
+     "test_soundscape"
+    ]
+   },
+   "description": "Name of the subset the row belongs to."
+  },
+  {
+   "name": "label_quality",
+   "group": "Label information",
+   "type": "string",
+   "nullable": false,
+   "applies_to": "all",
+   "constraints": {
+    "enum": [
+     "strong",
+     "weak"
+    ]
+   },
+   "description": "Annotation strength. 'strong' for train_xenocanto and test_soundscape (tight time-frequency bounding boxes); 'weak' for train_soundscape (center point with a fixed +/-2.5 s window)."
+  },
+  {
+   "name": "label_status",
+   "group": "Label information",
+   "type": "string",
+   "nullable": false,
+   "applies_to": "all",
+   "constraints": {
+    "enum": [
+     "valid",
+     "missing_ebird_code",
+     "invalid_time_removed",
+     "10s_adjusted",
+     "zero_area_box"
+    ]
+   },
+   "description": "Per-annotation processing status. valid = passed all checks; missing_ebird_code = species kept despite a missing eBird code; invalid_time_removed = impossible time interval cleared (time bounds set to missing) -- retained for reference, but no longer occurs in any subset: every such row is now zero_area_box; 10s_adjusted = ~10 s clip kept and assigned start_time=2.5, end_time=7.5. zero_area_box = degenerate annotation carried over from the source project: start_time == end_time AND low_freq == high_freq (a single-point mis-click). The species and vocalization type are valid; the bounding box has no extent and must not be used for detection training or evaluation."
+  },
+  {
+   "name": "scientific_name",
+   "group": "Taxonomy",
+   "type": "string",
+   "nullable": true,
+   "multilabel": true,
+   "applies_to": "all",
+   "description": "GBIF-standardized scientific name. For multi-species events (train_soundscape) several names are joined by '|'. Standardized via ebird_code -> eBird scientific name -> GBIF scientific name."
+  },
+  {
+   "name": "common_name",
+   "group": "Taxonomy",
+   "type": "string",
+   "nullable": true,
+   "multilabel": true,
+   "applies_to": "all",
+   "description": "English common name(s), following the eBird taxonomy; '|'-joined for multi-species events."
+  },
+  {
+   "name": "subspecies",
+   "group": "Taxonomy",
+   "type": "string",
+   "nullable": true,
+   "applies_to": "all",
+   "description": "Subspecies, where available (rarely populated)."
+  },
+  {
+   "name": "ebird_code_multilabel",
+   "group": "Taxonomy",
+   "type": "string",
+   "nullable": true,
+   "multilabel": true,
+   "applies_to": "all",
+   "description": "eBird species code(s) for the event; '|'-joined when more than one species is present (multi-label)."
+  },
+  {
+   "name": "ebird#voc_type",
+   "group": "Vocalization",
+   "type": "string",
+   "nullable": true,
+   "multilabel": true,
+   "applies_to": "all",
+   "description": "Combined label per species, formatted 'ebird_code#voc_type' (e.g. 'comcha#song'); '|'-joined for multi-species events. The vocalization/sound type is the part after '#'. See voc_types.json for the list of vocalization-type values and their per-subset counts. Often empty in train_soundscape."
+  },
+  {
+   "name": "sex",
+   "group": "Taxonomy",
+   "type": "string",
+   "nullable": true,
+   "applies_to": "all",
+   "description": "Sex of the individual, where available (rarely populated; e.g. 'male', 'female')."
+  },
+  {
+   "name": "start_time",
+   "group": "Annotation (time-frequency bounds)",
+   "type": "number",
+   "unit": "seconds",
+   "nullable": true,
+   "applies_to": "all",
+   "description": "Event start time within the audio file. Empty where label_status = invalid_time_removed. Where label_status = zero_area_box, start_time == end_time (a zero-length point)."
+  },
+  {
+   "name": "end_time",
+   "group": "Annotation (time-frequency bounds)",
+   "type": "number",
+   "unit": "seconds",
+   "nullable": true,
+   "applies_to": "all",
+   "description": "Event end time within the audio file. Empty where label_status = invalid_time_removed. Where label_status = zero_area_box, start_time == end_time (a zero-length point)."
+  },
+  {
+   "name": "low_freq",
+   "group": "Annotation (time-frequency bounds)",
+   "type": "number",
+   "unit": "hertz",
+   "nullable": true,
+   "applies_to": "all",
+   "description": "Lower frequency bound of the event (bounding box). Populated for strongly-labeled rows. Where label_status = zero_area_box, low_freq == high_freq (a zero-bandwidth box)."
+  },
+  {
+   "name": "high_freq",
+   "group": "Annotation (time-frequency bounds)",
+   "type": "number",
+   "unit": "hertz",
+   "nullable": true,
+   "applies_to": "all",
+   "description": "Upper frequency bound of the event (bounding box). Populated for strongly-labeled rows. Where label_status = zero_area_box, low_freq == high_freq (a zero-bandwidth box)."
+  },
+  {
+   "name": "lat",
+   "group": "Location",
+   "type": "number",
+   "unit": "degrees",
+   "nullable": true,
+   "applies_to": "all",
+   "description": "Latitude, rounded to whole degrees to reduce spatial precision. Empty for train_xenocanto (focal recordings carry no coordinates)."
+  },
+  {
+   "name": "long",
+   "group": "Location",
+   "type": "number",
+   "unit": "degrees",
+   "nullable": true,
+   "applies_to": "all",
+   "description": "Longitude, rounded to whole degrees to reduce spatial precision. Empty for train_xenocanto."
+  },
+  {
+   "name": "license",
+   "group": "License",
+   "type": "string",
+   "nullable": true,
+   "applies_to": "all",
+   "constraints": {
+    "enum": [
+     "CC-BY 4.0",
+     "CC-BY-SA 4.0",
+     "CC-BY-NC 4.0",
+     "CC-BY-NC-SA 3.0",
+     "CC-BY-NC-SA 4.0",
+     "CC0 1.0"
+    ]
+   },
+   "description": "License of the audio file for this row. 'CC-BY 4.0' for all train_soundscape and test_soundscape rows; for train_xenocanto it is the license carried over from the source Xeno-Canto recording (mostly non-commercial / share-alike; a few rows are empty). See the dataset LICENSE section."
+  },
+  {
+   "name": "xc_id",
+   "group": "Xeno-Canto source provenance",
+   "type": "integer",
+   "nullable": false,
+   "applies_to": "train_xenocanto",
+   "description": "Xeno-Canto recording ID."
+  },
+  {
+   "name": "xc_original_scientific_name",
+   "group": "Xeno-Canto source provenance",
+   "type": "string",
+   "nullable": true,
+   "applies_to": "train_xenocanto",
+   "description": "Recording's original (focal) scientific name as filed on Xeno-Canto. Can differ from the standardized scientific_name because background species are also annotated."
+  },
+  {
+   "name": "xc_original_common_name",
+   "group": "Xeno-Canto source provenance",
+   "type": "string",
+   "nullable": true,
+   "applies_to": "train_xenocanto",
+   "description": "Recording's original (focal) common name as filed on Xeno-Canto."
+  },
+  {
+   "name": "xc_recordist",
+   "group": "Xeno-Canto source provenance",
+   "type": "string",
+   "nullable": true,
+   "applies_to": "train_xenocanto",
+   "description": "Original recordist credited on Xeno-Canto; attribution for the focal audio."
+  },
+  {
+   "name": "xc_url",
+   "group": "Xeno-Canto source provenance",
+   "type": "string",
+   "format": "uri",
+   "nullable": true,
+   "applies_to": "train_xenocanto",
+   "description": "Link to the recording on xeno-canto.org."
+  }
+ ],
+ "notes": [
+  "The two soundscape subsets have 17 columns; train_xenocanto has 22 (the same 17 plus xc_id, xc_original_scientific_name, xc_original_common_name, xc_recordist, xc_url).",
+  "Multi-label fields use '|' as separator; only train_soundscape currently contains multi-species rows.",
+  "There is no standalone voc_type column; the vocalization type is encoded after '#' in ebird#voc_type.",
+  "lat/long are rounded to whole degrees and are empty for the focal (train_xenocanto) recordings.",
+  "See voc_types.json for vocalization-type values and their per-subset counts.",
+  "Rows with label_status = zero_area_box (40: 18 in test_soundscape, 22 in train_xenocanto) carry a valid species and vocalization type but a bounding box of zero extent in both time and frequency. Filter them out before any detection/localization task.",
+  "Known issue: in train_xenocanto, recording XC667540 (filepath XC001/001406.flac) is 19.99 s long but carries 4 annotations between 20.38 s and 26.43 s, i.e. past the end of the distributed audio. The annotation times match the source validation pass, so the shipped audio file is truncated relative to the original Xeno-Canto recording. Elsewhere, end_time may exceed the file duration by a few milliseconds (rounding), and in train_soundscape by up to 2.5 s where the fixed +/-2.5 s window runs past the end of a short clip.",
+  "scientific_name: 'Thinornis' and 'Botaurus' appeared as genus-only labels in earlier versions; they are now the full binomials 'Charadrius dubius' (lirplo) and 'Botaurus minutus' (litbit1). 'Botaurus stellaris' (grebit1) is a separate, unaffected species."
+ ]
+}

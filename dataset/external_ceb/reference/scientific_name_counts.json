@@ -1,0 +1,1607 @@
+{
+ "_about": "Counts of scientific_name values across the Central European Forest Soundscapes (CEF) subsets, computed from the per-subset CSV files. For multilabel annotations, pipe-separated scientific names are counted individually. '(missing)' = annotations with no scientific_name assigned.",
+ "scientific_name_counts": {
+  "Dendrocopos major": {
+   "train_xenocanto": 260,
+   "train_soundscape": 9415,
+   "test_soundscape": 147,
+   "total": 9822
+  },
+  "Turdus merula": {
+   "train_xenocanto": 750,
+   "train_soundscape": 3087,
+   "test_soundscape": 2659,
+   "total": 6496
+  },
+  "Turdus philomelos": {
+   "train_xenocanto": 453,
+   "train_soundscape": 3554,
+   "test_soundscape": 1596,
+   "total": 5603
+  },
+  "Fringilla coelebs": {
+   "train_xenocanto": 1212,
+   "train_soundscape": 2445,
+   "test_soundscape": 1906,
+   "total": 5563
+  },
+  "Strix aluco": {
+   "train_xenocanto": 113,
+   "train_soundscape": 3387,
+   "test_soundscape": 53,
+   "total": 3553
+  },
+  "Erithacus rubecula": {
+   "train_xenocanto": 526,
+   "train_soundscape": 1417,
+   "test_soundscape": 1603,
+   "total": 3546
+  },
+  "Sylvia atricapilla": {
+   "train_xenocanto": 479,
+   "train_soundscape": 1227,
+   "test_soundscape": 1051,
+   "total": 2757
+  },
+  "Phylloscopus collybita": {
+   "train_xenocanto": 499,
+   "train_soundscape": 1293,
+   "test_soundscape": 907,
+   "total": 2699
+  },
+  "Dryobates minor": {
+   "train_xenocanto": 1,
+   "train_soundscape": 2255,
+   "test_soundscape": 0,
+   "total": 2256
+  },
+  "Picus canus": {
+   "train_xenocanto": 66,
+   "train_soundscape": 2023,
+   "test_soundscape": 9,
+   "total": 2098
+  },
+  "Acrocephalus scirpaceus": {
+   "train_xenocanto": 1,
+   "train_soundscape": 2042,
+   "test_soundscape": 0,
+   "total": 2043
+  },
+  "Troglodytes troglodytes": {
+   "train_xenocanto": 300,
+   "train_soundscape": 1072,
+   "test_soundscape": 462,
+   "total": 1834
+  },
+  "Parus major": {
+   "train_xenocanto": 627,
+   "train_soundscape": 635,
+   "test_soundscape": 504,
+   "total": 1766
+  },
+  "Loxia curvirostra": {
+   "train_xenocanto": 196,
+   "train_soundscape": 1401,
+   "test_soundscape": 151,
+   "total": 1748
+  },
+  "Cyanistes caeruleus": {
+   "train_xenocanto": 627,
+   "train_soundscape": 488,
+   "test_soundscape": 566,
+   "total": 1681
+  },
+  "Periparus ater": {
+   "train_xenocanto": 341,
+   "train_soundscape": 851,
+   "test_soundscape": 301,
+   "total": 1493
+  },
+  "Dryocopus martius": {
+   "train_xenocanto": 178,
+   "train_soundscape": 1250,
+   "test_soundscape": 38,
+   "total": 1466
+  },
+  "Aegolius funereus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1339,
+   "test_soundscape": 0,
+   "total": 1339
+  },
+  "Picus viridis": {
+   "train_xenocanto": 56,
+   "train_soundscape": 1187,
+   "test_soundscape": 19,
+   "total": 1262
+  },
+  "Turdus viscivorus": {
+   "train_xenocanto": 145,
+   "train_soundscape": 565,
+   "test_soundscape": 405,
+   "total": 1115
+  },
+  "Luscinia svecica": {
+   "train_xenocanto": 2,
+   "train_soundscape": 1092,
+   "test_soundscape": 0,
+   "total": 1094
+  },
+  "Sitta europaea": {
+   "train_xenocanto": 236,
+   "train_soundscape": 627,
+   "test_soundscape": 229,
+   "total": 1092
+  },
+  "Regulus ignicapilla": {
+   "train_xenocanto": 224,
+   "train_soundscape": 481,
+   "test_soundscape": 370,
+   "total": 1075
+  },
+  "Alauda arvensis": {
+   "train_xenocanto": 130,
+   "train_soundscape": 858,
+   "test_soundscape": 7,
+   "total": 995
+  },
+  "Phylloscopus trochilus": {
+   "train_xenocanto": 112,
+   "train_soundscape": 651,
+   "test_soundscape": 133,
+   "total": 896
+  },
+  "Locustella naevia": {
+   "train_xenocanto": 6,
+   "train_soundscape": 856,
+   "test_soundscape": 0,
+   "total": 862
+  },
+  "Scolopax rusticola": {
+   "train_xenocanto": 121,
+   "train_soundscape": 730,
+   "test_soundscape": 8,
+   "total": 859
+  },
+  "Anthus trivialis": {
+   "train_xenocanto": 93,
+   "train_soundscape": 682,
+   "test_soundscape": 67,
+   "total": 842
+  },
+  "Carduelis citrinella": {
+   "train_xenocanto": 0,
+   "train_soundscape": 786,
+   "test_soundscape": 0,
+   "total": 786
+  },
+  "Regulus regulus": {
+   "train_xenocanto": 206,
+   "train_soundscape": 279,
+   "test_soundscape": 295,
+   "total": 780
+  },
+  "Poecile palustris": {
+   "train_xenocanto": 331,
+   "train_soundscape": 204,
+   "test_soundscape": 205,
+   "total": 740
+  },
+  "Prunella modularis": {
+   "train_xenocanto": 142,
+   "train_soundscape": 454,
+   "test_soundscape": 98,
+   "total": 694
+  },
+  "Anser anser": {
+   "train_xenocanto": 12,
+   "train_soundscape": 679,
+   "test_soundscape": 0,
+   "total": 691
+  },
+  "Coccothraustes coccothraustes": {
+   "train_xenocanto": 347,
+   "train_soundscape": 230,
+   "test_soundscape": 81,
+   "total": 658
+  },
+  "Emberiza citrinella": {
+   "train_xenocanto": 349,
+   "train_soundscape": 107,
+   "test_soundscape": 198,
+   "total": 654
+  },
+  "Cuculus canorus": {
+   "train_xenocanto": 220,
+   "train_soundscape": 335,
+   "test_soundscape": 79,
+   "total": 634
+  },
+  "Corvus corax": {
+   "train_xenocanto": 302,
+   "train_soundscape": 292,
+   "test_soundscape": 24,
+   "total": 618
+  },
+  "Dendrocoptes medius": {
+   "train_xenocanto": 59,
+   "train_soundscape": 533,
+   "test_soundscape": 2,
+   "total": 594
+  },
+  "Emberiza schoeniclus": {
+   "train_xenocanto": 6,
+   "train_soundscape": 581,
+   "test_soundscape": 0,
+   "total": 587
+  },
+  "Chloris chloris": {
+   "train_xenocanto": 290,
+   "train_soundscape": 285,
+   "test_soundscape": 10,
+   "total": 585
+  },
+  "Buteo buteo": {
+   "train_xenocanto": 6,
+   "train_soundscape": 574,
+   "test_soundscape": 0,
+   "total": 580
+  },
+  "Garrulus glandarius": {
+   "train_xenocanto": 153,
+   "train_soundscape": 375,
+   "test_soundscape": 30,
+   "total": 558
+  },
+  "Coloeus monedula": {
+   "train_xenocanto": 187,
+   "train_soundscape": 357,
+   "test_soundscape": 1,
+   "total": 545
+  },
+  "Pyrrhula pyrrhula": {
+   "train_xenocanto": 204,
+   "train_soundscape": 168,
+   "test_soundscape": 160,
+   "total": 532
+  },
+  "Muscicapa striata": {
+   "train_xenocanto": 295,
+   "train_soundscape": 89,
+   "test_soundscape": 142,
+   "total": 526
+  },
+  "Glaucidium passerinum": {
+   "train_xenocanto": 0,
+   "train_soundscape": 517,
+   "test_soundscape": 0,
+   "total": 517
+  },
+  "Acrocephalus schoenobaenus": {
+   "train_xenocanto": 7,
+   "train_soundscape": 504,
+   "test_soundscape": 0,
+   "total": 511
+  },
+  "Columba palumbus": {
+   "train_xenocanto": 130,
+   "train_soundscape": 320,
+   "test_soundscape": 60,
+   "total": 510
+  },
+  "Spinus spinus": {
+   "train_xenocanto": 312,
+   "train_soundscape": 146,
+   "test_soundscape": 43,
+   "total": 501
+  },
+  "Locustella luscinioides": {
+   "train_xenocanto": 0,
+   "train_soundscape": 496,
+   "test_soundscape": 0,
+   "total": 496
+  },
+  "Passer domesticus": {
+   "train_xenocanto": 209,
+   "train_soundscape": 285,
+   "test_soundscape": 0,
+   "total": 494
+  },
+  "Aves": {
+   "train_xenocanto": 491,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 491
+  },
+  "Rallus aquaticus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 490,
+   "test_soundscape": 0,
+   "total": 490
+  },
+  "Corvus corone": {
+   "train_xenocanto": 215,
+   "train_soundscape": 250,
+   "test_soundscape": 13,
+   "total": 478
+  },
+  "Carduelis carduelis": {
+   "train_xenocanto": 384,
+   "train_soundscape": 64,
+   "test_soundscape": 1,
+   "total": 449
+  },
+  "Certhia familiaris": {
+   "train_xenocanto": 239,
+   "train_soundscape": 119,
+   "test_soundscape": 62,
+   "total": 420
+  },
+  "Bubo bubo": {
+   "train_xenocanto": 0,
+   "train_soundscape": 397,
+   "test_soundscape": 0,
+   "total": 397
+  },
+  "Lophophanes cristatus": {
+   "train_xenocanto": 82,
+   "train_soundscape": 204,
+   "test_soundscape": 100,
+   "total": 386
+  },
+  "Anas platyrhynchos": {
+   "train_xenocanto": 9,
+   "train_soundscape": 373,
+   "test_soundscape": 0,
+   "total": 382
+  },
+  "Ficedula hypoleuca": {
+   "train_xenocanto": 112,
+   "train_soundscape": 219,
+   "test_soundscape": 11,
+   "total": 342
+  },
+  "Columba oenas": {
+   "train_xenocanto": 66,
+   "train_soundscape": 248,
+   "test_soundscape": 4,
+   "total": 318
+  },
+  "Dendrocopos leucotos": {
+   "train_xenocanto": 0,
+   "train_soundscape": 311,
+   "test_soundscape": 0,
+   "total": 311
+  },
+  "Fulica atra": {
+   "train_xenocanto": 21,
+   "train_soundscape": 273,
+   "test_soundscape": 0,
+   "total": 294
+  },
+  "Poecile montanus": {
+   "train_xenocanto": 80,
+   "train_soundscape": 191,
+   "test_soundscape": 21,
+   "total": 292
+  },
+  "Certhia brachydactyla": {
+   "train_xenocanto": 109,
+   "train_soundscape": 120,
+   "test_soundscape": 61,
+   "total": 290
+  },
+  "Phylloscopus sibillatrix": {
+   "train_xenocanto": 117,
+   "train_soundscape": 160,
+   "test_soundscape": 7,
+   "total": 284
+  },
+  "Porzana porzana": {
+   "train_xenocanto": 2,
+   "train_soundscape": 278,
+   "test_soundscape": 0,
+   "total": 280
+  },
+  "Motacilla alba": {
+   "train_xenocanto": 13,
+   "train_soundscape": 256,
+   "test_soundscape": 0,
+   "total": 269
+  },
+  "Passer montanus": {
+   "train_xenocanto": 68,
+   "train_soundscape": 199,
+   "test_soundscape": 0,
+   "total": 267
+  },
+  "Picoides tridactylus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 256,
+   "test_soundscape": 0,
+   "total": 256
+  },
+  "Fringilla montifringilla": {
+   "train_xenocanto": 162,
+   "train_soundscape": 37,
+   "test_soundscape": 51,
+   "total": 250
+  },
+  "Turdus iliacus": {
+   "train_xenocanto": 139,
+   "train_soundscape": 91,
+   "test_soundscape": 14,
+   "total": 244
+  },
+  "Cinclus cinclus": {
+   "train_xenocanto": 150,
+   "train_soundscape": 82,
+   "test_soundscape": 7,
+   "total": 239
+  },
+  "Asio otus": {
+   "train_xenocanto": 1,
+   "train_soundscape": 234,
+   "test_soundscape": 0,
+   "total": 235
+  },
+  "Lagopus muta": {
+   "train_xenocanto": 1,
+   "train_soundscape": 231,
+   "test_soundscape": 0,
+   "total": 232
+  },
+  "Sturnus vulgaris": {
+   "train_xenocanto": 105,
+   "train_soundscape": 77,
+   "test_soundscape": 48,
+   "total": 230
+  },
+  "Turdus pilaris": {
+   "train_xenocanto": 112,
+   "train_soundscape": 112,
+   "test_soundscape": 2,
+   "total": 226
+  },
+  "Nucifraga caryocatactes": {
+   "train_xenocanto": 1,
+   "train_soundscape": 210,
+   "test_soundscape": 0,
+   "total": 211
+  },
+  "Turdus torquatus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 210,
+   "test_soundscape": 0,
+   "total": 210
+  },
+  "Alopochen aegyptiaca": {
+   "train_xenocanto": 0,
+   "train_soundscape": 208,
+   "test_soundscape": 0,
+   "total": 208
+  },
+  "Tetrastes bonasia": {
+   "train_xenocanto": 2,
+   "train_soundscape": 202,
+   "test_soundscape": 0,
+   "total": 204
+  },
+  "Tachybaptus ruficollis": {
+   "train_xenocanto": 3,
+   "train_soundscape": 194,
+   "test_soundscape": 0,
+   "total": 197
+  },
+  "Chroicocephalus ridibundus": {
+   "train_xenocanto": 13,
+   "train_soundscape": 183,
+   "test_soundscape": 0,
+   "total": 196
+  },
+  "Ficedula parva": {
+   "train_xenocanto": 0,
+   "train_soundscape": 196,
+   "test_soundscape": 0,
+   "total": 196
+  },
+  "Luscinia megarhynchos": {
+   "train_xenocanto": 161,
+   "train_soundscape": 32,
+   "test_soundscape": 1,
+   "total": 194
+  },
+  "Phoenicurus ochruros": {
+   "train_xenocanto": 26,
+   "train_soundscape": 168,
+   "test_soundscape": 0,
+   "total": 194
+  },
+  "Aegithalos caudatus": {
+   "train_xenocanto": 58,
+   "train_soundscape": 129,
+   "test_soundscape": 0,
+   "total": 187
+  },
+  "Zapornia pusilla": {
+   "train_xenocanto": 0,
+   "train_soundscape": 186,
+   "test_soundscape": 0,
+   "total": 186
+  },
+  "Numenius arquata": {
+   "train_xenocanto": 12,
+   "train_soundscape": 166,
+   "test_soundscape": 0,
+   "total": 178
+  },
+  "Prunella collaris": {
+   "train_xenocanto": 0,
+   "train_soundscape": 175,
+   "test_soundscape": 0,
+   "total": 175
+  },
+  "Sylvia borin": {
+   "train_xenocanto": 86,
+   "train_soundscape": 63,
+   "test_soundscape": 24,
+   "total": 173
+  },
+  "Curruca communis": {
+   "train_xenocanto": 128,
+   "train_soundscape": 33,
+   "test_soundscape": 7,
+   "total": 168
+  },
+  "Tetrao urogallus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 157,
+   "test_soundscape": 0,
+   "total": 157
+  },
+  "Tringa nebularia": {
+   "train_xenocanto": 1,
+   "train_soundscape": 152,
+   "test_soundscape": 0,
+   "total": 153
+  },
+  "Jynx torquilla": {
+   "train_xenocanto": 2,
+   "train_soundscape": 150,
+   "test_soundscape": 0,
+   "total": 152
+  },
+  "Tichodroma muraria": {
+   "train_xenocanto": 0,
+   "train_soundscape": 152,
+   "test_soundscape": 0,
+   "total": 152
+  },
+  "Phylloscopus bonelli": {
+   "train_xenocanto": 9,
+   "train_soundscape": 139,
+   "test_soundscape": 0,
+   "total": 148
+  },
+  "Ficedula albicollis": {
+   "train_xenocanto": 0,
+   "train_soundscape": 144,
+   "test_soundscape": 0,
+   "total": 144
+  },
+  "Anthus spinoletta": {
+   "train_xenocanto": 6,
+   "train_soundscape": 134,
+   "test_soundscape": 0,
+   "total": 140
+  },
+  "Gallinula chloropus": {
+   "train_xenocanto": 3,
+   "train_soundscape": 132,
+   "test_soundscape": 0,
+   "total": 135
+  },
+  "Pyrrhocorax graculus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 135,
+   "test_soundscape": 0,
+   "total": 135
+  },
+  "Gallinago gallinago": {
+   "train_xenocanto": 7,
+   "train_soundscape": 127,
+   "test_soundscape": 0,
+   "total": 134
+  },
+  "Nycticorax nycticorax": {
+   "train_xenocanto": 0,
+   "train_soundscape": 129,
+   "test_soundscape": 0,
+   "total": 129
+  },
+  "Haematopus ostralegus": {
+   "train_xenocanto": 3,
+   "train_soundscape": 121,
+   "test_soundscape": 0,
+   "total": 124
+  },
+  "Vanellus vanellus": {
+   "train_xenocanto": 6,
+   "train_soundscape": 116,
+   "test_soundscape": 2,
+   "total": 124
+  },
+  "Anthus pratensis": {
+   "train_xenocanto": 19,
+   "train_soundscape": 96,
+   "test_soundscape": 0,
+   "total": 115
+  },
+  "Lyrurus tetrix": {
+   "train_xenocanto": 0,
+   "train_soundscape": 111,
+   "test_soundscape": 0,
+   "total": 111
+  },
+  "Streptopelia turtur": {
+   "train_xenocanto": 56,
+   "train_soundscape": 50,
+   "test_soundscape": 4,
+   "total": 110
+  },
+  "Tringa erythropus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 108,
+   "test_soundscape": 0,
+   "total": 108
+  },
+  "Anas crecca": {
+   "train_xenocanto": 0,
+   "train_soundscape": 106,
+   "test_soundscape": 0,
+   "total": 106
+  },
+  "Charadrius dubius": {
+   "train_xenocanto": 1,
+   "train_soundscape": 103,
+   "test_soundscape": 0,
+   "total": 104
+  },
+  "Tringa totanus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 101,
+   "test_soundscape": 0,
+   "total": 101
+  },
+  "Hirundo rustica": {
+   "train_xenocanto": 8,
+   "train_soundscape": 87,
+   "test_soundscape": 0,
+   "total": 95
+  },
+  "Acanthis cabaret": {
+   "train_xenocanto": 5,
+   "train_soundscape": 85,
+   "test_soundscape": 0,
+   "total": 90
+  },
+  "Burhinus oedicnemus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 83,
+   "test_soundscape": 0,
+   "total": 83
+  },
+  "Carpodacus erythrinus": {
+   "train_xenocanto": 3,
+   "train_soundscape": 80,
+   "test_soundscape": 0,
+   "total": 83
+  },
+  "Actitis hypoleucos": {
+   "train_xenocanto": 0,
+   "train_soundscape": 80,
+   "test_soundscape": 0,
+   "total": 80
+  },
+  "Grus grus": {
+   "train_xenocanto": 7,
+   "train_soundscape": 73,
+   "test_soundscape": 0,
+   "total": 80
+  },
+  "Mareca strepera": {
+   "train_xenocanto": 0,
+   "train_soundscape": 80,
+   "test_soundscape": 0,
+   "total": 80
+  },
+  "Montifringilla nivalis": {
+   "train_xenocanto": 0,
+   "train_soundscape": 80,
+   "test_soundscape": 0,
+   "total": 80
+  },
+  "Acrocephalus palustris": {
+   "train_xenocanto": 24,
+   "train_soundscape": 53,
+   "test_soundscape": 0,
+   "total": 77
+  },
+  "Acrocephalus arundinaceus": {
+   "train_xenocanto": 1,
+   "train_soundscape": 75,
+   "test_soundscape": 0,
+   "total": 76
+  },
+  "Phasianus colchicus": {
+   "train_xenocanto": 8,
+   "train_soundscape": 68,
+   "test_soundscape": 0,
+   "total": 76
+  },
+  "Phoenicurus phoenicurus": {
+   "train_xenocanto": 11,
+   "train_soundscape": 61,
+   "test_soundscape": 0,
+   "total": 72
+  },
+  "Oenanthe oenanthe": {
+   "train_xenocanto": 3,
+   "train_soundscape": 68,
+   "test_soundscape": 0,
+   "total": 71
+  },
+  "Caprimulgus europaeus": {
+   "train_xenocanto": 9,
+   "train_soundscape": 61,
+   "test_soundscape": 0,
+   "total": 70
+  },
+  "Cisticola juncidis": {
+   "train_xenocanto": 12,
+   "train_soundscape": 58,
+   "test_soundscape": 0,
+   "total": 70
+  },
+  "Linaria cannabina": {
+   "train_xenocanto": 15,
+   "train_soundscape": 51,
+   "test_soundscape": 0,
+   "total": 66
+  },
+  "Motacilla flava": {
+   "train_xenocanto": 30,
+   "train_soundscape": 33,
+   "test_soundscape": 0,
+   "total": 63
+  },
+  "Pica pica": {
+   "train_xenocanto": 47,
+   "train_soundscape": 15,
+   "test_soundscape": 0,
+   "total": 62
+  },
+  "Tringa ochropus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 62,
+   "test_soundscape": 0,
+   "total": 62
+  },
+  "Saxicola rubicola": {
+   "train_xenocanto": 9,
+   "train_soundscape": 51,
+   "test_soundscape": 0,
+   "total": 60
+  },
+  "Vireo olivaceus": {
+   "train_xenocanto": 59,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 59
+  },
+  "Delichon urbicum": {
+   "train_xenocanto": 19,
+   "train_soundscape": 38,
+   "test_soundscape": 0,
+   "total": 57
+  },
+  "Ardea cinerea": {
+   "train_xenocanto": 4,
+   "train_soundscape": 48,
+   "test_soundscape": 0,
+   "total": 52
+  },
+  "Anthus cervinus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 50,
+   "test_soundscape": 0,
+   "total": 50
+  },
+  "Tringa glareola": {
+   "train_xenocanto": 0,
+   "train_soundscape": 47,
+   "test_soundscape": 0,
+   "total": 47
+  },
+  "Falco peregrinus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 45,
+   "test_soundscape": 0,
+   "total": 45
+  },
+  "Accipiter nisus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 44,
+   "test_soundscape": 0,
+   "total": 44
+  },
+  "Botaurus minutus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 44,
+   "test_soundscape": 0,
+   "total": 44
+  },
+  "Streptopelia decaocto": {
+   "train_xenocanto": 39,
+   "train_soundscape": 5,
+   "test_soundscape": 0,
+   "total": 44
+  },
+  "Strix uralensis": {
+   "train_xenocanto": 0,
+   "train_soundscape": 44,
+   "test_soundscape": 0,
+   "total": 44
+  },
+  "Branta canadensis": {
+   "train_xenocanto": 22,
+   "train_soundscape": 21,
+   "test_soundscape": 0,
+   "total": 43
+  },
+  "Oriolus oriolus": {
+   "train_xenocanto": 11,
+   "train_soundscape": 30,
+   "test_soundscape": 0,
+   "total": 41
+  },
+  "Mareca penelope": {
+   "train_xenocanto": 1,
+   "train_soundscape": 38,
+   "test_soundscape": 0,
+   "total": 39
+  },
+  "Astur atricapillus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 32,
+   "test_soundscape": 4,
+   "total": 36
+  },
+  "Corvus frugilegus": {
+   "train_xenocanto": 27,
+   "train_soundscape": 9,
+   "test_soundscape": 0,
+   "total": 36
+  },
+  "Panurus biarmicus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 36,
+   "test_soundscape": 0,
+   "total": 36
+  },
+  "Acrocephalus paludicola": {
+   "train_xenocanto": 0,
+   "train_soundscape": 35,
+   "test_soundscape": 0,
+   "total": 35
+  },
+  "(missing)": {
+   "train_xenocanto": 2,
+   "train_soundscape": 30,
+   "test_soundscape": 0,
+   "total": 32
+  },
+  "Motacilla cinerea": {
+   "train_xenocanto": 4,
+   "train_soundscape": 28,
+   "test_soundscape": 0,
+   "total": 32
+  },
+  "Circus aeruginosus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 31,
+   "test_soundscape": 0,
+   "total": 31
+  },
+  "Coturnix coturnix": {
+   "train_xenocanto": 5,
+   "train_soundscape": 26,
+   "test_soundscape": 0,
+   "total": 31
+  },
+  "Curruca curruca": {
+   "train_xenocanto": 3,
+   "train_soundscape": 28,
+   "test_soundscape": 0,
+   "total": 31
+  },
+  "Larus argentatus": {
+   "train_xenocanto": 2,
+   "train_soundscape": 28,
+   "test_soundscape": 0,
+   "total": 30
+  },
+  "Rana sp.": {
+   "train_xenocanto": 24,
+   "train_soundscape": 6,
+   "test_soundscape": 0,
+   "total": 30
+  },
+  "Serinus serinus": {
+   "train_xenocanto": 19,
+   "train_soundscape": 10,
+   "test_soundscape": 0,
+   "total": 29
+  },
+  "Lanius collurio": {
+   "train_xenocanto": 3,
+   "train_soundscape": 25,
+   "test_soundscape": 0,
+   "total": 28
+  },
+  "Delichon lagopodum": {
+   "train_xenocanto": 0,
+   "train_soundscape": 27,
+   "test_soundscape": 0,
+   "total": 27
+  },
+  "Eudromias morinellus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 26,
+   "test_soundscape": 0,
+   "total": 26
+  },
+  "Tyto furcata": {
+   "train_xenocanto": 0,
+   "train_soundscape": 25,
+   "test_soundscape": 0,
+   "total": 25
+  },
+  "Falco tinnunculus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 23,
+   "test_soundscape": 0,
+   "total": 23
+  },
+  "Gallus gallus": {
+   "train_xenocanto": 22,
+   "train_soundscape": 0,
+   "test_soundscape": 1,
+   "total": 23
+  },
+  "Upupa epops": {
+   "train_xenocanto": 23,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 23
+  },
+  "Alcedo atthis": {
+   "train_xenocanto": 0,
+   "train_soundscape": 22,
+   "test_soundscape": 0,
+   "total": 22
+  },
+  "Anthus campestris": {
+   "train_xenocanto": 0,
+   "train_soundscape": 22,
+   "test_soundscape": 0,
+   "total": 22
+  },
+  "Estrilda astrild": {
+   "train_xenocanto": 21,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 21
+  },
+  "Hippolais icterina": {
+   "train_xenocanto": 6,
+   "train_soundscape": 15,
+   "test_soundscape": 0,
+   "total": 21
+  },
+  "Larus canus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 20,
+   "test_soundscape": 0,
+   "total": 20
+  },
+  "Background": {
+   "train_xenocanto": 0,
+   "train_soundscape": 19,
+   "test_soundscape": 0,
+   "total": 19
+  },
+  "Charadrius hiaticula": {
+   "train_xenocanto": 0,
+   "train_soundscape": 18,
+   "test_soundscape": 0,
+   "total": 18
+  },
+  "Spatula clypeata": {
+   "train_xenocanto": 0,
+   "train_soundscape": 18,
+   "test_soundscape": 0,
+   "total": 18
+  },
+  "Emberiza calandra": {
+   "train_xenocanto": 3,
+   "train_soundscape": 14,
+   "test_soundscape": 0,
+   "total": 17
+  },
+  "Ichthyaetus melanocephalus": {
+   "train_xenocanto": 3,
+   "train_soundscape": 14,
+   "test_soundscape": 0,
+   "total": 17
+  },
+  "Empidonax minimus": {
+   "train_xenocanto": 16,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 16
+  },
+  "Cygnus olor": {
+   "train_xenocanto": 4,
+   "train_soundscape": 11,
+   "test_soundscape": 0,
+   "total": 15
+  },
+  "Merops apiaster": {
+   "train_xenocanto": 5,
+   "train_soundscape": 9,
+   "test_soundscape": 0,
+   "total": 14
+  },
+  "Milvus milvus": {
+   "train_xenocanto": 1,
+   "train_soundscape": 13,
+   "test_soundscape": 0,
+   "total": 14
+  },
+  "Accipiter gentilis": {
+   "train_xenocanto": 0,
+   "train_soundscape": 13,
+   "test_soundscape": 0,
+   "total": 13
+  },
+  "Anthus hodgsoni": {
+   "train_xenocanto": 1,
+   "train_soundscape": 12,
+   "test_soundscape": 0,
+   "total": 13
+  },
+  "Emberiza cirlus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 13,
+   "test_soundscape": 0,
+   "total": 13
+  },
+  "Falco subbuteo": {
+   "train_xenocanto": 0,
+   "train_soundscape": 13,
+   "test_soundscape": 0,
+   "total": 13
+  },
+  "Numenius phaeopus": {
+   "train_xenocanto": 4,
+   "train_soundscape": 9,
+   "test_soundscape": 0,
+   "total": 13
+  },
+  "Tadorna tadorna": {
+   "train_xenocanto": 0,
+   "train_soundscape": 13,
+   "test_soundscape": 0,
+   "total": 13
+  },
+  "Athene noctua": {
+   "train_xenocanto": 0,
+   "train_soundscape": 12,
+   "test_soundscape": 0,
+   "total": 12
+  },
+  "Capreolus capreolus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 11,
+   "test_soundscape": 0,
+   "total": 11
+  },
+  "Lullula arborea": {
+   "train_xenocanto": 5,
+   "train_soundscape": 6,
+   "test_soundscape": 0,
+   "total": 11
+  },
+  "Luscinia luscinia": {
+   "train_xenocanto": 11,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 11
+  },
+  "Apus apus": {
+   "train_xenocanto": 1,
+   "train_soundscape": 9,
+   "test_soundscape": 0,
+   "total": 10
+  },
+  "Canis lupus familiaris": {
+   "train_xenocanto": 7,
+   "train_soundscape": 3,
+   "test_soundscape": 0,
+   "total": 10
+  },
+  "Pycnonotus xanthopygos": {
+   "train_xenocanto": 10,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 10
+  },
+  "Remiz pendulinus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 10,
+   "test_soundscape": 0,
+   "total": 10
+  },
+  "Branta leucopsis": {
+   "train_xenocanto": 2,
+   "train_soundscape": 7,
+   "test_soundscape": 0,
+   "total": 9
+  },
+  "Calidris alpina": {
+   "train_xenocanto": 0,
+   "train_soundscape": 9,
+   "test_soundscape": 0,
+   "total": 9
+  },
+  "Botaurus stellaris": {
+   "train_xenocanto": 0,
+   "train_soundscape": 8,
+   "test_soundscape": 0,
+   "total": 8
+  },
+  "Larus michahellis": {
+   "train_xenocanto": 2,
+   "train_soundscape": 6,
+   "test_soundscape": 0,
+   "total": 8
+  },
+  "Loxia pytyopsittacus": {
+   "train_xenocanto": 8,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 8
+  },
+  "Other": {
+   "train_xenocanto": 5,
+   "train_soundscape": 3,
+   "test_soundscape": 0,
+   "total": 8
+  },
+  "Bucephala clangula": {
+   "train_xenocanto": 1,
+   "train_soundscape": 6,
+   "test_soundscape": 0,
+   "total": 7
+  },
+  "Curruca melanocephala": {
+   "train_xenocanto": 7,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 7
+  },
+  "Emberiza hortulana": {
+   "train_xenocanto": 2,
+   "train_soundscape": 5,
+   "test_soundscape": 0,
+   "total": 7
+  },
+  "Perdix perdix": {
+   "train_xenocanto": 0,
+   "train_soundscape": 7,
+   "test_soundscape": 0,
+   "total": 7
+  },
+  "Tachymarptis melba": {
+   "train_xenocanto": 0,
+   "train_soundscape": 7,
+   "test_soundscape": 0,
+   "total": 7
+  },
+  "Tadorna ferruginea": {
+   "train_xenocanto": 0,
+   "train_soundscape": 7,
+   "test_soundscape": 0,
+   "total": 7
+  },
+  "Bombina bombina": {
+   "train_xenocanto": 6,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 6
+  },
+  "Cettia cetti": {
+   "train_xenocanto": 6,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 6
+  },
+  "Podiceps cristatus": {
+   "train_xenocanto": 3,
+   "train_soundscape": 3,
+   "test_soundscape": 0,
+   "total": 6
+  },
+  "Ptyonoprogne rupestris": {
+   "train_xenocanto": 0,
+   "train_soundscape": 6,
+   "test_soundscape": 0,
+   "total": 6
+  },
+  "Emberiza pusilla": {
+   "train_xenocanto": 3,
+   "train_soundscape": 2,
+   "test_soundscape": 0,
+   "total": 5
+  },
+  "Gryllus campestris": {
+   "train_xenocanto": 5,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 5
+  },
+  "Phylloscopus humei": {
+   "train_xenocanto": 5,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 5
+  },
+  "Aix galericulata": {
+   "train_xenocanto": 0,
+   "train_soundscape": 4,
+   "test_soundscape": 0,
+   "total": 4
+  },
+  "Aythya fuligula": {
+   "train_xenocanto": 0,
+   "train_soundscape": 4,
+   "test_soundscape": 0,
+   "total": 4
+  },
+  "Calidris ferruginea": {
+   "train_xenocanto": 0,
+   "train_soundscape": 4,
+   "test_soundscape": 0,
+   "total": 4
+  },
+  "Sterna hirundo": {
+   "train_xenocanto": 0,
+   "train_soundscape": 4,
+   "test_soundscape": 0,
+   "total": 4
+  },
+  "Aythya ferina": {
+   "train_xenocanto": 0,
+   "train_soundscape": 3,
+   "test_soundscape": 0,
+   "total": 3
+  },
+  "Bombycilla garrulus": {
+   "train_xenocanto": 3,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 3
+  },
+  "Bufo bufo": {
+   "train_xenocanto": 3,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 3
+  },
+  "Calidris temminckii": {
+   "train_xenocanto": 0,
+   "train_soundscape": 3,
+   "test_soundscape": 0,
+   "total": 3
+  },
+  "Ciconia ciconia": {
+   "train_xenocanto": 0,
+   "train_soundscape": 3,
+   "test_soundscape": 0,
+   "total": 3
+  },
+  "Curruca nisoria": {
+   "train_xenocanto": 3,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 3
+  },
+  "Laniarius barbarus": {
+   "train_xenocanto": 3,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 3
+  },
+  "Saxicola rubetra": {
+   "train_xenocanto": 0,
+   "train_soundscape": 3,
+   "test_soundscape": 0,
+   "total": 3
+  },
+  "Acrocephalus dumetorum": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Ardea alba": {
+   "train_xenocanto": 0,
+   "train_soundscape": 2,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Chlidonias niger": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Columba livia": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Curruca ruppeli": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Cyanistes teneriffae": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Cyanopica cooki": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Emberiza cia": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Ficedula albicilla": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Galerida cristata": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Pernis apivorus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 2,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Phylloscopus fuscatus": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Pluvialis squatarola": {
+   "train_xenocanto": 0,
+   "train_soundscape": 2,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Riparia riparia": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Serinus canaria": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Spatula querquedula": {
+   "train_xenocanto": 0,
+   "train_soundscape": 2,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Tarsiger cyanurus": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Turdus atrogularis": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Zoothera aurea": {
+   "train_xenocanto": 2,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 2
+  },
+  "Anser albifrons": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Anthus richardi": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Aquila chrysaetos": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Caprimulgus ruficollis": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Ciconia nigra": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Crex crex": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Horornis diphone": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Meleagris gallopavo": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Motacilla flava feldegg": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Motacilla flava iberiae": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Otus scops": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Ovis gemlini": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Pandion haliaetus": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Pavo cristatus": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Phylloscopus borealis": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Phylloscopus coronatus": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Phylloscopus trochiloides": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Plectrophenax nivalis": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Pluvialis apricaria": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Psilopogon virens": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Pycnonotus barbatus": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Recurvirostra avosetta": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Strix nebulosa": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Vulpes vulpes": {
+   "train_xenocanto": 0,
+   "train_soundscape": 1,
+   "test_soundscape": 0,
+   "total": 1
+  },
+  "Zonotrichia albicollis": {
+   "train_xenocanto": 1,
+   "train_soundscape": 0,
+   "test_soundscape": 0,
+   "total": 1
+  }
+ }
+}

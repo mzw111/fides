@@ -1,0 +1,33 @@
+{
+  "source": "https://zenodo.org/records/21821133",
+  "files": [
+    {
+      "name": "schema.json",
+      "bytes": 10237,
+      "md5": "0ad197cf958d368dba94b555a8e02cf8",
+      "sha256": "07792fcc50dd82e74cf96fb528c2ac0c9ee5b0d038b76f01163436880a0742e1",
+      "url": "https://zenodo.org/records/21821133/files/schema.json?download=1"
+    },
+    {
+      "name": "scientific_name_counts.json",
+      "bytes": 33116,
+      "md5": "9df90add9df31d5a6745329024d36a62",
+      "sha256": "06d4b6e1120d72823c36f1b7ec7b90cea75cce4d8e80c48b87b36d0c7eb0a8ff",
+      "url": "https://zenodo.org/records/21821133/files/scientific_name_counts.json?download=1"
+    },
+    {
+      "name": "test_soundscape.csv",
+      "bytes": 2401049,
+      "md5": "f572155ae41714e17b218e95d97b1ce9",
+      "sha256": "f6e133ad48820ef1d8f1da8eecd3815fd43d82d89b45b1633829cc1091723f34",
+      "url": "https://zenodo.org/records/21821133/files/test_soundscape.csv?download=1"
+    },
+    {
+      "name": "voc_types.json",
+      "bytes": 3367,
+      "md5": "8acf24a00eecca15abc563a48e69b3bb",
+      "sha256": "491f415f638d14c27d71caa42459c9f163a553e4b707fb948e1ee24e46e79c97",
+      "url": "https://zenodo.org/records/21821133/files/voc_types.json?download=1"
+    }
+  ]
+}
