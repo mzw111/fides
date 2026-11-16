@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "runs": 963,
+  "file_selection_rows": 96300,
+  "per_species_rows": 20223,
+  "source_manifest_sha256": "3dd210ae0462a97ba80505868cff4a40cb3e8d3036789dffda2eb3e3e75722f9",
+  "source_annotations_sha256": "998f93db39ae67a66ab04eb9efda4213598b1b34157ea15c977d1d3589c4ff07",
+  "metrics_sha256": "4dc259ccef2e9362ef691699743229d6010ffb9ac3f2340b9866bd03d082d972",
+  "selections_sha256": "ae3804c2b588b67f08bb48da8be365e7fd1025bd7b8035703aca9033ea3181ab",
+  "per_species_sha256": "8f5103b768c1594261a717640f90deb3ea49d78118c545d029a40415f0002b95",
+  "verifier_sha256": "fea4ce0b7fcd518c51ae186905a7a7241aecb15eea38dc145ed0c697cd69b4d5"
+}

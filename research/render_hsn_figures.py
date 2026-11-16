@@ -30,7 +30,11 @@ def plot(rows, budgets, out, title):
         by[(r["policy"], int(r["budget_percent"]))].append(r)
     metrics = (("named_species_coverage", "Named expert species retained / 21"),
                ("macro_species_file_retention", "Macro per-species file retention"))
-    fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.3), sharex=True)
+    fig = plt.figure(figsize=(11.5, 5.2))
+    grid = fig.add_gridspec(2, 2, height_ratios=[4, 1.15], hspace=.34, wspace=.18)
+    axes = [fig.add_subplot(grid[0, 0]), fig.add_subplot(grid[0, 1])]
+    legend_ax = fig.add_subplot(grid[1, :])
+    legend_ax.axis("off")
     x = np.array(budgets)
     xpos = x if max(budgets) <= 10 else np.log1p(x)
     for ax, (field, ylabel) in zip(axes, metrics):
@@ -53,12 +57,13 @@ def plot(rows, budgets, out, title):
         ax.set_ylim(-.025, 1.025)
         ax.grid(axis="y", alpha=.2)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="lower center", ncol=4, fontsize=8, frameon=False,
-               bbox_to_anchor=(.5, -.015))
+    legend_ax.legend(handles, labels, loc="upper center", ncol=4, fontsize=8,
+                     frameon=False, bbox_to_anchor=(.5, 1.0))
     fig.suptitle(title, fontsize=12)
-    fig.text(.5, .015, "Fixed 100-file HSN soundscape collection; random band is seed variability, not population uncertainty.",
-             ha="center", va="bottom", fontsize=8)
-    fig.tight_layout(rect=(0, .16, 1, .94))
+    legend_ax.text(.5, .05,
+                   "Fixed 100-file HSN soundscape collection; random band is seed variability, not population uncertainty.",
+                   transform=legend_ax.transAxes, ha="center", va="bottom", fontsize=8)
+    fig.subplots_adjust(left=.08, right=.98, top=.86, bottom=.08)
     fig.savefig(out.with_suffix(".svg"), bbox_inches="tight")
     fig.savefig(out.with_suffix(".png"), dpi=220, bbox_inches="tight")
     plt.close(fig)

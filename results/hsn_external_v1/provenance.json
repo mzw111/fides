@@ -1,0 +1,324 @@
+{
+  "protocol_sha256": "7676d4dced5aa35d267be9feb85b8fa42352b03f4d729570b5db885b96586931",
+  "script_sha256": "2a746714ec9f0288460a9a6b546b2ed565e2af445ef30231771cdd8e93541ce4",
+  "manifest_sha256": "3dd210ae0462a97ba80505868cff4a40cb3e8d3036789dffda2eb3e3e75722f9",
+  "annotations_sha256": "998f93db39ae67a66ab04eb9efda4213598b1b34157ea15c977d1d3589c4ff07",
+  "species_sha256": "56c5b0efb151052c076413b94dde9a5f33e1ec4885d2fc91840c298fac6c0ff8",
+  "birdnet_segment_sha256": "f87c7145b23ea3be1fe01a372acc220e6ec94c01f61cd8ad9b0ba4ef044d0c4c",
+  "birdnet_file_scores_sha256": "417fa95a3201f7324eac2d36f305fb58f8d7658e795481bc48e1c531db459818",
+  "model_files": [
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\af.txt",
+      "bytes": 258587,
+      "sha256": "b3d3925ae04acc514b00661f981b5f714ac8e750f83f07389797ccbbcf19f7e6"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ar.txt",
+      "bytes": 264925,
+      "sha256": "1955be7d310855df8d0d705f03d203ca12150c52e7e14c96130c9d223ce7cf45"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\cs.txt",
+      "bytes": 262427,
+      "sha256": "540631ac313494941998469c717e1abd07dc7e0be7852abfb56d24d993df9b6d"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\da.txt",
+      "bytes": 257578,
+      "sha256": "4a6ef5a320b7709d1b6002bf1af0bbedb4ec241dafb05003ec9663f0d8f00426"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\de.txt",
+      "bytes": 252243,
+      "sha256": "57c1cad5221ea12d993e76274b2d74a965a143893d96ba2c3473b3b060047b84"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\en_uk.txt",
+      "bytes": 259894,
+      "sha256": "487937b6ad132b8506215523209a87b86adc9dce8e5ed3048ce9268189dddd3d"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\en_us.txt",
+      "bytes": 259740,
+      "sha256": "b50b77b7c3dfe40cd637e8cccdca0173a0a4ddee8867b830ff3c1a566f477f16"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\es.txt",
+      "bytes": 256846,
+      "sha256": "1c5fa15c8df7bfc32ce783a738a87d4b44445b59ef8c4d70f05f5b159c996da9"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\fi.txt",
+      "bytes": 258340,
+      "sha256": "857c19a5ad44014f81d7005b13cd9700f3b5f1d38abf9447dd972ab39b77932b"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\fr.txt",
+      "bytes": 260569,
+      "sha256": "e392281599d4a2b331e4471bce783313eba4c69150c7b4ff4f44df305880e6b3"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\hu.txt",
+      "bytes": 260045,
+      "sha256": "2fda929c6e62c603130e245869a108b19d1afcb74d68814b424c141eee6e6595"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\it.txt",
+      "bytes": 259823,
+      "sha256": "1cb278ab7c07883ae314b93628cd6bdb15a99605420a866799b756fc76ec0f97"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ja.txt",
+      "bytes": 310145,
+      "sha256": "158c5360676d7fc154b95ed7f161cf845be9ca219a67960901463ddd870b6362"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ko.txt",
+      "bytes": 259315,
+      "sha256": "1ca18ccd11139e0db2a0e9ee51542b67214560b8f5eae1ad7a61a876720b5e60"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\nl.txt",
+      "bytes": 249498,
+      "sha256": "fbeeb54dd126bb3529b413aa9adb6b605785532baf186d7945af051f55943ec7"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\no.txt",
+      "bytes": 229423,
+      "sha256": "db238a3a7ed7c24f9fe0df0bdce07c1605957315e8bb83e5787831bdc6bf5cd4"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\pl.txt",
+      "bytes": 262289,
+      "sha256": "cd2cd044cd1b94f36313395b3e289408d9db113b641901c0caadd9d537931f6b"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\pt.txt",
+      "bytes": 259773,
+      "sha256": "c18b9a9268d8b297d7777c44c65df07dec7013c8336439d8fe8f6ae0b1331839"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ro.txt",
+      "bytes": 261825,
+      "sha256": "5767aa749e1ef85f68bf964c05065d2a1960374f3e6d3d98f613c417fab9960d"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ru.txt",
+      "bytes": 371255,
+      "sha256": "84c5f2f77e00844a204ca3b88eb9d8068d2efc5fb5da717e360cd4b44116d88c"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\sk.txt",
+      "bytes": 263237,
+      "sha256": "c780df4cacff7a6c9184c841f38e69e9b896c50054bc7d279e5049841e39cb55"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\sl.txt",
+      "bytes": 258825,
+      "sha256": "0a1a9680f6a948da2fcda4bb0d894976dbfde6d6d2af071753f32436378294a2"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\sv.txt",
+      "bytes": 250585,
+      "sha256": "197fe92063997c05e0602150ed3bf4a70069dae446243ed8abbbf9f4b180d160"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\th.txt",
+      "bytes": 288421,
+      "sha256": "ee2204352ed1716a7f5273664105dc990545a05dee4269d6039b3eaa71ae5a51"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\tr.txt",
+      "bytes": 274345,
+      "sha256": "1489f1645b54091b1d497d91ad5309996fbc37d3ea918e1350d3b4ba1fe668b1"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\uk.txt",
+      "bytes": 367971,
+      "sha256": "3f3f8d0fbaf5b19463aeeec37297de2b0bde17c91f9e2742d4ae70b89957c141"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\zh.txt",
+      "bytes": 255734,
+      "sha256": "c19bc8a6916098d6652998015288a70e5e2687029d9c14cdc7842b87843b2075"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\model-fp32.tflite",
+      "bytes": 51726412,
+      "sha256": "55f3e4055b1a13bfa9a2452731d0d34f6a02d6b775a334362665892794165e4c"
+    }
+  ],
+  "model_label_file_sha256": "b50b77b7c3dfe40cd637e8cccdca0173a0a4ddee8867b830ff3c1a566f477f16",
+  "selection_code_sha256": "fcf33abac5fc27ac48740ddffa43006d960586cfdeb7a9dc08d7f49095705178",
+  "baseline_code_sha256": "c2c6e448d4e90e630151405d223fc4fbc5c34464280ca20ceba3e35d693c4fb4",
+  "feature_config": {
+    "sample_rate_hz": 16000,
+    "mono": "arithmetic channel mean",
+    "resampling": "scipy.signal.resample_poly with default Kaiser beta=5 window",
+    "n_fft": 512,
+    "hop_samples": 160,
+    "window": "periodic Hann",
+    "stft_boundary": null,
+    "stft_padded": false,
+    "mel_bands": 32,
+    "mel_scale": "HTK: 2595*log10(1+Hz/700)",
+    "fmin_hz": 50,
+    "fmax_hz": 7600,
+    "mel_normalization": "each triangle sums to one",
+    "power_floor": 1e-10,
+    "log": "natural",
+    "pooling": "population mean/std over frames",
+    "scaling": "fixed transductive corpus mean/std, population ddof=0; zero std -> 1",
+    "similarity": "exp(-squared_euclidean/(2*median_positive_pair_squared_distance))",
+    "facility_objective": "mean over corpus of maximum similarity to selected recording",
+    "selection": "greedy marginal facility objective / original OGG bytes; skip nonfitting files",
+    "tie_break": "descending score, then ascending filename; no label access"
+  },
+  "scaling": {
+    "mean": [
+      -17.67394302091489,
+      -18.74116667838623,
+      -19.201439439554466,
+      -19.488443263458706,
+      -19.673472518574762,
+      -19.841617898315157,
+      -19.924542707276597,
+      -20.03543891058936,
+      -20.21393061407549,
+      -20.38197815120666,
+      -20.543640446761714,
+      -20.708397468359184,
+      -20.852700981327175,
+      -21.027058953338663,
+      -21.19050967647327,
+      -21.352080830677384,
+      -21.54347673071898,
+      -21.70088475007908,
+      -21.84769642570175,
+      -21.95912095124018,
+      -22.06883959385681,
+      -22.158014631491092,
+      -22.236369124323165,
+      -22.297179454988715,
+      -22.337520713623157,
+      -22.382915291715378,
+      -22.41531558211567,
+      -22.42928297597247,
+      -22.4386718190648,
+      -22.43373380715221,
+      -22.418618913645318,
+      -22.47767833278434,
+      1.2095128780743714,
+      1.0097718847667982,
+      0.9268850074554458,
+      0.8646473303744823,
+      0.8169371317158448,
+      0.7653959813301923,
+      0.7159023588247926,
+      0.6781646025904147,
+      0.6446267637815883,
+      0.6209058456384009,
+      0.5939012998336003,
+      0.5693855102533983,
+      0.5488453930272377,
+      0.5261072851081505,
+      0.5111775936725911,
+      0.49633380891178264,
+      0.4829532280953165,
+      0.4760009595959349,
+      0.46053219015507046,
+      0.4468664257473937,
+      0.43800895946549673,
+      0.4438750051865099,
+      0.4404788599804844,
+      0.432066276837069,
+      0.43590996229869056,
+      0.41211829141953904,
+      0.40693729900298636,
+      0.41770911607996025,
+      0.40598476248395515,
+      0.38441606021308816,
+      0.3606622584790919,
+      0.33119275757913896
+    ],
+    "std": [
+      0.9562083317016391,
+      1.0494214235270134,
+      1.1421313136356483,
+      1.1415612851070391,
+      1.1135710176727858,
+      1.145160469454051,
+      1.1782776143816163,
+      1.2280833520489003,
+      1.2205648826529703,
+      1.2032155098886235,
+      1.1891117934797597,
+      1.1911376470794648,
+      1.2145581536718144,
+      1.1814878265419664,
+      1.1280529377825173,
+      1.063906040768112,
+      0.9885911189624182,
+      0.9257067577185879,
+      0.8657683502163322,
+      0.8215194924719463,
+      0.7712722549672525,
+      0.7156661993484954,
+      0.681350838075161,
+      0.6643804175495189,
+      0.6231991934067801,
+      0.5578183060822961,
+      0.49171735370555864,
+      0.43237377443864766,
+      0.37323208946063136,
+      0.3402332050049768,
+      0.3193543098700592,
+      0.27297718412470967,
+      0.5121789656450391,
+      0.4267156226918609,
+      0.3844537408196057,
+      0.36685620955274795,
+      0.3468694409468097,
+      0.3019721641888744,
+      0.2363174125526706,
+      0.1755815244488845,
+      0.13594668413444305,
+      0.0975771810111778,
+      0.06517610838356377,
+      0.04723434314581823,
+      0.044508296829062245,
+      0.043503640256970025,
+      0.04538645883759862,
+      0.052310953075449716,
+      0.07607712840006321,
+      0.09811933274208542,
+      0.09949658452440241,
+      0.10026132772556488,
+      0.11651498193550423,
+      0.13967652034438852,
+      0.1516492115399935,
+      0.16581396039619503,
+      0.1858743543900007,
+      0.19336659497701525,
+      0.21859821322170808,
+      0.23783882482478558,
+      0.2447362858814836,
+      0.2499606348487196,
+      0.263249991895433,
+      0.25507838155423623
+    ],
+    "rbf_bandwidth_squared": 85.68428367107404
+  },
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "scipy": "1.14.1",
+  "soundfile": "0.13.1",
+  "files": 100,
+  "source_annotation_rows": 10976,
+  "source_zero_duration_annotation_rows": 63,
+  "source_unidentified_annotation_rows": 680,
+  "named_species": 21,
+  "candidate_bytes": 1419134791,
+  "birdnet_profile_label_count": 1215,
+  "run_count": 963
+}

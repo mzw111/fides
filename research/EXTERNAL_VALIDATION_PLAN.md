@@ -1,5 +1,7 @@
 # Next validation gate: annotated field soundscapes
 
+**Status update, 16 November 2026:** The immediate external field-data gate was completed using the open, expert-annotated [High Sierras Zenodo collection](https://zenodo.org/records/7525805), because it could be acquired and validated in this account without competition credentials. The pre-outcome design, full 100-file manifest, pinned model run and independently verified comparison are in `research/HSN_EXTERNAL_PROTOCOL_V1.md` and `research/HSN_EXTERNAL_FINDINGS_V1.md`. This earlier BirdCLEF+ 2026 access plan remains a candidate **second** field collection and a record of the decision process; statements below about having no external audio were true when this plan was prepared and are no longer current.
+
 Prepared 16 November 2026 after the three curated BirdCLEF 2023 collections were
 fully evaluated. This is a **plan**, not an experiment or result. No external
 audio or labels were downloaded in this step.

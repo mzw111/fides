@@ -1,5 +1,9 @@
 # FIDES results audit
 
+## Verified external field-soundscape result, 16 November 2026
+
+`research/HSN_EXTERNAL_FINDINGS_V1.md` gives the full nine-cap table. The frozen, separate **100 original FLAC / 21 expert-documented species** High Sierras collection has 1,419,134,791 candidate bytes and zero excluded files. At a 5% FLAC byte cap, predicted-label coverage/byte retained **12/21** species using 70,275,187 bytes and 5 files; smallest-first retained **5/21** using 69,181,771 bytes and 6 files. At 10%, the same comparison was **16/21 versus 6/21**. At 5%, macro per-species file retention was 0.1032 versus 0.0217; at 10%, 0.2199 versus 0.0894. **Verified**: 100 source CRC/hash/full-decode/label joins, 100 pinned BirdNET file scores and 99,995 segment rows, and independent metric reconstruction for all 963 policy/seed/cap runs from 96,300 saved file selections plus checks of 20,223 per-species rows (`results/hsn_external_v1/verification.json`). This is expert-label retention on one field collection, not independent classifier accuracy, sensor-network performance, STRC or complete FIDES superiority. The recordings may overlap BirdNET training through prior BirdCLEF/Kaggle use. Never combine its denominator or FLAC bytes with the three OGG cohorts or historical notebook claims.
+
 ## Verified execution results, 15–16 November 2026
 
 These are new runs, separate from the historical claims audited below. The complete nine-cap tables and independent verifier records are in `results/birdnet_budget_150_v1/`, `results/birdnet_budget_225_v1/`, and `results/birdnet_budget_250_v1/`; interpretation is in `research/BIRDNET_FINDINGS_V1.md`.

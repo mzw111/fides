@@ -33,6 +33,7 @@ def main():
     p.add_argument("--manifest", type=Path, required=True)
     p.add_argument("--reference-dir", type=Path, required=True)
     p.add_argument("--results-dir", type=Path, required=True)
+    p.add_argument("--output", type=Path)
     args = p.parse_args()
     source = read(args.reference_dir / "annotations.csv")
     manifest = read(args.manifest)
@@ -118,6 +119,18 @@ def main():
     provenance = json.loads((args.results_dir / "provenance.json").read_text(encoding="utf-8"))
     if provenance["manifest_sha256"] != sha(args.manifest) or provenance["annotations_sha256"] != sha(args.reference_dir / "annotations.csv"):
         raise AssertionError("Source provenance mismatch")
+    if args.output:
+        if args.output.exists():
+            raise FileExistsError(args.output)
+        evidence = {"status": "passed", "runs": len(metrics), "file_selection_rows": len(selected_rows),
+                    "per_species_rows": len(species_rows),
+                    "source_manifest_sha256": sha(args.manifest),
+                    "source_annotations_sha256": sha(args.reference_dir / "annotations.csv"),
+                    "metrics_sha256": sha(args.results_dir / "metrics.csv"),
+                    "selections_sha256": sha(args.results_dir / "selections.csv"),
+                    "per_species_sha256": sha(args.results_dir / "per_species.csv"),
+                    "verifier_sha256": sha(Path(__file__))}
+        args.output.write_text(json.dumps(evidence, indent=2) + "\n", encoding="utf-8")
     print(f"Verified all {len(metrics)} runs, {len(selected_rows)} file selections and {len(species_rows)} per-species rows")
 
 

@@ -1,0 +1,168 @@
+{
+  "birdnet_package": "1.4.0",
+  "ai_edge_litert": "2.3.0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "backend": "LiteRT",
+  "model_version": "2.4",
+  "model_precision": "fp32",
+  "model_source": "official BirdNET model loader; Zenodo record 15050749",
+  "script_sha256": "2c2a1e123f5573b29c6d8aa351cae13dd5ba35afa8101a03395cc69e38d5a87e",
+  "protocol_sha256": "e1b8979226f9ca1ba3bfaf9eb78826d0761f930068a00e39a09f979be0521e98",
+  "manifest_sha256": "3dd210ae0462a97ba80505868cff4a40cb3e8d3036789dffda2eb3e3e75722f9",
+  "manifest_rows": 100,
+  "processed_files": 100,
+  "segment_csv_sha256": "f87c7145b23ea3be1fe01a372acc220e6ec94c01f61cd8ad9b0ba4ef044d0c4c",
+  "file_scores_csv_sha256": "417fa95a3201f7324eac2d36f305fb58f8d7658e795481bc48e1c531db459818",
+  "inference_kwargs": {
+    "top_k": 5,
+    "n_producers": 1,
+    "n_workers": 1,
+    "batch_size": 1,
+    "overlap_duration_s": 0,
+    "default_confidence_threshold": 0.0,
+    "apply_sigmoid": true,
+    "sigmoid_sensitivity": 1.0
+  },
+  "model_cache_files": [
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\af.txt",
+      "bytes": 258587,
+      "sha256": "b3d3925ae04acc514b00661f981b5f714ac8e750f83f07389797ccbbcf19f7e6"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ar.txt",
+      "bytes": 264925,
+      "sha256": "1955be7d310855df8d0d705f03d203ca12150c52e7e14c96130c9d223ce7cf45"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\cs.txt",
+      "bytes": 262427,
+      "sha256": "540631ac313494941998469c717e1abd07dc7e0be7852abfb56d24d993df9b6d"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\da.txt",
+      "bytes": 257578,
+      "sha256": "4a6ef5a320b7709d1b6002bf1af0bbedb4ec241dafb05003ec9663f0d8f00426"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\de.txt",
+      "bytes": 252243,
+      "sha256": "57c1cad5221ea12d993e76274b2d74a965a143893d96ba2c3473b3b060047b84"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\en_uk.txt",
+      "bytes": 259894,
+      "sha256": "487937b6ad132b8506215523209a87b86adc9dce8e5ed3048ce9268189dddd3d"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\en_us.txt",
+      "bytes": 259740,
+      "sha256": "b50b77b7c3dfe40cd637e8cccdca0173a0a4ddee8867b830ff3c1a566f477f16"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\es.txt",
+      "bytes": 256846,
+      "sha256": "1c5fa15c8df7bfc32ce783a738a87d4b44445b59ef8c4d70f05f5b159c996da9"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\fi.txt",
+      "bytes": 258340,
+      "sha256": "857c19a5ad44014f81d7005b13cd9700f3b5f1d38abf9447dd972ab39b77932b"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\fr.txt",
+      "bytes": 260569,
+      "sha256": "e392281599d4a2b331e4471bce783313eba4c69150c7b4ff4f44df305880e6b3"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\hu.txt",
+      "bytes": 260045,
+      "sha256": "2fda929c6e62c603130e245869a108b19d1afcb74d68814b424c141eee6e6595"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\it.txt",
+      "bytes": 259823,
+      "sha256": "1cb278ab7c07883ae314b93628cd6bdb15a99605420a866799b756fc76ec0f97"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ja.txt",
+      "bytes": 310145,
+      "sha256": "158c5360676d7fc154b95ed7f161cf845be9ca219a67960901463ddd870b6362"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ko.txt",
+      "bytes": 259315,
+      "sha256": "1ca18ccd11139e0db2a0e9ee51542b67214560b8f5eae1ad7a61a876720b5e60"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\nl.txt",
+      "bytes": 249498,
+      "sha256": "fbeeb54dd126bb3529b413aa9adb6b605785532baf186d7945af051f55943ec7"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\no.txt",
+      "bytes": 229423,
+      "sha256": "db238a3a7ed7c24f9fe0df0bdce07c1605957315e8bb83e5787831bdc6bf5cd4"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\pl.txt",
+      "bytes": 262289,
+      "sha256": "cd2cd044cd1b94f36313395b3e289408d9db113b641901c0caadd9d537931f6b"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\pt.txt",
+      "bytes": 259773,
+      "sha256": "c18b9a9268d8b297d7777c44c65df07dec7013c8336439d8fe8f6ae0b1331839"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ro.txt",
+      "bytes": 261825,
+      "sha256": "5767aa749e1ef85f68bf964c05065d2a1960374f3e6d3d98f613c417fab9960d"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\ru.txt",
+      "bytes": 371255,
+      "sha256": "84c5f2f77e00844a204ca3b88eb9d8068d2efc5fb5da717e360cd4b44116d88c"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\sk.txt",
+      "bytes": 263237,
+      "sha256": "c780df4cacff7a6c9184c841f38e69e9b896c50054bc7d279e5049841e39cb55"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\sl.txt",
+      "bytes": 258825,
+      "sha256": "0a1a9680f6a948da2fcda4bb0d894976dbfde6d6d2af071753f32436378294a2"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\sv.txt",
+      "bytes": 250585,
+      "sha256": "197fe92063997c05e0602150ed3bf4a70069dae446243ed8abbbf9f4b180d160"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\th.txt",
+      "bytes": 288421,
+      "sha256": "ee2204352ed1716a7f5273664105dc990545a05dee4269d6039b3eaa71ae5a51"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\tr.txt",
+      "bytes": 274345,
+      "sha256": "1489f1645b54091b1d497d91ad5309996fbc37d3ea918e1350d3b4ba1fe668b1"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\uk.txt",
+      "bytes": 367971,
+      "sha256": "3f3f8d0fbaf5b19463aeeec37297de2b0bde17c91f9e2742d4ae70b89957c141"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\labels\\zh.txt",
+      "bytes": 255734,
+      "sha256": "c19bc8a6916098d6652998015288a70e5e2687029d9c14cdc7842b87843b2075"
+    },
+    {
+      "relative_path": "acoustic-models\\v2.4\\tf\\model-fp32.tflite",
+      "bytes": 51726412,
+      "sha256": "55f3e4055b1a13bfa9a2452731d0d34f6a02d6b775a334362665892794165e4c"
+    }
+  ]
+}

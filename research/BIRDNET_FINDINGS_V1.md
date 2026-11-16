@@ -1,5 +1,7 @@
 # Frozen BirdNET byte-budget study — verified exploratory results
 
+**Later separate field validation:** `research/HSN_EXTERNAL_FINDINGS_V1.md` reports the frozen policy on 100 expert-annotated High Sierras FLAC soundscapes. Its 5% and 10% results are stronger than the curated-clip comparisons and, unlike them, show higher macro species-file retention. Keep its 21-species/FLAC denominator and annotations separate from the three OGG/metadata-primary-label cohorts below.
+
 Completed 15–16 November 2026. The four model-based selection rules and nine
 byte caps in `BIRDNET_PROTOCOL_V1.md` were committed before any local BirdNET
 predictions or model-policy outcomes were inspected. The third collection's

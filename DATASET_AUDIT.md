@@ -1,5 +1,9 @@
 # FIDES dataset audit
 
+## New external field collection, 16 November 2026
+
+`dataset/external_hsn/` is the separate [High Sierras Zenodo v1](https://zenodo.org/records/7525805) expert-annotated field-soundscape collection (record API license CC BY 4.0). All **100/100** original FLACs passed ZIP CRC, SHA-256, full decode and unique annotation filename join; zero excluded or duplicate hashes. The manifest records **1,419,134,791** original FLAC bytes, mono 32 kHz, 82 files of 600 seconds and 18 of 596.005344–597.002687 seconds. The source has 10,976 bounding boxes: 10,296 named calls from 21 species, 680 unidentified `????`, and 63 zero-duration rows after timestamp rounding. There are 362 named species-file presences; six species occur in only one file. No annotation extends beyond the actual file duration. The source files, archive index, hash manifest, point-event convention and limitations are documented in `research/HSN_REFERENCE_AUDIT.md` and `research/HSN_EXTERNAL_PROTOCOL_V1.md`. Original audio is local and Git-ignored; reference CSV/PDF, archive index and manifest are tracked. This source is independent of the BirdCLEF 2023 OGG cohorts as a collection, but prior BirdCLEF/Kaggle use means BirdNET training overlap cannot be excluded. Never pool its FLAC denominator with the earlier OGG datasets.
+
 ## Execution collections added after the initial audit
 
 - The separately reserved 225-file collection is under `dataset/reserved_author_disjoint/`. It has eight metadata primary species, 56,775,522 original OGG bytes, complete audio/metadata joins and unique hashes. Its authors and XC IDs were absent from the initial 150-file collection; the full validation report and archive-member map are saved there.
