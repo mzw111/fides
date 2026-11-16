@@ -1,4 +1,4 @@
-"""Render HSN paper figures solely from frozen, saved metric rows."""
+"""Render field-soundscape paper figures solely from frozen, saved metric rows."""
 from __future__ import annotations
 
 from collections import defaultdict
@@ -24,11 +24,11 @@ STYLES = {
 }
 
 
-def plot(rows, budgets, out, title):
+def plot(rows, budgets, out, title, collection_label, species_denominator):
     by = defaultdict(list)
     for r in rows:
         by[(r["policy"], int(r["budget_percent"]))].append(r)
-    metrics = (("named_species_coverage", "Named expert species retained / 21"),
+    metrics = (("named_species_coverage", f"Named expert species retained / {species_denominator}"),
                ("macro_species_file_retention", "Macro per-species file retention"))
     fig = plt.figure(figsize=(11.5, 5.2))
     grid = fig.add_gridspec(2, 2, height_ratios=[4, 1.15], hspace=.34, wspace=.18)
@@ -61,7 +61,7 @@ def plot(rows, budgets, out, title):
                      frameon=False, bbox_to_anchor=(.5, 1.0))
     fig.suptitle(title, fontsize=12)
     legend_ax.text(.5, .05,
-                   "Fixed 100-file HSN soundscape collection; random band is seed variability, not population uncertainty.",
+                   f"Fixed {collection_label} soundscape collection; random band is seed variability, not population uncertainty.",
                    transform=legend_ax.transAxes, ha="center", va="bottom", fontsize=8)
     fig.subplots_adjust(left=.08, right=.98, top=.86, bottom=.08)
     fig.savefig(out.with_suffix(".svg"), bbox_inches="tight")
@@ -73,16 +73,23 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--metrics", type=Path, required=True)
     p.add_argument("--output-dir", type=Path, required=True)
+    p.add_argument("--prefix", default="hsn")
+    p.add_argument("--collection-label", default="100-file HSN")
+    p.add_argument("--species-denominator", type=int, default=21)
     args = p.parse_args()
     with args.metrics.open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
     if len(rows) != 963 or {int(r["budget_percent"]) for r in rows} != set(BUDGETS):
         raise ValueError("Metrics do not match the frozen HSN protocol")
+    if args.species_denominator <= 0:
+        raise ValueError("Positive species denominator required")
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    plot(rows, BUDGETS, args.output_dir / "hsn_budget_full",
-         "Expert bird-species breadth and file depth under identical FLAC byte caps")
-    plot(rows, BUDGETS[:5], args.output_dir / "hsn_budget_low",
-         "Tight byte caps: expert bird-species breadth and file depth")
+    plot(rows, BUDGETS, args.output_dir / f"{args.prefix}_budget_full",
+         "Expert bird-species breadth and file depth under identical FLAC byte caps",
+         args.collection_label, args.species_denominator)
+    plot(rows, BUDGETS[:5], args.output_dir / f"{args.prefix}_budget_low",
+         "Tight byte caps: expert bird-species breadth and file depth",
+         args.collection_label, args.species_denominator)
 
 
 if __name__ == "__main__":

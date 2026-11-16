@@ -1,4 +1,4 @@
-"""Aggregate fixed HSN policy runs; retain all random seeds in raw metrics.csv."""
+"""Aggregate fixed field policy runs; retain all random seeds in raw metrics.csv."""
 from __future__ import annotations
 
 from collections import defaultdict
@@ -13,6 +13,7 @@ FIELDS = ("selected_files", "selected_bytes", "unused_budget_bytes",
           "named_species_represented", "named_species_coverage",
           "species_file_presences_retained", "species_window_presences_retained",
           "macro_species_file_retention", "macro_species_window_retention")
+OPTIONAL_FIELDS = ("exact_vocab_species_represented", "exact_vocab_species_coverage")
 BUDGETS = (0, 1, 2, 5, 10, 25, 50, 75, 100)
 POLICIES = ("predicted_species_coverage_per_byte", "smallest_first",
             "confidence_first", "confidence_per_byte",
@@ -30,7 +31,8 @@ def main():
     with args.metrics.open(encoding="utf-8-sig", newline="") as f:
         source = list(csv.DictReader(f))
     if len(source) != 963:
-        raise ValueError("Expected 963 frozen HSN runs")
+        raise ValueError("Expected 963 frozen field-policy runs")
+    active_fields = FIELDS + tuple(field for field in OPTIONAL_FIELDS if field in source[0])
     groups = defaultdict(list)
     for r in source:
         groups[(int(r["budget_percent"]), r["policy"])].append(r)
@@ -44,7 +46,7 @@ def main():
                 raise ValueError("Different byte caps within a cell")
             row = {"budget_percent": cap, "budget_bytes": group[0]["budget_bytes"],
                    "policy": policy, "runs": len(group)}
-            for field in FIELDS:
+            for field in active_fields:
                 values = np.array([float(r[field]) for r in group])
                 row[field + "_mean"] = float(values.mean())
                 row[field + "_p025"] = float(np.quantile(values, .025))
