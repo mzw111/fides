@@ -1,0 +1,23 @@
+# WABAD-2024-60-v1: pre-outcome independent field selection protocol
+
+Frozen 19 November 2026 **before downloading test audio, BirdNET scoring, or inspecting species counts/selection outcomes**. Official source: [WABAD v4, Zenodo 20513304](https://zenodo.org/records/20513304), CC BY-NC 4.0. The official 13,680-byte `Metadata.csv`, 8,717,789-byte `Pooled annotations.csv` and README were downloaded with published MD5 checks in `dataset/external_wabad_v4/reference/download_checksums.json`. The metadata requires Latin-1 decoding for text; original bytes remain unchanged. Source structure was inspected only to establish site years and counts, not labels or model results.
+
+## Frozen candidate rule
+
+Select **all** WABAD v4 sites whose official `Recording date` field is exactly `2024`: site IDs **DEVA** and **PGF**, both in New Caledonia. The pooled annotation table references exactly **30 WAV filenames per site**, 60 total. Download both complete official site archives, DEVA.zip (published MD5 `0551f4f5de89ae26edfef7cdc2108cd0`) and PGF.zip (published MD5 `a0c8d5666c61d55bae0392c10b5b5f33`). Include all 60 original audio files if integrity, decode and source-reference joins pass. No cherry-picking by species, model confidence, file size or outcome. Report any missing/extra or failed files rather than silently excluding them.
+
+Use **original WAV archive-member bytes** as the whole-file transmission cost. Hash and fully decode every file; record archive CRC, member SHA-256, exact bytes, duration, rate, channels, site and reference filename. Preserve source labels and all annotation anomalies. Before model scoring, audit nonempty species names, numeric times/frequencies, interval validity and any annotations outside audio duration. Freeze a documented rule for invalid rows, if any, then leave the raw CSV unchanged.
+
+## Pinned inference and selection
+
+Use the same official BirdNET acoustic **2.4 FP32 LiteRT** model and `birdnet==1.4.0` environment as HSN/CEB; extracted model SHA-256 `55f3e4055b1a13bfa9a2452731d0d34f6a02d6b775a334362665892794165e4c`. Use one producer/worker, batch size 1, nonoverlapping 3-second segments, no geographic filter, sigmoid sensitivity 1.0, threshold zero, top five predictions per segment. Keep all segment rows and per-file max profiles. No tuning on WABAD outcomes.
+
+Compare unchanged policies from `CEB_EXTERNAL_PROTOCOL_V1.md` and `HSN_EXTERNAL_PROTOCOL_V1.md`: predicted-label coverage gain per original byte, confidence-first, confidence per byte, fixed FIDES-inspired confidence/acoustic-difference per byte, acoustic facility per byte, smallest-first, artificial filename order, and random order with seeds 0–99. Each receives the same candidate files and integer cap at **0, 1, 2, 5, 10, 25, 50, 75 and 100%** of the summed original WAV bytes. Report actual selected bytes and files, not just cap or percent.
+
+Primary analysis: **all 60 files** as one predeclared two-site candidate pool. The endpoint is the number of distinct expert-annotated nonempty species names present in at least one selected complete file, divided by the number documented across all 60 files. Site-specific results for DEVA and PGF, each with its own file pool/byte denominator, are secondary; do not pool their species counts. Keep species-file and species-window presences as secondary depth metrics where the source annotations support them. Expert labels enter **only after selections are saved**. An exact label-aware oracle, if computed, is separately identified as a nondeployable ceiling.
+
+## Interpretation and gates
+
+Official BirdNET documentation describes acoustic model v2.4 as June 2023, while official WABAD metadata records these sites in 2024. This gives date-based evidence against those 2024 recordings being in the fixed 2023 model's training data; the public model release page does not provide an item-level training manifest, so do not claim mathematically proven non-overlap. Both sites are in New Caledonia: this is not multi-country generalization. WABAD annotations document identifiable calls; they are not proof of absence of all unboxed species.
+
+Independently reconstruct all selected IDs, byte caps and species metrics from saved selections and original annotations. Stop and report if source hashes, membership or joins fail; if annotation rules cannot be frozen; if model weights/config differ; or if a selector accesses reference species. Preserve weak or negative findings and every cap. This new field cohort is separate from HSN, CEB, and all 150/225/250 curated OGG cohorts. No STRC, SNS biological novelty, fog device, network or Unity claim follows from this selection study.
