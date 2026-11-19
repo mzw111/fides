@@ -35,3 +35,5 @@ dataset/third_author_disjoint/audio/
 dataset/external_hsn/audio/
 dataset/external_ceb/audio/
 dataset/external_ceb/archive/
+dataset/external_wabad_v4/archives/
+dataset/external_wabad_v4/audio/
