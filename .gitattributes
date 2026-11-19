@@ -17,3 +17,4 @@ dataset/reserved_author_disjoint/** -text
 dataset/third_author_disjoint/** -text
 dataset/external_hsn/** -text -eol
 dataset/external_ceb/** -text -eol
+dataset/external_wabad_v4/** -text -eol

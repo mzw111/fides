@@ -1,0 +1,27 @@
+{
+  "record_url": "https://zenodo.org/records/20513304",
+  "version": "v4",
+  "files": [
+    {
+      "filename": "Metadata.csv",
+      "source_url": "https://zenodo.org/records/20513304/files/Metadata.csv?download=1",
+      "bytes": 13680,
+      "official_md5": "e2b7d4f52a955ee5d6e2c6b7e8444ee6",
+      "local_sha256": "44b15257e344783899a1bfa59313fda0b3855c02bd8481f91b7821cd5e11c9da"
+    },
+    {
+      "filename": "Pooled annotations.csv",
+      "source_url": "https://zenodo.org/records/20513304/files/Pooled%20annotations.csv?download=1",
+      "bytes": 8717789,
+      "official_md5": "b9e5d87885ee87b10fd93bee70fab534",
+      "local_sha256": "7da2ceee2c6fca0fc7aa590dd27576dabee32571014a7d4e58afb755e2e844f2"
+    },
+    {
+      "filename": "README.txt",
+      "source_url": "https://zenodo.org/records/20513304/files/README.txt?download=1",
+      "bytes": 972,
+      "official_md5": "7cdf4a681704e07f33437c858466c977",
+      "local_sha256": "2d95a7930040ebc3b8e7448d86f4054759692e0c6062c4c495344b492b604de5"
+    }
+  ]
+}
