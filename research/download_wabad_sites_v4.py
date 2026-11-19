@@ -18,6 +18,7 @@ BASE = "https://zenodo.org/records/20513304/files/"
 ARCHIVES = {"DEVA": "0551f4f5de89ae26edfef7cdc2108cd0",
             "PGF": "a0c8d5666c61d55bae0392c10b5b5f33"}
 CHUNK = 1024 * 1024
+WORKERS = 16
 
 
 def hashes(path: Path) -> tuple[str, str]:
@@ -77,9 +78,9 @@ def main() -> None:
             ranges = [(start, min(start + CHUNK, total) - 1)
                       for start in range(existing, total, CHUNK)]
             print(f"Resuming {site} at {existing}/{total} bytes", flush=True)
-            with part.open("ab") as stream, ThreadPoolExecutor(max_workers=4) as workers:
-                for batch_start in range(0, len(ranges), 4):
-                    batch = ranges[batch_start:batch_start + 4]
+            with part.open("ab") as stream, ThreadPoolExecutor(max_workers=WORKERS) as workers:
+                for batch_start in range(0, len(ranges), WORKERS):
+                    batch = ranges[batch_start:batch_start + WORKERS]
                     futures = [workers.submit(fetch_range, url, start, end) for start, end in batch]
                     for (start, end), future in zip(batch, futures):
                         block = future.result()

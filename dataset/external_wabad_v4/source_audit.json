@@ -1,0 +1,499 @@
+{
+  "collection": "WABAD v4 DEVA+PGF 2024",
+  "included_files": 60,
+  "excluded_files": 0,
+  "sites": {
+    "DEVA": 30,
+    "PGF": 30
+  },
+  "original_wav_bytes": 317546280,
+  "reference_annotation_rows": 1243,
+  "reference_species": 33,
+  "zero_area_or_empty_species": 0,
+  "annotation_outside_audio_or_nyquist": 0,
+  "non_audio_archive_members": [
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241023_050945.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241024_053958.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241025_051110.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241025_053416.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241026_063635.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241106_043151.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241106_050002.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241107_044919.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241107_045958.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241107_050831.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241108_050540.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241108_053117.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241109_044851.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241109_050406.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241110_052644.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241110_052751.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241121_050340.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241121_051222.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241122_045406.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241122_045554.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241122_050413.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241122_050751.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241123_043000.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241123_045252.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241123_045953.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241124_045320.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241124_062602.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241125_045231.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241125_050344.txt"
+    ],
+    [
+      "DEVA",
+      "Audacity annotations/DEVA_20241126_045659.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241023_050945.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241024_053958.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241025_051110.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241025_053416.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241026_063635.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241106_043151.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241106_050002.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241107_044919.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241107_045958.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241107_050831.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241108_050540.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241108_053117.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241109_044851.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241109_050406.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241110_052644.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241110_052751.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241121_050340.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241121_051222.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241122_045406.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241122_045554.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241122_050413.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241122_050751.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241123_043000.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241123_045252.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241123_045953.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241124_045320.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241124_062602.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241125_045231.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241125_050344.txt"
+    ],
+    [
+      "DEVA",
+      "Raven Pro annotations/DEVA_20241126_045659.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241206_044140.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241206_045939.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241206_051633.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241206_051720.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241206_054223.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241207_051326.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241208_052338.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241208_052814.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241208_053326.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241208_054336.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241209_060452.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241210_053039.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241210_055310.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241210_060816.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241210_061816.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241212_062912.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241212_074327.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241213_104305.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241214_071247.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241214_083907.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241215_062206.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241215_063159.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241215_072048.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241215_095850.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241216_055911.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241216_060450.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241216_064707.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241216_102055.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241217_072819.txt"
+    ],
+    [
+      "PGF",
+      "Audacity annotations/PGF_20241217_073257.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241206_044140.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241206_045939.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241206_051633.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241206_051720.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241206_054223.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241207_051326.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241208_052338.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241208_052814.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241208_053326.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241208_054336.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241209_060452.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241210_053039.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241210_055310.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241210_060816.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241210_061816.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241212_062912.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241212_074327.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241213_104305.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241214_071247.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241214_083907.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241215_062206.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241215_063159.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241215_072048.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241215_095850.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241216_055911.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241216_060450.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241216_064707.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241216_102055.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241217_072819.txt"
+    ],
+    [
+      "PGF",
+      "Raven Pro annotations/PGF_20241217_073257.txt"
+    ]
+  ],
+  "reference_metadata_sha256": "44b15257e344783899a1bfa59313fda0b3855c02bd8481f91b7821cd5e11c9da",
+  "reference_annotations_sha256": "7da2ceee2c6fca0fc7aa590dd27576dabee32571014a7d4e58afb755e2e844f2",
+  "manifest_sha256": "ad661fbce56f304e8bb41cb8bbe28ff29e1cf37c53a6b5b894a38c369dc7fb2e"
+}

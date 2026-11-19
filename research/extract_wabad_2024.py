@@ -146,7 +146,7 @@ def main() -> None:
     if len(manifest) != 60 or len({r["sha256"] for r in manifest}) != 60:
         raise AssertionError("Missing audio or duplicate member hash")
     with (root / "manifest.csv").open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(manifest[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(manifest[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(sorted(manifest, key=lambda r: r["filename"]))
     report = {"collection": "WABAD v4 DEVA+PGF 2024", "included_files": len(manifest),
@@ -159,7 +159,8 @@ def main() -> None:
               "reference_metadata_sha256": hash_file(root / "reference/Metadata.csv")[1],
               "reference_annotations_sha256": hash_file(root / "reference/Pooled annotations.csv")[1],
               "manifest_sha256": hash_file(root / "manifest.csv")[1]}
-    (root / "source_audit.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    with (root / "source_audit.json").open("w", encoding="utf-8", newline="") as stream:
+        stream.write(json.dumps(report, indent=2) + "\n")
     print(json.dumps({k: report[k] for k in ("included_files", "sites", "original_wav_bytes",
                                             "reference_annotation_rows", "reference_species")}, indent=2))
 
