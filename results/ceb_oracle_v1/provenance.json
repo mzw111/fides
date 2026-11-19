@@ -1,0 +1,14 @@
+{
+  "purpose": "label-aware evaluation ceiling; not an operational policy",
+  "source_format": "ceb",
+  "files": 147,
+  "species": 58,
+  "script_sha256": "0d1d00a2c589574d4ce52851f6611c490193bc95fd8f870b8647aaba31934773",
+  "protocol_sha256": "65d607ffd8393590e8a0a90c3b023cad7ab96639f7136656b5069dce08128876",
+  "manifest_sha256": "02397891ced3909881dd1cfcc65f2ee7b2995a42b87fdd01dadc422b8d7c8d44",
+  "reference_csv_sha256": "f6e133ad48820ef1d8f1da8eecd3815fd43d82d89b45b1633829cc1091723f34",
+  "scipy": "1.14.1",
+  "candidate_bytes": 493367331,
+  "oracle_csv_sha256": "d52876168659ab5081594ed5f8b886023cbf1f72442ba5a2ac558f85055a28b7",
+  "oracle_selections_sha256": "282de58221dadc4bced723e7521c164109ca2438df993920a3e8344e06b6dcbd"
+}

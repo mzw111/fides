@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "experiment_id": "FOG-SIM-5-v1",
+  "synthetic_observations_reconstructed": 21,
+  "policy_runs_reconstructed": 30,
+  "decisions_reconstructed": 630,
+  "timeline_rows_reconstructed": 363,
+  "verifier_sha256": "cf3046f8bdad5e16bceed20baae1bbad87ecf1274183c4793370ff2754e0da20"
+}

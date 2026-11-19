@@ -1,5 +1,53 @@
 # FIDES file inventory
 
+## Five-sensor synthetic model, 19 November 2026
+
+- `research/FOG_SIM_5_PROTOCOL_V1.md`, `research/fog_sim_5_v1.py`, `research/verify_fog_sim_5_v1.py`, `research/FOG_SIM_5_FINDINGS_V1.md`: frozen minimum scenario, algorithmic event/queue runner, independent verifier and finding limits.
+- `results/fog_sim_5_v1/`: 21 explicitly synthetic observation records, 30 policy metrics, 630 decisions, 363 modeled transmission timeline rows, config, hashes and passed verification. It is not a Unity or real sensor deployment artifact.
+
+## External STRC follow-up, 19 November 2026
+
+- `research/STRC_EXTERNAL_225_PROTOCOL_V1.md`, `research/strc_external_225_v1.py`, `research/verify_strc_external_225_v1.py`, `research/STRC_EXTERNAL_225_FINDINGS_V1.md`: fixed 150-training/225-test calibration protocol, runner, verifier and negative findings.
+- `results/strc_external_225_v1/`: 225×3×78 test features, train-only threshold/scaler, 1,125 decisions, source-format note, summary, provenance and passed independent verification. Original audio and metadata remain unchanged.
+
+## Offline integrated pipeline, 19 November 2026
+
+- `research/FIDES_INTEGRATED_150_PROTOCOL_V1.md`, `research/fides_integrated_150_v1.py`, `research/verify_fides_integrated_150_v1.py`, `research/FIDES_INTEGRATED_150_FINDINGS_V1.md`: frozen stage specification, implementation, independent verifier and verified findings.
+- `results/fides_integrated_150_v1/`: 150-file stage trace, 564 AFC selected-file rows across nine caps, metrics, input/output provenance and passed independent verification. Original audio and previous result tables were not altered.
+
+## STRC grouped benchmark, 19 November 2026
+
+- `research/STRC_GROUPED_150_PROTOCOL_V1.md`, `research/strc_grouped_150_v1.py`, `research/verify_strc_grouped_150_v1.py`, `research/STRC_GROUPED_150_FINDINGS_V1.md`: pre-outcome protocol, executable, independent verifier, and verified interpretation.
+- `results/strc_grouped_150_v1/`: source folds, 150×3×78 feature array, fold thresholds, 2,775 decisions, summary, provenance hashes and passed independent verification. Synthetic variants were processed in memory; no original recording was changed.
+
+## Manuscript artifacts, 19 November 2026
+
+- `paper/MANUSCRIPT_DRAFT_V1.md`: first evidence-linked working manuscript for the separate HSN and CEB field studies; not a submitted paper.
+- `paper/SUBMISSION_GATES_V1.md`: prioritized paper completion and claim-evidence stop conditions.
+- `research/render_ceb_paper_figure.py`: renders frozen CEB species-retention curves from `results/ceb_external_v1/metrics.csv` after checking `verification.json`.
+- `results/ceb_external_v1/ceb_budget_{full,low}.{png,svg}`: regenerated CEB figures; derived presentation artifacts, not new model or selection results.
+
+## Executed mentor review notebook, 16 November 2026
+
+- `notebooks/FIDES_REVIEW_RESULTS_2026-11-16.ipynb` is an executed, read-only presentation notebook built by `research/build_fides_review_notebook.py`. It recomputes 150-file acoustic difference scores from the saved similarity matrix, displays 5% original-OGG-byte selection outcomes, reads both independently verified external field result tables, and separately labels a hypothetical AFC arithmetic example. It does not run BirdNET, STRC or new audio experiments, and does not reproduce the historical 161-item slide claim. The original six notebooks remain unchanged.
+
+## Mentor review deck, 16 November 2026
+
+- `results/mentor_review_2026-11-16/FIDES_Mentor_Review_5_Slides_v2.pptx` is a five-slide review deck in the original deck's visual style. It separates the historical 161-item STRC recipe, real 150-file SNS score description, synthetic AFC arithmetic, measured 150-file byte comparison, and paper/future-work plan. `results/mentor_review_2026-11-16/MENTOR_TALK_TRACK.md` is the companion speaking script. The initial revision remains in the same folder; the private builder and finalizer records are in `.review_build/mentor_review/`.
+
+## SNS descriptive extraction, 16 November 2026
+
+- `research/summarize_sns_150.py` deterministically derives a per-file acoustic difference score from the saved 150-file similarity matrix and validated manifest. `results/sns_150_descriptive_v1/per_file_sns.csv` and `summary.json` hold the 150 scores and source hash. `research/SNS_AFC_REVIEW_RESULTS_V1.md` explains these descriptive scores, the separately verified mixed confidence-plus-novelty selection outcomes, and the hypothetical AFC arithmetic. There are no independent SNS novelty labels.
+
+## CEB second external field validation, 16 November 2026
+
+- `research/CEB_EXTERNAL_FINDINGS_V1.md` summarizes the separate verified Central European Birds result. The pre-outcome protocol and source audit remain `research/CEB_EXTERNAL_PROTOCOL_V1.md` and `research/CEB_SOURCE_AUDIT.md`.
+- `dataset/external_ceb/manifest.csv`, `dataset/external_ceb/reference/`, and local ignored `dataset/external_ceb/audio/` are the frozen 147-file cohort and source annotations.
+- `results/birdnet_scores_ceb_v1/` stores 147 file scores, segment predictions, and BirdNET provenance. `results/ceb_external_v1/` stores 963 policy runs, 141,561 file-selection rows, 55,854 per-species rows, features, similarity, taxonomy crosswalk, provenance and independent `verification.json`. `results/ceb_oracle_v1/` stores the separate label-aware maximum-coverage ceiling, not a deployable policy.
+- `research/evaluate_ceb_external.py`, `research/verify_ceb_external.py`, and `research/oracle_species_coverage.py` reproduce the policy evaluation, independent metrics check, and label-aware ceiling.
+- `research/sns_afc_review_demo_v1.py`, `research/SNS_AFC_REVIEW_DEMO_README.md`, and `results/sns_afc_review_demo_v1/` provide a deterministic synthetic SNS/AFC arithmetic example. Every value is labeled hypothetical and must not be cited as a research result.
+- `results/review_sns_afc_2026-11-16/FIDES_SNS_AFC_Review_Supplement_v5.pptx` is the current eight-slide addendum inspired by `history/final_ppt_1st.pptx`; it summarizes both verified field results, restates the unreproduced 61+25+75=161 recipe as a proposed demo workload, then explains illustrative SNS and AFC steps. It explicitly says the 61 source IDs and STRC scores are unrecovered and does not present the SNS/AFC toy arithmetic as output from the 161-item workload. Revisions v1–v4 remain as history. Builder, renders, and finalizer validation receipts are in `.review_build/`.
+
 ## Added external field-study artifacts, 16 November 2026
 
 - `dataset/external_hsn/reference/`: official checked `annotations.csv`, `species.csv`, `description.pdf` and range-read ZIP index for Zenodo 7525805. `dataset/external_hsn/manifest.csv` is the 100-row source FLAC hash/audio/reference manifest; `manifest_for_birdnet.csv` adds an empty XC ID column for the existing scorer. `dataset/external_hsn/audio/` holds 100 original FLACs locally and is Git-ignored.
@@ -11,7 +59,7 @@
 - `research/PROTOCOL_V1.md`, `research/selection_benchmark.py`, `tests/test_selection_benchmark.py`: frozen acoustic baseline protocol, implementation and meaningful unit tests. `results/pilot_budget_v1/`, `results/reserved_budget_v1/`, `results/third_budget_v1/`: full per-file selections, features, similarity matrices, metrics, figures, hashes, reproduction snapshots and independent table verification for distinct 150, 225 and 250 file cohorts.
 - `research/BIRDNET_PROTOCOL_V1.md`, `research/birdnet_score_cache.py`, `research/birdnet_budget_compare.py`, `research/verify_birdnet_budget.py`, `research/render_budget_figure.py`, `research/birdnet_requirements.txt`, `research/BIRDNET_RUNTIME.md`, `research/BIRDNET_FINDINGS_V1.md`: frozen model comparison, runtime record, code, verification and findings. `results/birdnet_smoke_v1/`, `results/birdnet_scores_{150,225,250}_v1/` and `results/birdnet_budget_{150,225,250}_v1/` contain model segment outputs, file scores, every selected ID/byte/metric, provenance, verification records and figures.
 - `research/reserved_evaluation/` and `dataset/reserved_author_disjoint/`: prior author-disjoint reservation and full 225-file validation. `research/THIRD_COHORT_PROTOCOL.md`, `research/THIRD_COHORT_PROTOCOL_V2.md`, `research/THIRD_COHORT_ATTEMPT.md`, `research/reserve_third_cohort.py`, `dataset/third_author_disjoint/`: third reservation rule, documented feasibility failure, source-member map, metadata and full 250-file validation. Both extracted audio folders are local and ignored by Git; original archives remain read only.
-- `research/EXTERNAL_VALIDATION_PLAN.md`: original sourced plan for official BirdCLEF+ 2026 soundscapes and a prioritized 24-hour paper order. The subsequently acquired High Sierras collection above supplied one open expert-annotated field validation; BirdCLEF+ 2026 remains a possible second collection, not the present result.
+- `research/EXTERNAL_VALIDATION_PLAN.md`: original sourced plan for official BirdCLEF+ 2026 soundscapes and a prioritized 24-hour paper order. High Sierras and CEB now supply two open expert-annotated field selection evaluations. BirdCLEF+ 2026 remains a potential additional collection, not a current result.
 - `.venv-birdnet/`, `.venv-birdnet-clean/` and `models/birdnet_cache/` are local ignored runtime/model stores. `research/birdnet_clean_lock.txt` records the clean venv package set; `results/birdnet_clean_smoke_v1/`, `results/birdnet_clean_scores_150_v1/` and `results/birdnet_clean_budget_150_v1/` preserve byte-identical one-file and full 150-file inference/selection against the original environment. The downloaded official BirdNET 2.4 model is not tracked. Its SHA-256 and 27 label-file hashes are preserved in score provenance. The original capstone notebooks, presentations, metadata and archives were not modified.
 
 Audit date: 2026-11-15. This inventory covers the Fides workspace and supplied artifacts in the original capstone source folder. Original notebooks, reports, audio, archives, and decks were inspected read-only. Audit and memory files below were created only in the Fides workspace.

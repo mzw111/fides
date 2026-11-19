@@ -1,0 +1,21 @@
+{
+  "experiment_id": "FOG-SIM-5-v1",
+  "simulation_only": true,
+  "sensor_count": 5,
+  "fog_nodes": 1,
+  "cloud_receivers": 1,
+  "sensor_to_fog_s": 0.1,
+  "batch_close_delay_s": 1.0,
+  "fog_to_cloud_link_bits_per_s": 256000,
+  "fog_to_cloud_propagation_s": 0.1,
+  "packet_loss_probability": 0,
+  "network_overhead_bytes": 0,
+  "model_inference": "cached, not timed",
+  "sns": "acoustic difference, not biological rarity",
+  "near_strc": "disabled after failed validation",
+  "input_observations": 21,
+  "unique_real_source_recordings": 20,
+  "synthetic_exact_repeat_observations": 1,
+  "input_ogg_bytes": 4745413,
+  "fog_batch_close_s": 571.1
+}

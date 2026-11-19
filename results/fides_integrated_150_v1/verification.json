@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "experiment_id": "FIDES-INTEGRATED-150-v1",
+  "stage_rows_reconstructed": 150,
+  "selection_rows_reconstructed": 564,
+  "metric_rows_reconstructed": 9,
+  "manifest_sha256": "9e62918614dff868ee3705110626a033357565bfc1869bcb73e4b60b94cb7831",
+  "stage_trace_sha256": "f8aa7b24ac82840ef7fe1be448c634b785142ba62d1c84ac4118221ccbfe9b9b",
+  "verifier_sha256": "8a734b65496325997883888b997c43341204c651ea3a170b252bfe94cc616756"
+}

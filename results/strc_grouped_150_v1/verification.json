@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "experiment_id": "STRC-GROUPED-150-v1",
+  "source_files_rehashed": 150,
+  "folds_reconstructed": 5,
+  "decision_rows_reconstructed": 2775,
+  "source_manifest_sha256": "9e62918614dff868ee3705110626a033357565bfc1869bcb73e4b60b94cb7831",
+  "features_sha256": "6ab4352c9a894294e2b4b2e708d45d1e913d1ee46f6de3b000e93040ed56424f",
+  "decisions_sha256": "8cbd23d9cf375903c09e9bbdcb5eb4177957fbe49cbfd9c78b5abd45de5d28a2",
+  "verifier_sha256": "e5a6ad32a45fb7b679fc3bc1e941e6d7d72c8a856efeea939bf00f4fc1ad814a"
+}

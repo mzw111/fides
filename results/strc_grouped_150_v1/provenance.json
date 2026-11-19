@@ -1,0 +1,21 @@
+{
+  "experiment_id": "STRC-GROUPED-150-v1",
+  "created_utc": "2026-11-19T17:11:40.247522+00:00",
+  "manifest_sha256": "9e62918614dff868ee3705110626a033357565bfc1869bcb73e4b60b94cb7831",
+  "protocol_sha256": "95942288158161569ed3ea7990ba4895ef6bddca04c1e63bd1a2bd60a1db5f94",
+  "script_sha256": "f43b207e7308f8579705999a49bd3804e1d895ca394adc3b35b0f0766a672806",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "numpy": "1.26.4",
+  "scipy": "1.14.1",
+  "soundfile": "0.13.1",
+  "source_count": 150,
+  "source_seed": 20261119,
+  "output_sha256": {
+    "features.npy": "6ab4352c9a894294e2b4b2e708d45d1e913d1ee46f6de3b000e93040ed56424f",
+    "source_folds.csv": "b0b10bc340820ca2833f23bc22ef89c436b4392a7c1a1cd4bca6fce90669c3ad",
+    "folds.csv": "d7e7691f03b556a35820238fd761def891b6b70c5d9fba474ff60dbe045cc1ba",
+    "decisions.csv": "8cbd23d9cf375903c09e9bbdcb5eb4177957fbe49cbfd9c78b5abd45de5d28a2",
+    "summary.json": "b9b944a684ee3a46318a519c067a73652662ef744b8491a76a22076b587ce4e1"
+  }
+}

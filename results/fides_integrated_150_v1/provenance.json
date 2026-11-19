@@ -1,0 +1,29 @@
+{
+  "experiment_id": "FIDES-INTEGRATED-150-v1",
+  "created_utc": "2026-11-19T17:15:19.192645+00:00",
+  "status": "offline integration of previously evaluated heuristic",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "model_sha256": "55f3e4055b1a13bfa9a2452731d0d34f6a02d6b775a334362665892794165e4c",
+  "strc_near": "disabled after failed grouped benchmark",
+  "sns_interpretation": "acoustic difference, not biological novelty",
+  "afc_weights": {
+    "confidence": 0.65,
+    "sns": 0.35
+  },
+  "input_sha256": {
+    "manifest": "9e62918614dff868ee3705110626a033357565bfc1869bcb73e4b60b94cb7831",
+    "metadata": "f146aab58a87ca053042a63ea0f0b7440c24f8f7f9add1098650214ec4116142",
+    "score_provenance": "57ff22c47979e592e50f941b7cb5d1da258e71169b55c9be13392e5fbb8664af",
+    "similarity": "a27cb3e40870dc7bc9f357ee201f5b28391afab4e81ed91c4b013e175ecea024",
+    "prior_metrics": "41593e8cfa1d0d566869774c7c3fd9405d9cc862de17c0c079ca0aa3261e3e26",
+    "prior_selections": "65d22db2c47206e73b8093626e04f9dd310bd7543d2fc847cf47a29cfdffccee",
+    "protocol": "de0b92d991259b8b0410470c071346943e9594de2166ce89d2eccb3ebc5b1731",
+    "script": "2fc31bc1484619c93bb4c04b1245e42d2179cd37e94860171a511f3672069f22"
+  },
+  "output_sha256": {
+    "stage_trace.csv": "f8aa7b24ac82840ef7fe1be448c634b785142ba62d1c84ac4118221ccbfe9b9b",
+    "afc_selections.csv": "cd84c63c5de83e0a49ef0d6da0d409265e2d6969f609234ec2ccd31e41e06fe9",
+    "metrics.csv": "cf7b34a659aa39648cf0ab4b731f24f792aeed7554a4f4e1b5234fbbbd168fb8"
+  }
+}

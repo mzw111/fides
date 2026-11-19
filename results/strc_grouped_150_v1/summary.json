@@ -1,0 +1,45 @@
+{
+  "constructed_positive_recall": {
+    "exact": {
+      "n": 150,
+      "flagged": 150,
+      "rate": 1.0
+    },
+    "snr20": {
+      "n": 150,
+      "flagged": 75,
+      "rate": 0.5
+    },
+    "snr10_shift025": {
+      "n": 150,
+      "flagged": 33,
+      "rate": 0.22
+    }
+  },
+  "distinct_xc_id_proxy_flag_rate": {
+    "n": 2175,
+    "flagged": 30,
+    "rate": 0.013793103448275862
+  },
+  "same_species_distinct_xc_id_proxy_flag_rate": {
+    "n": 158,
+    "flagged": 10,
+    "rate": 0.06329113924050633
+  },
+  "different_species_distinct_xc_id_proxy_flag_rate": {
+    "n": 2017,
+    "flagged": 20,
+    "rate": 0.00991571641051066
+  },
+  "train_only_bank_open_set_flag_rate": {
+    "n": 150,
+    "flagged": 50,
+    "rate": 0.3333333333333333
+  },
+  "exact_raw_byte_hash_baseline": {
+    "exact_constructed_recall": 1.0,
+    "nonidentical_constructed_recall": 0.0,
+    "distinct_original_hash_false_flags": 0
+  },
+  "interpretation": "Synthetic transformation and distinct-file-origin proxy only; no real same-event sensor labels."
+}

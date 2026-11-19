@@ -1,0 +1,10 @@
+budget_percent,budget_bytes,oracle_named_species_represented,named_species_denominator,selected_files,selected_bytes,proof,solver_dual_bound,solver_mip_gap
+0,0,0,58,0,0,trivial_empty,0.0,0.0
+1,4933673,18,58,1,2854153,scipy_milp_optimal,-18.0,0.0
+2,9867346,31,58,3,8943231,scipy_milp_optimal,-31.000000000000004,0.0
+5,24668366,43,58,8,24272869,scipy_milp_optimal,-43.0,0.0
+10,49336733,52,58,16,47686405,scipy_milp_optimal,-52.0,0.0
+25,123341832,58,58,25,79206556,scipy_milp_optimal,-58.0,0.0
+50,246683665,58,58,25,79206556,scipy_milp_optimal,-58.0,0.0
+75,370025498,58,58,96,309035663,scipy_milp_optimal,-58.0,0.0
+100,493367331,58,58,147,493367331,trivial_all_species,-58.0,0.0

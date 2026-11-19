@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "experiment_id": "STRC-EXTERNAL-225-v1",
+  "test_originals_rehashed": 225,
+  "decisions_reconstructed": 1125,
+  "threshold_recomputed_from_training_only": 2.2520110343848145,
+  "safety_pass_recomputed": false,
+  "verifier_sha256": "62042284ed7fb85fef7506afcb028fef303ad6a4ac369314cff6298d48e12086"
+}

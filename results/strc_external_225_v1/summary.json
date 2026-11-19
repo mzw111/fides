@@ -1,0 +1,49 @@
+{
+  "threshold_from_training_nearest_bank": 2.2520110343848145,
+  "calibration_sources": 150,
+  "external_test_sources": 225,
+  "source_author_whitespace_join_ids": [
+    "XC336628",
+    "XC364462",
+    "XC467987",
+    "XC467988",
+    "XC468000",
+    "XC468001",
+    "XC605875",
+    "XC659643"
+  ],
+  "constructed_positive_recall": {
+    "exact": {
+      "n": 225,
+      "flagged": 225,
+      "rate": 1.0
+    },
+    "snr20": {
+      "n": 225,
+      "flagged": 41,
+      "rate": 0.18222222222222223
+    },
+    "snr10_shift025": {
+      "n": 225,
+      "flagged": 9,
+      "rate": 0.04
+    }
+  },
+  "training_bank_distinct_source_flag_rate": {
+    "n": 225,
+    "flagged": 0,
+    "rate": 0.0
+  },
+  "test_bank_distinct_source_flag_rate": {
+    "n": 225,
+    "flagged": 5,
+    "rate": 0.022222222222222223
+  },
+  "test_bank_same_species_distinct_source_flag_rate": {
+    "n": 157,
+    "flagged": 5,
+    "rate": 0.03184713375796178
+  },
+  "interpretation": "Constructed lineage positives and distinct XC ID proxies; no real paired sensor-event labels.",
+  "exploratory_proxy_safety_pass": false
+}

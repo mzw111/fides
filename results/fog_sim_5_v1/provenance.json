@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-11-19T17:25:24.881431+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "model_version": "2.4",
+  "input_sha256": {
+    "protocol": "d908ef8df1567a01b575d9cde4db3e7da026a6855f06e775648a9283887ad9fa",
+    "script": "fd938bbcbc6a52252ba878db22cf3f72a84c522119c17e6d73fe0df95febea70",
+    "manifest": "9e62918614dff868ee3705110626a033357565bfc1869bcb73e4b60b94cb7831",
+    "integrated_trace": "f8aa7b24ac82840ef7fe1be448c634b785142ba62d1c84ac4118221ccbfe9b9b",
+    "score_provenance": "57ff22c47979e592e50f941b7cb5d1da258e71169b55c9be13392e5fbb8664af",
+    "similarity": "a27cb3e40870dc7bc9f357ee201f5b28391afab4e81ed91c4b013e175ecea024"
+  },
+  "output_sha256": {
+    "synthetic_observations.csv": "540b3571e7f2f87a1b02f68c717307d96961a02529853b933900bc09b27a97ed",
+    "decisions.csv": "bfd0570b6ac0af6f218fe8b2296abbd09cb211827091b8f34c9dc976cef468e9",
+    "timeline.csv": "61bce5c08df06342d71a50dea74e64a5791d1b70d20b32fcbd92df31f01b9eff",
+    "metrics.csv": "7ad360d0850d14af4f7516542584b937f3de88328095328636620d5182c06d84",
+    "simulation_config.json": "5bfb32975709e56c5c68f6a5af0343ac185cafe9c93a16592bde26488f5bd9f5"
+  }
+}
