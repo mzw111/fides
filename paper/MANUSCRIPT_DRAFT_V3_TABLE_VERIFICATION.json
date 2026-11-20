@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "table_rows_checked": 6,
+  "manuscript_sha256": "447047c80d3f67cf9639db0ede9db31c39a552e0815a0625f508f1eba8b5b7c6",
+  "source_metric_sha256": {
+    "hsn_external_v1": "4dc259ccef2e9362ef691699743229d6010ffb9ac3f2340b9866bd03d082d972",
+    "ceb_external_v1": "c44d481753b5e9c5013570b0900c7b8bd66af947ffd512d3c9a131a42e1295ac",
+    "wabad2024_external_v1": "e0be7115698d57e09643df426463cb9263b50d9a73997b4271c9273ab804b1fe"
+  },
+  "verifier_sha256": "7f8e0e35c4bf5621835ff1cd7d2be0cd7ccf488e3f160a5e01e4e51cafcd5f7a"
+}

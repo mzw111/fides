@@ -1,5 +1,10 @@
 # FIDES file inventory
 
+## Current paper and public guide, 20 November 2026
+
+- `README.md`: detailed public guide from initial FIDES concept through current paper scope, implementation status, separate cohorts, verified results, reproduction and limited-time submission priorities.
+- `paper/MANUSCRIPT_DRAFT_V3.md`: current venue-neutral three-field paper draft; v1 and v2 remain preserved prior states. `research/verify_manuscript_table_v3.py` checks all six primary table rows against verified saved metrics, and `paper/MANUSCRIPT_DRAFT_V3_TABLE_VERIFICATION.json` records the pass and input hashes. No source result was changed.
+
 The 16 November mentor-review notebook, slides, synthetic SNS/AFC demonstration and `.review_build/`/`.review_reference/` files listed below remain **local, untracked review artifacts**. They were preserved in the workspace but are not part of the current public Git clone or scientific result package. The versioned research code, primary source manifests, verified results and manuscript artifacts are tracked.
 
 ## WABAD 2024 field validation and paper v2, 20 November 2026
