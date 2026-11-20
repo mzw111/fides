@@ -1,5 +1,7 @@
 # FIDES Simulation Plan & Codex Implementation Prompt
 
+**Implementation checkpoint, 20 November 2026:** The minimum deterministic Python algorithm/queue model described in this plan now exists as `research/fog_sim_5_v1.py`, with a frozen protocol, explicit synthetic five-sensor observations, one constructed exact repeat, saved byte/timeline records, and independent verification in `results/fog_sim_5_v1/`. Its 256 kbit/s lossless serial link and event times are stipulated scenario inputs. There is no supplied Unity source project, real sensor/event-pair dataset, measured fog runtime, network telemetry, packet-loss experiment, energy estimate or 50-sensor result. Keep all later requirements below as planned work unless supported by new execution artifacts. The separate HSN/CEB/WABAD field-selection results do not validate this synthetic network model.
+
 **Prepared:** 15 November 2026\
 **Purpose:** Define what the FIDES simulation must actually demonstrate,
 how to obtain defensible experimental results, and how Codex should

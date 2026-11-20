@@ -1,5 +1,9 @@
 # FIDES architecture and implementation status
 
+## Third field evaluator, 20 November 2026
+
+The offline evaluation path now also processes the frozen WABAD 2024 DEVA/PGF cohort: official source ZIP/metadata/annotation integrity audit (`research/extract_wabad_2024.py`) → original-WAV manifest (60 files, 317,546,280 bytes) → pinned BirdNET 2.4 score cache (`research/birdnet_score_cache.py`) plus unlabeled 64D log-mel features → unchanged byte-cap selectors (`research/evaluate_wabad_2024.py`) → reference labels loaded only after choices → independent reconstruction (`research/verify_wabad_2024.py`) → saved tables/figures. The all-60 pool is primary; 30-file sites are secondary. Verification passed 2,889 runs. This extends **offline field selection**, not the 150-file STRC/SNS/AFC integration or real fog/network execution. Read `research/WABAD_2024_FINDINGS_V1.md` for the weaker coverage-policy outcome and uniform-WAV tie caveat.
+
 19 November 2026 simulation addition: `research/fog_sim_5_v1.py` is a deterministic **Python model** of five synthetic sensors, one logical fog node and one logical cloud receiver, consuming 20 actual source recording records plus one explicitly synthetic exact repeat. Its specified lossless serial link produces modeled byte/timing logs, independently verified in `results/fog_sim_5_v1/verification.json`. This adds a reproducible algorithm/queue demonstration, not sensor hardware, a Unity project, real network telemetry or measured fog-device performance.
 
 ## Integrated offline stage status, 19 November 2026

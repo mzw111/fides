@@ -1,5 +1,9 @@
 # FIDES dataset audit
 
+## WABAD 2024 source cohort, 20 November 2026
+
+Under the pre-outcome WABAD protocol, the only official sites with `Recording date` exactly `2024` were DEVA and PGF, both in New Caledonia. All **60/60** original WAVs (30/site) passed published archive MD5, per-file SHA-256, ZIP CRC, full decode and annotation joins; zero excluded or duplicate hashes. All are 60 seconds, 44.1 kHz, mono and exactly **5,292,438 bytes each**; total original WAV cost **317,546,280 bytes**. Their **1,243** valid expert boxes document **33 distinct scientific names combined**, 19 in DEVA and 26 in PGF (site counts overlap). No selected source row has an empty label, zero-area box or out-of-audio/frequency bound. Exact BirdNET-vocabulary string matches cover 18/33 names, not an adjudicated taxonomy mapping. Source license is CC BY-NC 4.0. See `research/WABAD_2024_SOURCE_AUDIT.md`, `dataset/external_wabad_v4/manifest.csv` and `dataset/external_wabad_v4/source_audit.json`. Original ZIP/WAV bytes stay Git-ignored; raw source reference CSV bytes are committed without line-ending conversion. Keep this WAV byte denominator separate from FLAC/OGG cohorts.
+
 19 November 2026 metadata-format note from the 225-source STRC follow-up: eight `train_metadata.csv` author cells have a trailing space absent in the validated 225-file manifest (XC336628, XC364462, XC467987, XC467988, XC468000, XC468001, XC605875, XC659643). XC IDs and scientific names join exactly; author disjointness was checked after trimming surrounding whitespace only. The source CSV and manifest were not edited. See `research/STRC_EXTERNAL_225_FINDINGS_V1.md`.
 
 ## New external field collection, 16 November 2026

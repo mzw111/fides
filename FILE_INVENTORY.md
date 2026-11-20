@@ -1,5 +1,13 @@
 # FIDES file inventory
 
+## WABAD 2024 field validation and paper v2, 20 November 2026
+
+- `research/WABAD_2024_PROTOCOL_V1.md`, `research/fetch_wabad_reference_v4.py`, `research/download_wabad_sites_v4.py`, `research/extract_wabad_2024.py`, `research/WABAD_2024_SOURCE_AUDIT.md`: frozen candidate/source protocol, official-download scripts, full source integrity/annotation audit.
+- `dataset/external_wabad_v4/reference/`: original official source metadata, pooled annotations and README with published checksum record; Git preserves their bytes. `dataset/external_wabad_v4/manifest.csv` and `source_audit.json`: all 60 source hashes, original WAV byte costs, decode properties and audit. `archives/` and `audio/` contain locally regenerated source media and are Git-ignored.
+- `results/birdnet_scores_wabad2024_v1/`: all 60 pinned BirdNET file/segment scores and model/input hashes. `research/evaluate_wabad_2024.py`, `research/verify_wabad_2024.py`, `results/wabad2024_external_v1/`: 2,889 frozen policy metrics, 115,560 selected-file rows, per-species tables, acoustic features/similarity, provenance and passed independent verification.
+- `research/WABAD_2024_FINDINGS_V1.md`, `research/render_wabad_paper_figure.py`, `results/wabad2024_external_v1/wabad_budget_{low,full}.{png,svg}`: full mixed/negative interpretation and figures derived from verified metrics.
+- `research/BIRDNET_TRAINING_OVERLAP_AUDIT_V1.md`, `paper/MANUSCRIPT_DRAFT_V2.md`, `paper/SUBMISSION_GATES_V2.md`, `research/verify_manuscript_table_v2.py`, `paper/MANUSCRIPT_DRAFT_V2_TABLE_VERIFICATION.json`, `research/verify_wabad_findings_v1.py`, `research/WABAD_2024_FINDINGS_TABLE_VERIFICATION.json`: model-date boundary, current three-field paper draft, submission gates and checked typed result tables. Preserve v1 drafts as earlier two-field states.
+
 ## Five-sensor synthetic model, 19 November 2026
 
 - `research/FOG_SIM_5_PROTOCOL_V1.md`, `research/fog_sim_5_v1.py`, `research/verify_fog_sim_5_v1.py`, `research/FOG_SIM_5_FINDINGS_V1.md`: frozen minimum scenario, algorithmic event/queue runner, independent verifier and finding limits.

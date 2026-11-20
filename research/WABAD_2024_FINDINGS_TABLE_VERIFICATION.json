@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "primary_rows_checked": 6,
+  "site_rows_checked": 8,
+  "findings_sha256": "eb345b6cb7736d3bc36f7cf59b5178cd93a83ae7133fbaa2a54fd4322f2f60dd",
+  "metrics_sha256": "e0be7115698d57e09643df426463cb9263b50d9a73997b4271c9273ab804b1fe",
+  "verifier_sha256": "dac96d80e83a333ac71a6c80ad7e670ea01d6b943031d442b76a7b09b36deb33"
+}
