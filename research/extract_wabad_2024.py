@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import io
 import json
 import math
 import zipfile
@@ -39,8 +40,8 @@ def main() -> None:
     parser.add_argument("--root", type=Path, default=SOURCE)
     args = parser.parse_args()
     root = args.root
-    if (root / "audio").exists() or (root / "manifest.csv").exists():
-        raise FileExistsError("Refusing to overwrite extracted WABAD files or manifest")
+    if (root / "audio").exists():
+        raise FileExistsError("Refusing to overwrite extracted WABAD audio")
     archive_checks = json.loads((root / "archives/archive_checksums.json").read_text(encoding="utf-8"))
     checks = {x["site"]: x for x in archive_checks["archives"]}
     if set(checks) != set(SITES):
@@ -145,10 +146,17 @@ def main() -> None:
                     print(f"validated {len(manifest)}/60 WABAD WAVs", flush=True)
     if len(manifest) != 60 or len({r["sha256"] for r in manifest}) != 60:
         raise AssertionError("Missing audio or duplicate member hash")
-    with (root / "manifest.csv").open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(manifest[0]), lineterminator="\n")
-        writer.writeheader()
-        writer.writerows(sorted(manifest, key=lambda r: r["filename"]))
+    buffer = io.StringIO(newline="")
+    writer = csv.DictWriter(buffer, fieldnames=list(manifest[0]), lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(sorted(manifest, key=lambda r: r["filename"]))
+    manifest_bytes = buffer.getvalue().encode("utf-8")
+    manifest_path = root / "manifest.csv"
+    if manifest_path.exists():
+        if manifest_path.read_bytes() != manifest_bytes:
+            raise AssertionError("Extracted WAVs differ from committed WABAD manifest")
+    else:
+        manifest_path.write_bytes(manifest_bytes)
     report = {"collection": "WABAD v4 DEVA+PGF 2024", "included_files": len(manifest),
               "excluded_files": 0, "sites": dict(Counter(r["site_id"] for r in manifest)),
               "original_wav_bytes": sum(r["file_size_bytes"] for r in manifest),
@@ -158,9 +166,14 @@ def main() -> None:
               "non_audio_archive_members": non_audio_members,
               "reference_metadata_sha256": hash_file(root / "reference/Metadata.csv")[1],
               "reference_annotations_sha256": hash_file(root / "reference/Pooled annotations.csv")[1],
-              "manifest_sha256": hash_file(root / "manifest.csv")[1]}
-    with (root / "source_audit.json").open("w", encoding="utf-8", newline="") as stream:
-        stream.write(json.dumps(report, indent=2) + "\n")
+              "manifest_sha256": hashlib.sha256(manifest_bytes).hexdigest()}
+    audit_bytes = (json.dumps(report, indent=2) + "\n").encode("utf-8")
+    audit_path = root / "source_audit.json"
+    if audit_path.exists():
+        if audit_path.read_bytes() != audit_bytes:
+            raise AssertionError("Extracted WAV audit differs from committed WABAD source audit")
+    else:
+        audit_path.write_bytes(audit_bytes)
     print(json.dumps({k: report[k] for k in ("included_files", "sites", "original_wav_bytes",
                                             "reference_annotation_rows", "reference_species")}, indent=2))
 

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "regenerated_wav_count": 60,
+  "source_archive_sha256": {
+    "DEVA": "b54bead865104f24ebecca4094f15d60f972957314c7fdd396d6e12b70f3a18f",
+    "PGF": "3d081c2ef8c41ffdbd73178e01f22dcfcb1e5612a732aaa14f2f2b0fdc38e2c7"
+  },
+  "manifest_sha256": "ad661fbce56f304e8bb41cb8bbe28ff29e1cf37c53a6b5b894a38c369dc7fb2e",
+  "source_audit_sha256": "c0a1366fc5cac065084267e4f78df78096ba9535730b1d1bbc293627331a14fc",
+  "extractor_sha256": "bf4d502ed29ed5e6926ce36df4f99869e0bb8f4e89ee20d2889e3f437fe241ff",
+  "verifier_sha256": "2f5cf1d4dc8ba12cac9581cb474b52d364adf7765e6f0c4c8816f201af96e69e",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]"
+}
