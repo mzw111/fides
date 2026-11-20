@@ -1,5 +1,7 @@
 # FIDES current status
 
+**Mentor presentation update, 20 November 2026:** `notebooks/FIDES_MENTOR_RESULTS_2026-11-20.ipynb` and `results/mentor_review_2026-11-20/FIDES_MENTOR_RESULTS.html` are pre-rendered from the independently verified saved field, integrated 150-file, and synthetic queue tables. They present existing results and embedded figures in plain language; they are not new experiments. `research/build_mentor_results_notebook_v1.py` regenerates both without BirdNET inference or audio processing. The browser HTML can be shown without Jupyter; notebook cells can reread saved CSVs in a Python/IPython kernel.
+
 **Paper package update, 20 November 2026:** [`paper/MANUSCRIPT_DRAFT_V3.md`](paper/MANUSCRIPT_DRAFT_V3.md) is the current venue-neutral three-field paper draft. Its six 5%/10% table rows passed the saved-metrics checker (`paper/MANUSCRIPT_DRAFT_V3_TABLE_VERIFICATION.json`); [`README.md`](README.md) now gives a complete project narrative and reproduction guide. V1/V2 drafts and all original experimental outputs are preserved. This is a writing and fact-check update, not a new experiment or a submission. Venue choice, author decisions, final reference formatting, rendered paper review and a fresh-clone reproduction check remain.
 
 ## Latest verified status, 20 November 2026

@@ -1,5 +1,10 @@
 # FIDES file inventory
 
+## Mentor-facing verified results, 20 November 2026
+
+- `notebooks/FIDES_MENTOR_RESULTS_2026-11-20.ipynb`: pre-rendered, read-only mentor walkthrough with verified field tables, embedded low-cap figures, distinct 150-OGG stage comparison, synthetic-model caveat and plain-language talk track.
+- `results/mentor_review_2026-11-20/FIDES_MENTOR_RESULTS.html`: portable browser rendering of that notebook with the saved figures embedded. `research/build_mentor_results_notebook_v1.py` rebuilds both from verified tables and figure files; it does not run BirdNET or touch original recordings.
+
 ## Current paper and public guide, 20 November 2026
 
 - `README.md`: detailed public guide from initial FIDES concept through current paper scope, implementation status, separate cohorts, verified results, reproduction and limited-time submission priorities.
