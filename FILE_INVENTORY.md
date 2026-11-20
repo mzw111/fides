@@ -9,6 +9,7 @@ The 16 November mentor-review notebook, slides, synthetic SNS/AFC demonstration 
 - `results/birdnet_scores_wabad2024_v1/`: all 60 pinned BirdNET file/segment scores and model/input hashes. `research/evaluate_wabad_2024.py`, `research/verify_wabad_2024.py`, `results/wabad2024_external_v1/`: 2,889 frozen policy metrics, 115,560 selected-file rows, per-species tables, acoustic features/similarity, provenance and passed independent verification.
 - `research/WABAD_2024_FINDINGS_V1.md`, `research/render_wabad_paper_figure.py`, `results/wabad2024_external_v1/wabad_budget_{low,full}.{png,svg}`: full mixed/negative interpretation and figures derived from verified metrics.
 - `research/BIRDNET_TRAINING_OVERLAP_AUDIT_V1.md`, `paper/MANUSCRIPT_DRAFT_V2.md`, `paper/SUBMISSION_GATES_V2.md`, `research/verify_manuscript_table_v2.py`, `paper/MANUSCRIPT_DRAFT_V2_TABLE_VERIFICATION.json`, `research/verify_wabad_findings_v1.py`, `research/WABAD_2024_FINDINGS_TABLE_VERIFICATION.json`: model-date boundary, current three-field paper draft, submission gates and checked typed result tables. Preserve v1 drafts as earlier two-field states.
+- `research/render_all_cap_supplement.py`, `paper/ALL_CAP_RESULTS_V1.md`: generated all-nine-cap summaries for HSN, CEB, WABAD combined and the two predeclared WABAD site pools; includes a source-to-figure map. The complete per-seed and per-file tables remain in `results/`.
 
 ## Five-sensor synthetic model, 19 November 2026
 

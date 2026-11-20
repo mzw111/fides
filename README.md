@@ -41,7 +41,7 @@ The repository **does** include all 150 local OGG recordings and their metadata,
 - Root Markdown audits and `FIDES_SIMULATION_PLAN.md`: persistent research context and implementation status.
 - `dataset_manifest.csv`, `DATASET_VALIDATION_REPORT.md`, `ENVIRONMENT_REPORT.md`, `environment.yml`, `validate_dataset.py`: reproducible data/environment validation artifacts.
 - `research/` and `results/`: frozen protocols, executable evaluators, original-byte policy tables, independent metric verifiers, source/model hashes and figures. See [`FILE_INVENTORY.md`](FILE_INVENTORY.md) for the complete versioned inventory.
-- `paper/MANUSCRIPT_DRAFT_V2.md`: current three-field working paper; `paper/MANUSCRIPT_DRAFT_V1.md` preserves the earlier two-field draft.
+- `paper/MANUSCRIPT_DRAFT_V2.md`: current three-field working paper; `paper/ALL_CAP_RESULTS_V1.md` gives generated nine-cap summaries and a source-to-figure map; `paper/MANUSCRIPT_DRAFT_V1.md` preserves the earlier two-field draft.
 
 ## Scope and items not bundled
 

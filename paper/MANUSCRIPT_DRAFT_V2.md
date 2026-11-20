@@ -86,7 +86,7 @@ Under equal within-collection original-file byte caps, a frozen predicted-label 
 1. High Sierras low-cap curve: `results/hsn_external_v1/hsn_budget_low.png` and its SVG source.
 2. CEB low-cap curve: `results/ceb_external_v1/ceb_budget_low.png` and its SVG source; generated only from frozen `metrics.csv` by `research/render_ceb_paper_figure.py`.
 3. WABAD combined and two-site low-cap curves: `results/wabad2024_external_v1/wabad_budget_low.png` and SVG source; full-cap counterpart as supplement.
-4. Full nine-cap HSN/CEB curves as supplement, including CEB 25–75% losses.
+4. `paper/ALL_CAP_RESULTS_V1.md`: generated all-nine-cap tables for HSN, CEB, WABAD combined, DEVA and PGF, with the full saved CSVs as the row-level supplement; includes CEB 25–75% losses and source-to-figure map.
 5. Dataset/provenance table showing each collection's file count, recording year where known, original encoding and byte total, annotation policy, species denominator, and exact-name model-vocabulary overlap.
 6. Secondary species-file and species-window retention curves/tables from the saved per-species outputs.
 
