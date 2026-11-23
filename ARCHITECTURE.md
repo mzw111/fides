@@ -1,5 +1,9 @@
 # FIDES architecture and implementation status
 
+## Current field fusion prototype, 23 November 2026
+
+The original diagram remains Edge audio → Fog STRC → BirdNET → acoustic SNS/AFC → cloud upload. The field-tested **offline** portion now consists of SHA-256 exact-copy gating, pinned pretrained BirdNET inference, 64-dimensional unlabeled log-mel features/RBF acoustic similarity, and greedy whole-file AFC selection under original-byte caps. The new fixed AFC objective normalizes and equally combines predicted-label coverage and acoustic facility gain per byte. It is evaluated after all candidate recordings and scores are available, on a workstation acting as a fog proxy. Neither ecological same-event cross-sensor STRC, biological SNS, physical fog runtime, nor network delivery is implemented or measured by this new test. The exploratory field replay is verified; the prospectively selected 180-file follow-up is pending source/inference completion.
+
 ## Third field evaluator, 20 November 2026
 
 The offline evaluation path now also processes the frozen WABAD 2024 DEVA/PGF cohort: official source ZIP/metadata/annotation integrity audit (`research/extract_wabad_2024.py`) → original-WAV manifest (60 files, 317,546,280 bytes) → pinned BirdNET 2.4 score cache (`research/birdnet_score_cache.py`) plus unlabeled 64D log-mel features → unchanged byte-cap selectors (`research/evaluate_wabad_2024.py`) → reference labels loaded only after choices → independent reconstruction (`research/verify_wabad_2024.py`) → saved tables/figures. The all-60 pool is primary; 30-file sites are secondary. Verification passed 2,889 runs. This extends **offline field selection**, not the 150-file STRC/SNS/AFC integration or real fog/network execution. Read `research/WABAD_2024_FINDINGS_V1.md` for the weaker coverage-policy outcome and uniform-WAV tie caveat.

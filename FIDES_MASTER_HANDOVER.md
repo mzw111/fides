@@ -1,5 +1,9 @@
 # FIDES master project handover
 
+## STRC/AFC fusion checkpoint, 23 November 2026
+
+The original deck's STRC→BirdNET→SNS→AFC design is now being revisited without adopting its unreproduced 161-example/43-upload headline metrics. A pre-outcome protocol fixes exact SHA-256 STRC only and a normalized 0.5 predicted-label coverage + 0.5 acoustic facility AFC objective under the same original-byte cap as established baselines. On the three **previously inspected** field collections, the independently verified replay found zero identical source files among 307 and mixed hybrid efficacy: at 5% bytes HSN 16/21, CEB 31/58 and WABAD 2024 11/33 expert species. The WABAD acoustic rule retained 14/33, so the hybrid is not universally stronger. The prospective next check is 180 WABAD files from metadata-selected DUNAS/GLEN/SCHF, with 20 invalid source annotation boxes frozen for exclusion before inference. Its results are not available yet. Read `research/FIDES_STRC_AFC_FUSION_PROTOCOL_V1.md` and `research/FIDES_STRC_AFC_FUSION_EXPLORATORY_FINDINGS_V1.md` before citing this direction; retain the existing three-dataset manuscript as a separate verified draft until the new result is checked.
+
 ## Latest field and paper checkpoint, 20 November 2026
 
 **Paper handover update, 20 November 2026:** `paper/MANUSCRIPT_DRAFT_V3.md` is the latest venue-neutral draft and `README.md` now explains the research history, implemented pipeline, datasets, all three field outcomes, reproducibility and limited-time priorities. Its six main result rows passed `research/verify_manuscript_table_v3.py` against the three independently verified saved metric tables. V1 and V2 drafts remain as historical snapshots. Venue, authorship, complete final citation formatting and fresh-clone review are still open; no new experimental outcome was created by this documentation update.

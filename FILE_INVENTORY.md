@@ -1,5 +1,10 @@
 # FIDES file inventory
 
+## STRC/AFC fusion and prospective source follow-up, 23 November 2026
+
+- `research/FIDES_STRC_AFC_FUSION_PROTOCOL_V1.md`: frozen exact-STRC/hybrid-AFC definitions, cohort/cap rules and pre-inference geometry amendment. `research/fides_strc_afc_fusion_v1.py`, `research/verify_fides_strc_afc_fusion_v1.py`, `research/FIDES_STRC_AFC_FUSION_EXPLORATORY_FINDINGS_V1.md` and `results/fides_strc_afc_fusion_v1/`: exploratory three-field replay, all saved choices/outcomes and passed independent check. The partial failed CEB crosswalk attempt is retained locally in `results/fides_strc_afc_fusion_v1_failed_reference_gate/` and is not a valid result source.
+- `research/download_wabad_2023_sites_v1.py`, `research/extract_wabad_2023_sites_v1.py`, `research/evaluate_wabad_2023_fusion_v1.py`, `research/verify_wabad_2023_fusion_v1.py`: pre-outcome public source acquisition, full decode/manifest, fixed policy evaluation and independent reconstruction for the new DUNAS/GLEN/SCHF cohort. `dataset/external_wabad2023_v1/archives/` and `audio/` are ignored source media; its manifest, source audit and anomaly ledger will be versioned after integrity checks. `results/birdnet_scores_wabad2023_v1/` and `results/wabad2023_fusion_v1/` do not yet exist as verified outputs.
+
 ## Mentor-facing verified results, 20 November 2026
 
 - `notebooks/FIDES_MENTOR_RESULTS_2026-11-20.ipynb`: pre-rendered, read-only mentor walkthrough with verified field tables, embedded low-cap figures, distinct 150-OGG stage comparison, synthetic-model caveat and plain-language talk track.
