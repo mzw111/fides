@@ -87,6 +87,7 @@ def main():
     if Counter(r["Site"] for r in annotation) != {"DUNAS": 1718, "GLEN": 753, "SCHF": 884}:
         raise AssertionError("Reference row count changed")
     by_file, windows = defaultdict(set), defaultdict(set)
+    excluded = Counter()
     for row in annotation:
         name, species = row["Recording"], row["Species"]
         if name not in prices or sites[name] != row["Site"] or not species.strip():
@@ -94,14 +95,25 @@ def main():
         start, end = float(row["Begin_Time_(s)"]), float(row["End_Time_(s)"])
         low, high = float(row["Low_Freq_(Hz)"]), float(row["High_Freq_(Hz)"])
         source = next(r for r in manifest if r["filename"] == name)
-        if not (0 <= start < end <= float(source["duration_seconds"]) + 1e-6 and
-                0 <= low < high <= int(source["sample_rate_hz"]) / 2 + 1e-6):
-            raise AssertionError("Invalid annotation geometry")
+        if not 0 <= start < end:
+            excluded[(sites[name], "zero_or_negative_time_width")] += 1
+            continue
+        if end > 60 + 1e-6:
+            excluded[(sites[name], "end_beyond_nominal_60s")] += 1
+            continue
+        if not 0 <= low < high:
+            excluded[(sites[name], "zero_or_negative_frequency_width")] += 1
+            continue
+        if (end > float(source["duration_seconds"]) + 1e-6 or
+                high > int(source["sample_rate_hz"]) / 2 + 1e-6):
+            raise AssertionError("Valid annotation outside decoded WAV")
         by_file[name].add(species)
         for k in range(int(start // 5), int((end - 1e-9) // 5) + 1):
             windows[name].add((species, k))
-    if set(by_file) != set(names):
-        raise AssertionError("Unannotated recording")
+    if excluded != Counter({("DUNAS", "zero_or_negative_frequency_width"): 1,
+                            ("SCHF", "zero_or_negative_time_width"): 1,
+                            ("GLEN", "end_beyond_nominal_60s"): 18}):
+        raise AssertionError("Frozen source anomaly handling differs")
     pools = {"ALL180": names}
     pools.update({s + "60": [n for n in names if sites[n] == s] for s in SITES})
     audits = {r["pool"]: r for r in read(RESULT / "strc_audit.csv")}

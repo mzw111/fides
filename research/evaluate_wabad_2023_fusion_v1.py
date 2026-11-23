@@ -36,20 +36,33 @@ def independent_reference(path: Path, manifest: list[dict[str, str]]):
             {r["Recording"] for r in source} != set(expected)):
         raise ValueError("Frozen reference row, site, or filename join changed")
     by_file, windows = defaultdict(set), defaultdict(set)
+    excluded = Counter()
     for row in source:
         name, species = row["Recording"], row["Species"]
         data = expected[name]
         start, end = float(row["Begin_Time_(s)"]), float(row["End_Time_(s)"])
         low, high = float(row["Low_Freq_(Hz)"]), float(row["High_Freq_(Hz)"])
-        if (row["Site"] != data["site_id"] or not species.strip() or
-                not 0 <= start < end <= float(data["duration_seconds"]) + 1e-6 or
-                not 0 <= low < high <= int(data["sample_rate_hz"]) / 2 + 1e-6):
-            raise ValueError(f"Invalid source annotation: {name}")
+        if row["Site"] != data["site_id"] or not species.strip():
+            raise ValueError(f"Invalid source annotation join/label: {name}")
+        if not 0 <= start < end:
+            excluded[(row["Site"], "zero_or_negative_time_width")] += 1
+            continue
+        if end > 60 + 1e-6:
+            excluded[(row["Site"], "end_beyond_nominal_60s")] += 1
+            continue
+        if not 0 <= low < high:
+            excluded[(row["Site"], "zero_or_negative_frequency_width")] += 1
+            continue
+        if (end > float(data["duration_seconds"]) + 1e-6 or
+                high > int(data["sample_rate_hz"]) / 2 + 1e-6):
+            raise ValueError(f"Valid source box outside decoded WAV: {name}")
         by_file[name].add(species)
         for k in range(int(start // 5), int((end - 1e-9) // 5) + 1):
             windows[name].add((species, k))
-    if any(not by_file[name] for name in expected):
-        raise ValueError("Unannotated candidate")
+    if excluded != Counter({("DUNAS", "zero_or_negative_frequency_width"): 1,
+                            ("SCHF", "zero_or_negative_time_width"): 1,
+                            ("GLEN", "end_beyond_nominal_60s"): 18}):
+        raise ValueError("Frozen geometry anomaly rule changed")
     return by_file, windows
 
 

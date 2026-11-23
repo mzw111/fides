@@ -52,13 +52,33 @@ def main() -> None:
     if {site: sum(map(len, (rows for name, rows in reference.items() if name.startswith(site + "_"))))
             for site in SITES} != ROWS:
         raise AssertionError("Frozen source annotation row counts changed")
+    anomalies = []
+    valid_reference = defaultdict(list)
     for name, rows in reference.items():
-        for row in rows:
+        for row_number, row in enumerate(rows, 1):
             start, end = float(row["Begin_Time_(s)"]), float(row["End_Time_(s)"])
             low, high = float(row["Low_Freq_(Hz)"]), float(row["High_Freq_(Hz)"])
-            if row["Recording"] != name or row["Site"] != name.split("_")[0] or not (
-                    row["Species"].strip() and 0 <= start < end and 0 <= low < high):
-                raise AssertionError(f"Invalid reference annotation geometry/join: {name}")
+            if row["Recording"] != name or row["Site"] != name.split("_")[0] or not row["Species"].strip():
+                raise AssertionError(f"Invalid reference annotation join/empty species: {name}")
+            if not 0 <= start < end:
+                category = "zero_or_negative_time_width"
+            elif end > 60 + 1e-6:
+                category = "end_beyond_nominal_60s"
+            elif not 0 <= low < high:
+                category = "zero_or_negative_frequency_width"
+            else:
+                valid_reference[name].append(row)
+                continue
+            anomalies.append({"site": row["Site"], "recording": name,
+                              "row_within_recording": row_number, "category": category,
+                              "start_seconds": row["Begin_Time_(s)"],
+                              "end_seconds": row["End_Time_(s)"],
+                              "low_hz": row["Low_Freq_(Hz)"], "high_hz": row["High_Freq_(Hz)"]})
+    if Counter((x["site"], x["category"]) for x in anomalies) != Counter({
+            ("DUNAS", "zero_or_negative_frequency_width"): 1,
+            ("SCHF", "zero_or_negative_time_width"): 1,
+            ("GLEN", "end_beyond_nominal_60s"): 18}):
+        raise AssertionError("Pre-inference frozen anomaly categories changed")
     members = {}
     non_audio = []
     for site in SITES:
@@ -104,7 +124,7 @@ def main() -> None:
                         observed += len(block)
                 if observed != frames or frames <= 0:
                     raise AssertionError(f"Incomplete decode: {name}")
-                for row in reference[name]:
+                for row in valid_reference[name]:
                     if (float(row["End_Time_(s)"]) > frames / rate + 1e-6 or
                             float(row["High_Freq_(Hz)"]) > rate / 2 + 1e-6):
                         raise AssertionError(f"Annotation outside file: {name}")
@@ -115,6 +135,8 @@ def main() -> None:
                                  "sha256": digest.hexdigest(), "duration_seconds": f"{frames/rate:.9f}",
                                  "sample_rate_hz": rate, "channels": channels, "frames": frames,
                                  "annotation_rows": len(reference[name]),
+                                 "valid_annotation_rows": len(valid_reference[name]),
+                                 "excluded_invalid_annotation_rows": len(reference[name]) - len(valid_reference[name]),
                                  "source_url": "https://zenodo.org/records/20513304",
                                  "source_license": "CC BY-NC 4.0", "full_decode_passed": True})
                 if len(manifest) % 10 == 0:
@@ -134,6 +156,8 @@ def main() -> None:
              "excluded_files": 0, "sites": dict(Counter(r["site_id"] for r in manifest)),
              "original_wav_bytes": sum(r["file_size_bytes"] for r in manifest),
              "reference_annotation_rows": dict(ROWS),
+             "valid_reference_annotation_rows": sum(map(len, valid_reference.values())),
+             "excluded_invalid_annotation_rows": dict(Counter(x["category"] for x in anomalies)),
              "non_audio_archive_members": non_audio,
              "reference_metadata_sha256": hash_file(SOURCE / "Metadata.csv")[1],
              "reference_annotations_sha256": hash_file(SOURCE / "Pooled annotations.csv")[1],
@@ -144,6 +168,15 @@ def main() -> None:
     if audit_path.exists() and audit_path.read_bytes() != audit_bytes:
         raise AssertionError("Source audit changed")
     audit_path.write_bytes(audit_bytes)
+    anomalies_path = TARGET / "invalid_annotation_geometry.csv"
+    anomaly_buffer = io.StringIO(newline="")
+    anomaly_writer = csv.DictWriter(anomaly_buffer, fieldnames=list(anomalies[0]), lineterminator="\n")
+    anomaly_writer.writeheader()
+    anomaly_writer.writerows(anomalies)
+    anomaly_bytes = anomaly_buffer.getvalue().encode()
+    if anomalies_path.exists() and anomalies_path.read_bytes() != anomaly_bytes:
+        raise AssertionError("Anomaly audit changed")
+    anomalies_path.write_bytes(anomaly_bytes)
     print(json.dumps(audit, indent=2))
 
 
