@@ -8,7 +8,9 @@ from __future__ import annotations
 import argparse
 from collections import Counter, defaultdict
 import csv
+import gzip
 import importlib.metadata as md
+import io
 import json
 from pathlib import Path
 import sys
@@ -25,6 +27,18 @@ from selection_benchmark import (BUDGET_PERCENTAGES, FEATURE_CONFIG, audio_featu
 ROOT = Path(__file__).resolve().parents[1]
 SITES = ("DUNAS", "GLEN", "SCHF")
 EXPECTED_ROWS = {"DUNAS": 1718, "GLEN": 753, "SCHF": 884}
+
+
+def write_gzip_csv(path: Path, content: list[dict]) -> None:
+    """Deterministic compressed CSV keeps complete decisions practical in Git."""
+    if not content:
+        raise ValueError("Cannot serialize empty policy table")
+    with path.open("wb") as raw:
+        with gzip.GzipFile(fileobj=raw, mode="wb", filename="", mtime=0) as compressed:
+            with io.TextIOWrapper(compressed, encoding="utf-8", newline="", write_through=True) as text:
+                writer = csv.DictWriter(text, fieldnames=list(content[0]), lineterminator="\n")
+                writer.writeheader()
+                writer.writerows(content)
 
 
 def independent_reference(path: Path, manifest: list[dict[str, str]]):
@@ -164,7 +178,7 @@ def main() -> None:
     for pool, similarity in similarities.items():
         np.save(args.output_dir / f"similarity_{pool}.npy", similarity)
     write(args.output_dir / "strc_audit.csv", audit_rows)
-    write(args.output_dir / "selections.csv", selection_rows)
+    write_gzip_csv(args.output_dir / "selections.csv.gz", selection_rows)
     # Expert references enter only after every candidate decision is saved.
     by_file, windows = independent_reference(args.reference_csv, manifest)
     digest_groups = defaultdict(list)
@@ -215,7 +229,7 @@ def main() -> None:
                            for s in species)
     write(args.output_dir / "crosswalk.csv", crosswalk)
     write(args.output_dir / "metrics.csv", metrics)
-    write(args.output_dir / "per_species.csv", per_species)
+    write_gzip_csv(args.output_dir / "per_species.csv.gz", per_species)
     provenance = {"status": "prospective_frozen_three_site_followup",
                   "protocol_sha256": digest(ROOT / "research/FIDES_STRC_AFC_FUSION_PROTOCOL_V1.md"),
                   "script_sha256": digest(Path(__file__)), "manifest_sha256": digest(args.manifest),
@@ -229,7 +243,7 @@ def main() -> None:
                   "candidate_bytes": sum(int(r["file_size_bytes"]) for r in manifest),
                   "run_count": len(metrics),
                   "output_sha256": {name: digest(args.output_dir / name) for name in
-                                    ("strc_audit.csv", "selections.csv", "metrics.csv", "per_species.csv", "crosswalk.csv")}}
+                                    ("strc_audit.csv", "selections.csv.gz", "metrics.csv", "per_species.csv.gz", "crosswalk.csv")}}
     (args.output_dir / "provenance.json").write_text(json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"runs": len(metrics), "selection_rows": len(selection_rows),
                       "source_species": len(set().union(*by_file.values()))}, indent=2))

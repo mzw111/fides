@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from collections import Counter, defaultdict
 import csv
+import gzip
 import hashlib
 import json
 import math
@@ -28,7 +29,8 @@ FIXED = ("confidence_first", "confidence_per_byte", "predicted_species_coverage_
 
 
 def read(path: Path, encoding: str = "utf-8-sig"):
-    with path.open(encoding=encoding, newline="") as stream:
+    opener = gzip.open if path.suffix == ".gz" else Path.open
+    with opener(path, mode="rt", encoding=encoding, newline="") as stream:
         return list(csv.DictReader(stream))
 
 
@@ -125,8 +127,8 @@ def main():
     pools.update({s + "60": [n for n in names if sites[n] == s] for s in SITES})
     audits = {r["pool"]: r for r in read(RESULT / "strc_audit.csv")}
     metrics = read(RESULT / "metrics.csv")
-    selections = read(RESULT / "selections.csv")
-    per_species = read(RESULT / "per_species.csv")
+    selections = read(RESULT / "selections.csv.gz")
+    per_species = read(RESULT / "per_species.csv.gz")
     crosswalk = read(RESULT / "crosswalk.csv")
     if len(audits) != 4 or len(metrics) != 4 * 9 * 108 or len({r["run_id"] for r in metrics}) != len(metrics):
         raise AssertionError("Incomplete policy grid")
@@ -234,7 +236,7 @@ def main():
               "selection_rows": len(selections), "per_species_rows": len(per_species),
               "audio_hashes_verified": len(manifest), "hybrid_scalar_replays": 4 * len(CAPS),
               "metrics_sha256": sha(RESULT / "metrics.csv"),
-              "selections_sha256": sha(RESULT / "selections.csv"),
+              "selections_sha256": sha(RESULT / "selections.csv.gz"),
               "verifier_sha256": sha(Path(__file__))}
     (RESULT / "verification.json").write_text(json.dumps(output, indent=2) + "\n")
     print(json.dumps(output, indent=2))

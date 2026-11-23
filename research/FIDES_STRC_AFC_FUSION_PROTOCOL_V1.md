@@ -40,6 +40,8 @@ Use caps **0, 1, 2, 5, 10, 25, 50, 75 and 100%** of each pool's own summed origi
 
 Independently reconstruct SHA duplicate groups, every selected filename/rank/cumulative byte, policy tie resolution, expert-label joins and every outcome row from saved source artifacts. Save a full decision table, metrics, per-species table, protocol/code/model/input hashes and a verifier JSON. Stop and report any source-integrity failure, incomplete BirdNET score, reference join failure, species-name anomaly, pre-STRC cap mismatch, or policy use of expert labels. Keep all negative or inconclusive results.
 
+The 180-file follow-up stores its complete file-decision and per-species tables as deterministic gzip-compressed CSVs (`selections.csv.gz`, `per_species.csv.gz`) to keep the versioned evidence manageable. No records or policies are omitted by compression.
+
 ## Research positioning
 
 The combined objective is a pragmatic **selection heuristic** using two existing coverage ideas. Cost-constrained observation selection and diminishing returns are established [Krause and Guestrin, 2007](https://las.inf.ethz.ch/files/krause07nectar.pdf); combining representativeness and diversity is also established in submodular summarization [Lin and Bilmes, 2011](https://aclanthology.org/P11-1052/). Potential paper novelty lies in the fixed ecoacoustic upload question, safe-STRC audit, matched-byte expert-species evaluation, failure analysis, and prospective site follow-up. No claim of new submodular mathematics, real fog deployment, sensor-event redundancy detection, network latency or energy follows from this protocol.
