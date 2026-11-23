@@ -21,6 +21,7 @@ SCORES = ROOT / "results/birdnet_scores_wabad2023_v1"
 RESULT = ROOT / "results/wabad2023_fusion_v1"
 REFERENCE = ROOT / "dataset/external_wabad_v4/reference/Pooled annotations.csv"
 POLICY = "fides_hybrid_semantic_acoustic_50_50_per_byte"
+SITE_POLICY = "site_proportional_hybrid_50_50_per_byte"
 CAPS = (0, 1, 2, 5, 10, 25, 50, 75, 100)
 SITES = ("DUNAS", "GLEN", "SCHF")
 FIXED = ("confidence_first", "confidence_per_byte", "predicted_species_coverage_per_byte",
@@ -130,7 +131,7 @@ def main():
     selections = read(RESULT / "selections.csv.gz")
     per_species = read(RESULT / "per_species.csv.gz")
     crosswalk = read(RESULT / "crosswalk.csv")
-    if len(audits) != 4 or len(metrics) != 4 * 9 * 108 or len({r["run_id"] for r in metrics}) != len(metrics):
+    if len(audits) != 4 or len(metrics) != 4 * 9 * 108 + 9 or len({r["run_id"] for r in metrics}) != len(metrics):
         raise AssertionError("Incomplete policy grid")
     by_run, species_by_run = defaultdict(list), defaultdict(dict)
     for row in selections:
@@ -143,6 +144,7 @@ def main():
                      for pool in pools for cap in CAPS for policy in FIXED}
     expected_runs |= {f"{pool}_random_s{seed:03d}_b{cap:03d}"
                       for pool in pools for cap in CAPS for seed in range(100)}
+    expected_runs |= {f"ALL180_{SITE_POLICY}_s000_b{cap:03d}" for cap in CAPS}
     if {r["run_id"] for r in metrics} != expected_runs:
         raise AssertionError("Wrong run grid")
     vocabulary = {r["scientific_name"] for r in crosswalk if r["birdnet_exact_scientific_match"] == "1"}
@@ -179,6 +181,20 @@ def main():
                            key=lambda r: int(r["selection_rank"]))
             if [r["filename"] for r in saved] != expected:
                 raise AssertionError(f"Hybrid scalar replay differs: {run_id}")
+            if pool == "ALL180":
+                site_expected = []
+                for site in SITES:
+                    site_names = [n for n in unique_names if sites[n] == site]
+                    site_positions = [unique_names.index(n) for n in site_names]
+                    site_original_cap = sum(prices[n] for n in members if sites[n] == site) * cap_percent // 100
+                    site_expected.extend(recompute(
+                        site_names, [prices[n] for n in site_names], site_original_cap,
+                        profile[site_positions], unique_sim[np.ix_(site_positions, site_positions)]))
+                site_run = f"ALL180_{SITE_POLICY}_s000_b{cap_percent:03d}"
+                saved_site = sorted((r for r in by_run[site_run] if r["selected"] == "1"),
+                                    key=lambda r: int(r["selection_rank"]))
+                if [r["filename"] for r in saved_site] != site_expected:
+                    raise AssertionError(f"Site-stratified scalar replay differs: {site_run}")
     for metric in metrics:
         run_id, pool = metric["run_id"], metric["pool"]
         members = pools[pool]
@@ -234,7 +250,7 @@ def main():
                 raise AssertionError(f"Per-species endpoint differs: {run_id}/{s}")
     output = {"status": "passed", "policy_runs": len(metrics),
               "selection_rows": len(selections), "per_species_rows": len(per_species),
-              "audio_hashes_verified": len(manifest), "hybrid_scalar_replays": 4 * len(CAPS),
+              "audio_hashes_verified": len(manifest), "hybrid_scalar_replays": 5 * len(CAPS),
               "metrics_sha256": sha(RESULT / "metrics.csv"),
               "selections_sha256": sha(RESULT / "selections.csv.gz"),
               "verifier_sha256": sha(Path(__file__))}

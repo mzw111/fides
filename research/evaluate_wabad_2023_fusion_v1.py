@@ -27,6 +27,7 @@ from selection_benchmark import (BUDGET_PERCENTAGES, FEATURE_CONFIG, audio_featu
 ROOT = Path(__file__).resolve().parents[1]
 SITES = ("DUNAS", "GLEN", "SCHF")
 EXPECTED_ROWS = {"DUNAS": 1718, "GLEN": 753, "SCHF": 884}
+SITE_POLICY = "site_proportional_hybrid_50_50_per_byte"
 
 
 def write_gzip_csv(path: Path, content: list[dict]) -> None:
@@ -148,10 +149,24 @@ def main() -> None:
         novelty = (raw_novelty - lo) / (hi - lo) if hi > lo else np.zeros(len(survivors))
         for percent in BUDGET_PERCENTAGES:
             cap = int(costs.sum()) * percent // 100
-            for policy, seed in tasks:
+            pool_tasks = tasks + ([(SITE_POLICY, 0)] if pool == "ALL180" else [])
+            for policy, seed in pool_tasks:
                 if policy == POLICY:
                     chosen_unique = hybrid_selection(unique_names, unique_costs, cap,
                                                      unique_profiles, unique_similarity)
+                elif policy == SITE_POLICY:
+                    chosen_unique = []
+                    for site in SITES:
+                        original_site = [i for i in range(len(indices))
+                                         if manifest[indices[i]]["site_id"] == site]
+                        site_cap = int(costs[original_site].sum()) * percent // 100
+                        local_site = [u for u, original_i in enumerate(survivors)
+                                      if original_i in original_site]
+                        site_picks = hybrid_selection(
+                            [unique_names[u] for u in local_site], unique_costs[local_site],
+                            site_cap, unique_profiles[local_site],
+                            unique_similarity[np.ix_(local_site, local_site)])
+                        chosen_unique.extend(local_site[i] for i in site_picks)
                 elif policy in POLICIES:
                     chosen_unique = select_model(unique_names, unique_costs, cap, policy,
                                                  unique_confidence, novelty, unique_profiles)
