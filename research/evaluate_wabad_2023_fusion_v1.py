@@ -121,26 +121,32 @@ def main() -> None:
                            "exact_removed_bytes": int(costs.sum() - costs[representatives].sum())})
         similarity, scaling = corpus_similarity(features_all[indices])
         similarities[pool], scalings[pool] = similarity, scaling
-        other = similarity.copy()
+        survivors = np.array(representatives, dtype=int)
+        unique_names = [local_names[i] for i in survivors]
+        unique_costs = costs[survivors]
+        unique_similarity = similarity[np.ix_(survivors, survivors)]
+        unique_profiles = profiles_all[indices][survivors]
+        unique_confidence = confidence_all[indices][survivors]
+        other = unique_similarity.copy()
         np.fill_diagonal(other, -np.inf)
         raw_novelty = 1 - np.max(other, axis=1)
         lo, hi = float(raw_novelty.min()), float(raw_novelty.max())
-        novelty = (raw_novelty - lo) / (hi - lo) if hi > lo else np.zeros(len(indices))
-        profiles, confidence = profiles_all[indices], confidence_all[indices]
-        survivors = np.array(representatives, dtype=int)
+        novelty = (raw_novelty - lo) / (hi - lo) if hi > lo else np.zeros(len(survivors))
         for percent in BUDGET_PERCENTAGES:
             cap = int(costs.sum()) * percent // 100
             for policy, seed in tasks:
                 if policy == POLICY:
-                    chosen = [int(survivors[i]) for i in hybrid_selection(
-                        [local_names[i] for i in survivors], costs[survivors], cap,
-                        profiles[survivors], similarity[np.ix_(survivors, survivors)])]
+                    chosen_unique = hybrid_selection(unique_names, unique_costs, cap,
+                                                     unique_profiles, unique_similarity)
                 elif policy in POLICIES:
-                    chosen = select_model(local_names, costs, cap, policy, confidence, novelty, profiles)
+                    chosen_unique = select_model(unique_names, unique_costs, cap, policy,
+                                                 unique_confidence, novelty, unique_profiles)
                 else:
-                    chosen = select_indices(local_names, costs, cap, policy, similarity=similarity, seed=seed)
+                    chosen_unique = select_indices(unique_names, unique_costs, cap, policy,
+                                                   similarity=unique_similarity, seed=seed)
+                chosen = [int(survivors[i]) for i in chosen_unique]
                 if (len(chosen) != len(set(chosen)) or sum(int(costs[i]) for i in chosen) > cap or
-                        (percent == 0 and chosen) or (percent == 100 and len(chosen) != len(indices))):
+                        (percent == 0 and chosen) or (percent == 100 and len(chosen) != len(survivors))):
                     raise AssertionError(f"Invalid byte-cap choice: {pool}/{policy}/{percent}")
                 run_id = f"{pool}_{policy}_s{seed:03d}_b{percent:03d}"
                 ranks = {i: rank + 1 for rank, i in enumerate(chosen)}
@@ -161,6 +167,13 @@ def main() -> None:
     write(args.output_dir / "selections.csv", selection_rows)
     # Expert references enter only after every candidate decision is saved.
     by_file, windows = independent_reference(args.reference_csv, manifest)
+    digest_groups = defaultdict(list)
+    for row in manifest:
+        digest_groups[row["sha256"]].append(row["filename"])
+    for group in digest_groups.values():
+        if len(group) > 1 and any(by_file[n] != by_file[group[0]] or
+                                  windows[n] != windows[group[0]] for n in group[1:]):
+            raise ValueError(f"Identical audio has inconsistent expert annotation joins: {group}")
     model_labels = ROOT / "models/birdnet_cache/acoustic-models/v2.4/tf/labels/en_us.txt"
     vocabulary = {line.split("_", 1)[0] for line in model_labels.read_text(encoding="utf-8").splitlines()}
     metrics, per_species, crosswalk = [], [], []

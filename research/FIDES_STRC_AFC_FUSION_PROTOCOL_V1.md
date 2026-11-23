@@ -24,6 +24,8 @@ Use **exact SHA-256 identity** as the only automatic STRC removal rule. Within e
 
 Let `B = floor(q/100 × total original pre-STRC bytes)` for percentage `q`. Apply **the same** `B` to every selector, with and without exact STRC. A complete selected file counts its original archive-member bytes. Report original bytes, STRC survivor bytes, duplicate bytes removed, selected bytes, unused cap and expert species retained. Do not add STRC savings to byte-cap savings as though they were independent observations.
 
+All primary policies operate on the **same post-STRC survivor set** within a pool. If the exact-hash audit finds no repeated bytes, its with-STRC and without-STRC selections are identical by construction and need no duplicate result rows. If any repeated bytes are found, run a separately labeled no-STRC comparison at the same pre-STRC cap; do not present a post-STRC policy against a pre-STRC baseline as a matched candidate-set comparison. Identical audio with inconsistent expert annotation joins is a stop condition.
+
 ## Pinned model and hybrid AFC
 
 Use the existing official BirdNET acoustic 2.4 FP32 LiteRT configuration, `birdnet==1.4.0`, model SHA-256 `55f3e4055b1a13bfa9a2452731d0d34f6a02d6b775a334362665892794165e4c`, no location filter, nonoverlapping three-second segments, sensitivity 1.0, threshold zero and top five labels per segment. Reuse frozen score caches on inspected collections; score all prospective candidates under the same settings. For each file `i` and model label `l`, let `p(i,l)` be its maximum segment score. Let `s(j,i)` be the frozen 64D log-mel/RBF similarity between candidate files `j` and `i`, computed without expert labels.

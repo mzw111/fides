@@ -114,6 +114,13 @@ def main():
                             ("SCHF", "zero_or_negative_time_width"): 1,
                             ("GLEN", "end_beyond_nominal_60s"): 18}):
         raise AssertionError("Frozen source anomaly handling differs")
+    digest_groups = defaultdict(list)
+    for row in manifest:
+        digest_groups[row["sha256"]].append(row["filename"])
+    for group in digest_groups.values():
+        if len(group) > 1 and any(by_file[n] != by_file[group[0]] or
+                                  windows[n] != windows[group[0]] for n in group[1:]):
+            raise AssertionError("Identical audio has inconsistent expert labels")
     pools = {"ALL180": names}
     pools.update({s + "60": [n for n in names if sites[n] == s] for s in SITES})
     audits = {r["pool"]: r for r in read(RESULT / "strc_audit.csv")}
@@ -180,6 +187,8 @@ def main():
                or int(r["file_size_bytes"]) != prices[r["filename"]] for r in selection):
             raise AssertionError(f"Selection source identity differs: {run_id}")
         chosen = [r["filename"] for r in selection if r["selected"] == "1"]
+        if any(r["selected"] == "1" and r["strc_survivor"] != "1" for r in selection):
+            raise AssertionError(f"Selector chose non-surviving exact duplicate: {run_id}")
         ranks = sorted(int(r["selection_rank"]) for r in selection if r["selected"] == "1")
         if ranks != list(range(1, len(chosen) + 1)) or any(r["selection_rank"] for r in selection if r["selected"] == "0"):
             raise AssertionError(f"Bad choice ranking: {run_id}")
