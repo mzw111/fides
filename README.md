@@ -8,6 +8,7 @@ The [frozen STRC/AFC fusion protocol](research/FIDES_STRC_AFC_FUSION_PROTOCOL_V1
 
 ## Read first
 
+- **Connect the old slides to the new paper:** [`paper/FIDES_COMBINED_STORY_V1.md`](paper/FIDES_COMBINED_STORY_V1.md), with the [full-cap exploratory figure](results/fides_strc_afc_fusion_v1/fusion_species_curves.svg) and [mathematical note](research/FIDES_FUSION_MATHEMATICAL_NOTE_V1.md). The prospectively fixed new-site outcome is still pending.
 - **Show a mentor:** open the [pre-rendered results notebook](notebooks/FIDES_MENTOR_RESULTS_2026-11-20.ipynb) in Jupyter or VS Code, or open the [browser-ready HTML report](results/mentor_review_2026-11-20/FIDES_MENTOR_RESULTS.html) without running code. It explains the original FIDES plan, verified three-field results, the separate 150-file stage trace, and why a full network simulation is outside the current paper.
 - **Paper draft:** [`paper/MANUSCRIPT_DRAFT_V3.md`](paper/MANUSCRIPT_DRAFT_V3.md). Its six headline table rows are checked against saved result files by [`research/verify_manuscript_table_v3.py`](research/verify_manuscript_table_v3.py); the check record is beside the draft.
 - **Full nine-cap field results:** [`paper/ALL_CAP_RESULTS_V1.md`](paper/ALL_CAP_RESULTS_V1.md). Read this before quoting a policy as the overall winner.
