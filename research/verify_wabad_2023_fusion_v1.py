@@ -68,6 +68,10 @@ def main():
     for file, expected in provenance["output_sha256"].items():
         if sha(RESULT / file) != expected:
             raise AssertionError(f"Result changed: {file}")
+    label_path = ROOT / "models/birdnet_cache/acoustic-models/v2.4/tf/labels/en_us.txt"
+    if provenance["model_label_sha256"] != sha(label_path):
+        raise AssertionError("Pinned model label vocabulary changed")
+    model_names = {line.split("_", 1)[0] for line in label_path.read_text(encoding="utf-8").splitlines()}
     scores_provenance = json.loads((SCORES / "provenance.json").read_text())
     if (scores_provenance["manifest_sha256"] != sha(SOURCE / "manifest.csv") or
             scores_provenance["processed_files"] != 180 or
@@ -148,8 +152,6 @@ def main():
     if {r["run_id"] for r in metrics} != expected_runs:
         raise AssertionError("Wrong run grid")
     vocabulary = {r["scientific_name"] for r in crosswalk if r["birdnet_exact_scientific_match"] == "1"}
-    if not vocabulary:
-        raise AssertionError("Empty model crosswalk")
     for pool, members in pools.items():
         digests = [next(r["sha256"] for r in manifest if r["filename"] == n) for n in members]
         keep, seen = [], set()
@@ -166,6 +168,8 @@ def main():
         cross = {r["scientific_name"]: r for r in crosswalk if r["pool"] == pool}
         if set(cross) != species:
             raise AssertionError("Crosswalk species differ")
+        if any(int(cross[s]["birdnet_exact_scientific_match"]) != int(s in model_names) for s in species):
+            raise AssertionError("Crosswalk model-vocabulary status differs")
         sim = np.load(RESULT / f"similarity_{pool}.npy", allow_pickle=False)
         if sim.shape != (len(members), len(members)) or not np.isfinite(sim).all():
             raise AssertionError("Invalid acoustic matrix")
