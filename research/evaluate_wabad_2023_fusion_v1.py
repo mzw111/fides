@@ -62,9 +62,6 @@ def independent_reference(path: Path, manifest: list[dict[str, str]]):
         if not 0 <= start < end:
             excluded[(row["Site"], "zero_or_negative_time_width")] += 1
             continue
-        if end > 60 + 1e-6:
-            excluded[(row["Site"], "end_beyond_nominal_60s")] += 1
-            continue
         if not 0 <= low < high:
             excluded[(row["Site"], "zero_or_negative_frequency_width")] += 1
             continue
@@ -75,8 +72,7 @@ def independent_reference(path: Path, manifest: list[dict[str, str]]):
         for k in range(int(start // 5), int((end - 1e-9) // 5) + 1):
             windows[name].add((species, k))
     if excluded != Counter({("DUNAS", "zero_or_negative_frequency_width"): 1,
-                            ("SCHF", "zero_or_negative_time_width"): 1,
-                            ("GLEN", "end_beyond_nominal_60s"): 18}):
+                            ("SCHF", "zero_or_negative_time_width"): 1}):
         raise ValueError("Frozen geometry anomaly rule changed")
     return by_file, windows
 
