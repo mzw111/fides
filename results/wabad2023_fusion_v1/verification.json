@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "policy_runs": 3897,
+  "selection_rows": 351540,
+  "per_species_rows": 125928,
+  "audio_hashes_verified": 180,
+  "hybrid_scalar_replays": 45,
+  "metrics_sha256": "e187cc533fb1a791a89da328b9cb5df2e69bdfaa4a4a2a8152b460b18d8fa172",
+  "selections_sha256": "ebe5614b14615231e65360552c7fbfa5efd49c5d39ce4ba8e4e1fc78b211a953",
+  "verifier_sha256": "1f40c8d00a0e3adce5895d2d3f83be89b7b8bf2a036d17ca806bf49e179d4a3e"
+}
