@@ -1,0 +1,223 @@
+"""Independent source/endpoint audit and scalar replay of prospective hybrid choices."""
+
+from __future__ import annotations
+
+from collections import Counter, defaultdict
+import csv
+import hashlib
+import json
+import math
+from pathlib import Path
+
+import numpy as np
+
+from verify_fides_strc_afc_fusion_v1 import recompute
+
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "dataset/external_wabad2023_v1"
+SCORES = ROOT / "results/birdnet_scores_wabad2023_v1"
+RESULT = ROOT / "results/wabad2023_fusion_v1"
+REFERENCE = ROOT / "dataset/external_wabad_v4/reference/Pooled annotations.csv"
+POLICY = "fides_hybrid_semantic_acoustic_50_50_per_byte"
+CAPS = (0, 1, 2, 5, 10, 25, 50, 75, 100)
+SITES = ("DUNAS", "GLEN", "SCHF")
+FIXED = ("confidence_first", "confidence_per_byte", "predicted_species_coverage_per_byte",
+         "fides_inspired_confidence_novelty_per_byte", "smallest_first",
+         "fifo_filename_artificial", "acoustic_facility_per_byte", POLICY)
+
+
+def read(path: Path, encoding: str = "utf-8-sig"):
+    with path.open(encoding=encoding, newline="") as stream:
+        return list(csv.DictReader(stream))
+
+
+def sha(path: Path):
+    h = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def same(actual, expected, where):
+    if not math.isclose(float(actual), float(expected), rel_tol=0, abs_tol=1e-10):
+        raise AssertionError(f"{where}: {actual} vs {expected}")
+
+
+def main():
+    manifest = sorted(read(SOURCE / "manifest.csv"), key=lambda r: r["filename"])
+    if len(manifest) != 180 or Counter(r["site_id"] for r in manifest) != {s: 60 for s in SITES}:
+        raise AssertionError("Wrong frozen cohort")
+    names = [r["filename"] for r in manifest]
+    assert len(names) == len(set(names))
+    prices = {r["filename"]: int(r["file_size_bytes"]) for r in manifest}
+    sites = {r["filename"]: r["site_id"] for r in manifest}
+    for row in manifest:
+        audio = SOURCE / "audio" / row["filename"]
+        if audio.stat().st_size != prices[row["filename"]] or sha(audio) != row["sha256"]:
+            raise AssertionError(f"Audio identity failed: {audio}")
+    provenance = json.loads((RESULT / "provenance.json").read_text())
+    if (provenance["protocol_sha256"] != sha(ROOT / "research/FIDES_STRC_AFC_FUSION_PROTOCOL_V1.md") or
+            provenance["manifest_sha256"] != sha(SOURCE / "manifest.csv") or
+            provenance["reference_csv_sha256"] != sha(REFERENCE)):
+        raise AssertionError("Input/protocol identity differs")
+    for file, expected in provenance["output_sha256"].items():
+        if sha(RESULT / file) != expected:
+            raise AssertionError(f"Result changed: {file}")
+    scores_provenance = json.loads((SCORES / "provenance.json").read_text())
+    if (scores_provenance["manifest_sha256"] != sha(SOURCE / "manifest.csv") or
+            scores_provenance["processed_files"] != 180 or
+            scores_provenance["segment_csv_sha256"] != sha(SCORES / "segment_predictions.csv")):
+        raise AssertionError("BirdNET cache changed")
+    prediction = defaultdict(dict)
+    for row in read(SCORES / "segment_predictions.csv"):
+        name = Path(row["input"]).name
+        if name not in prices:
+            raise AssertionError(f"Unexpected score source {name}")
+        label, score = row["species_name"], float(row["confidence"])
+        if not label or not 0 <= score <= 1:
+            raise AssertionError("Invalid model score")
+        prediction[name][label] = max(prediction[name].get(label, 0), score)
+    if set(prediction) != set(names):
+        raise AssertionError("Missing scored file")
+    labels = sorted(set().union(*(prediction[n] for n in names)))
+
+    annotation = [r for r in read(REFERENCE, "latin1") if r["Site"] in SITES]
+    if Counter(r["Site"] for r in annotation) != {"DUNAS": 1718, "GLEN": 753, "SCHF": 884}:
+        raise AssertionError("Reference row count changed")
+    by_file, windows = defaultdict(set), defaultdict(set)
+    for row in annotation:
+        name, species = row["Recording"], row["Species"]
+        if name not in prices or sites[name] != row["Site"] or not species.strip():
+            raise AssertionError("Reference join/species invalid")
+        start, end = float(row["Begin_Time_(s)"]), float(row["End_Time_(s)"])
+        low, high = float(row["Low_Freq_(Hz)"]), float(row["High_Freq_(Hz)"])
+        source = next(r for r in manifest if r["filename"] == name)
+        if not (0 <= start < end <= float(source["duration_seconds"]) + 1e-6 and
+                0 <= low < high <= int(source["sample_rate_hz"]) / 2 + 1e-6):
+            raise AssertionError("Invalid annotation geometry")
+        by_file[name].add(species)
+        for k in range(int(start // 5), int((end - 1e-9) // 5) + 1):
+            windows[name].add((species, k))
+    if set(by_file) != set(names):
+        raise AssertionError("Unannotated recording")
+    pools = {"ALL180": names}
+    pools.update({s + "60": [n for n in names if sites[n] == s] for s in SITES})
+    audits = {r["pool"]: r for r in read(RESULT / "strc_audit.csv")}
+    metrics = read(RESULT / "metrics.csv")
+    selections = read(RESULT / "selections.csv")
+    per_species = read(RESULT / "per_species.csv")
+    crosswalk = read(RESULT / "crosswalk.csv")
+    if len(audits) != 4 or len(metrics) != 4 * 9 * 108 or len({r["run_id"] for r in metrics}) != len(metrics):
+        raise AssertionError("Incomplete policy grid")
+    by_run, species_by_run = defaultdict(list), defaultdict(dict)
+    for row in selections:
+        by_run[row["run_id"]].append(row)
+    for row in per_species:
+        if row["scientific_name"] in species_by_run[row["run_id"]]:
+            raise AssertionError("Repeated per-species row")
+        species_by_run[row["run_id"]][row["scientific_name"]] = row
+    expected_runs = {f"{pool}_{policy}_s000_b{cap:03d}"
+                     for pool in pools for cap in CAPS for policy in FIXED}
+    expected_runs |= {f"{pool}_random_s{seed:03d}_b{cap:03d}"
+                      for pool in pools for cap in CAPS for seed in range(100)}
+    if {r["run_id"] for r in metrics} != expected_runs:
+        raise AssertionError("Wrong run grid")
+    vocabulary = {r["scientific_name"] for r in crosswalk if r["birdnet_exact_scientific_match"] == "1"}
+    if not vocabulary:
+        raise AssertionError("Empty model crosswalk")
+    for pool, members in pools.items():
+        digests = [next(r["sha256"] for r in manifest if r["filename"] == n) for n in members]
+        keep, seen = [], set()
+        for i, value in enumerate(digests):
+            if value not in seen:
+                keep.append(i)
+                seen.add(value)
+        audit = audits[pool]
+        assert int(audit["input_files"]) == len(members)
+        assert int(audit["input_bytes"]) == sum(prices[n] for n in members)
+        assert int(audit["exact_removed_files"]) == len(members) - len(keep)
+        assert int(audit["exact_removed_bytes"]) == sum(prices[n] for n in members) - sum(prices[members[i]] for i in keep)
+        species = set().union(*(by_file[n] for n in members))
+        cross = {r["scientific_name"]: r for r in crosswalk if r["pool"] == pool}
+        if set(cross) != species:
+            raise AssertionError("Crosswalk species differ")
+        sim = np.load(RESULT / f"similarity_{pool}.npy", allow_pickle=False)
+        if sim.shape != (len(members), len(members)) or not np.isfinite(sim).all():
+            raise AssertionError("Invalid acoustic matrix")
+        unique_names = [members[i] for i in keep]
+        unique_sim = sim[np.ix_(keep, keep)]
+        profile = np.array([[prediction[n].get(label, 0) for label in labels] for n in unique_names])
+        for cap_percent in CAPS:
+            run_id = f"{pool}_{POLICY}_s000_b{cap_percent:03d}"
+            expected = recompute(unique_names, [prices[n] for n in unique_names],
+                                 sum(prices[n] for n in members) * cap_percent // 100,
+                                 profile, unique_sim)
+            saved = sorted((r for r in by_run[run_id] if r["selected"] == "1"),
+                           key=lambda r: int(r["selection_rank"]))
+            if [r["filename"] for r in saved] != expected:
+                raise AssertionError(f"Hybrid scalar replay differs: {run_id}")
+    for metric in metrics:
+        run_id, pool = metric["run_id"], metric["pool"]
+        members = pools[pool]
+        selection = by_run[run_id]
+        if len(selection) != len(members) or {r["filename"] for r in selection} != set(members):
+            raise AssertionError(f"Selection table incomplete: {run_id}")
+        if any(r["sha256"] != next(m["sha256"] for m in manifest if m["filename"] == r["filename"])
+               or int(r["file_size_bytes"]) != prices[r["filename"]] for r in selection):
+            raise AssertionError(f"Selection source identity differs: {run_id}")
+        chosen = [r["filename"] for r in selection if r["selected"] == "1"]
+        ranks = sorted(int(r["selection_rank"]) for r in selection if r["selected"] == "1")
+        if ranks != list(range(1, len(chosen) + 1)) or any(r["selection_rank"] for r in selection if r["selected"] == "0"):
+            raise AssertionError(f"Bad choice ranking: {run_id}")
+        cap = sum(prices[n] for n in members) * int(metric["budget_percent"]) // 100
+        used = sum(prices[n] for n in chosen)
+        if used > cap:
+            raise AssertionError(f"Byte cap exceeded: {run_id}")
+        species = set().union(*(by_file[n] for n in members))
+        retained_file = Counter(s for n in chosen for s in by_file[n])
+        all_file = Counter(s for n in members for s in by_file[n])
+        retained_window = Counter(s for n in chosen for s, _ in windows[n])
+        all_window = Counter(s for n in members for s, _ in windows[n])
+        checks = {"budget_bytes": cap, "candidate_files": len(members),
+                  "candidate_bytes": sum(prices[n] for n in members),
+                  "strc_exact_removed": int(audits[pool]["exact_removed_files"]),
+                  "selected_files": len(chosen), "selected_bytes": used,
+                  "unused_budget_bytes": cap - used,
+                  "named_species_represented": len(retained_file),
+                  "named_species_denominator": len(species),
+                  "exact_vocab_species_represented": sum(s in retained_file for s in species & vocabulary),
+                  "exact_vocab_species_denominator": len(species & vocabulary),
+                  "species_file_presences_retained": sum(retained_file.values()),
+                  "species_file_presences_total": sum(all_file.values()),
+                  "species_window_presences_retained": sum(retained_window.values()),
+                  "species_window_presences_total": sum(all_window.values())}
+        if any(int(metric[key]) != value for key, value in checks.items()):
+            raise AssertionError(f"Endpoint differs: {run_id}")
+        same(metric["macro_species_file_retention"],
+             sum(retained_file[s] / all_file[s] for s in species) / len(species), run_id)
+        same(metric["macro_species_window_retention"],
+             sum(retained_window[s] / all_window[s] for s in species) / len(species), run_id)
+        saved = species_by_run[run_id]
+        if set(saved) != species:
+            raise AssertionError(f"Per-species denominator differs: {run_id}")
+        for s in species:
+            row = saved[s]
+            if (int(row["candidate_files"]) != all_file[s] or
+                    int(row["selected_files"]) != retained_file[s] or
+                    int(row["candidate_windows"]) != all_window[s] or
+                    int(row["selected_windows"]) != retained_window[s]):
+                raise AssertionError(f"Per-species endpoint differs: {run_id}/{s}")
+    output = {"status": "passed", "policy_runs": len(metrics),
+              "selection_rows": len(selections), "per_species_rows": len(per_species),
+              "audio_hashes_verified": len(manifest), "hybrid_scalar_replays": 4 * len(CAPS),
+              "metrics_sha256": sha(RESULT / "metrics.csv"),
+              "selections_sha256": sha(RESULT / "selections.csv"),
+              "verifier_sha256": sha(Path(__file__))}
+    (RESULT / "verification.json").write_text(json.dumps(output, indent=2) + "\n")
+    print(json.dumps(output, indent=2))
+
+
+if __name__ == "__main__":
+    main()
