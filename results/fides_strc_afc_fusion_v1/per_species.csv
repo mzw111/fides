@@ -1,0 +1,1414 @@
+run_id,cohort,pool,budget_percent,scientific_or_source_code,candidate_files_with_species,selected_files_with_species,represented
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,amepip,46,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,amerob,7,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,brebla,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,casfin,5,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,clanut,26,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,daejun,27,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,dusfly,2,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,foxspa,8,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,gcrfin,67,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,herthr,11,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,mallar3,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,moublu,6,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,mouchi,9,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,norfli,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,orcwar,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,rocwre,51,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,sposan,5,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,warvir,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,whcspa,78,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,yelwar,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,HSN,ALL,0,yerwar,8,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,amepip,46,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,amerob,7,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,brebla,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,casfin,5,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,clanut,26,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,daejun,27,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,dusfly,2,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,foxspa,8,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,gcrfin,67,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,herthr,11,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,mallar3,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,moublu,6,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,mouchi,9,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,norfli,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,orcwar,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,rocwre,51,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,sposan,5,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,warvir,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,whcspa,78,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,yelwar,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,HSN,ALL,1,yerwar,8,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,amepip,46,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,amerob,7,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,brebla,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,casfin,5,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,clanut,26,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,daejun,27,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,dusfly,2,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,foxspa,8,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,gcrfin,67,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,herthr,11,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,mallar3,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,moublu,6,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,mouchi,9,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,norfli,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,orcwar,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,rocwre,51,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,sposan,5,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,warvir,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,whcspa,78,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,yelwar,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,HSN,ALL,2,yerwar,8,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,amepip,46,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,amerob,7,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,brebla,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,casfin,5,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,clanut,26,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,daejun,27,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,dusfly,2,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,foxspa,8,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,gcrfin,67,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,herthr,11,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,mallar3,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,moublu,6,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,mouchi,9,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,norfli,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,orcwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,rocwre,51,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,sposan,5,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,warvir,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,whcspa,78,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,yelwar,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,HSN,ALL,5,yerwar,8,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,amepip,46,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,amerob,7,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,brebla,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,casfin,5,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,clanut,26,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,daejun,27,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,dusfly,2,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,foxspa,8,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,gcrfin,67,6,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,herthr,11,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,mallar3,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,moublu,6,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,mouchi,9,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,norfli,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,orcwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,rocwre,51,6,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,sposan,5,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,warvir,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,whcspa,78,7,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,yelwar,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,HSN,ALL,10,yerwar,8,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,amepip,46,8,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,amerob,7,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,brebla,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,casfin,5,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,clanut,26,12,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,daejun,27,8,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,dusfly,2,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,foxspa,8,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,gcrfin,67,15,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,herthr,11,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,mallar3,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,moublu,6,4,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,mouchi,9,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,norfli,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,orcwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,rocwre,51,13,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,sposan,5,3,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,warvir,1,0,0
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,whcspa,78,19,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,yelwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,HSN,ALL,25,yerwar,8,4,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,amepip,46,22,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,amerob,7,6,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,brebla,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,casfin,5,4,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,clanut,26,18,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,daejun,27,15,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,dusfly,2,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,foxspa,8,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,gcrfin,67,34,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,herthr,11,7,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,mallar3,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,moublu,6,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,mouchi,9,4,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,norfli,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,orcwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,rocwre,51,31,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,sposan,5,4,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,warvir,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,whcspa,78,42,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,yelwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,HSN,ALL,50,yerwar,8,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,amepip,46,37,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,amerob,7,7,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,brebla,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,casfin,5,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,clanut,26,23,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,daejun,27,24,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,dusfly,2,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,foxspa,8,7,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,gcrfin,67,48,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,herthr,11,9,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,mallar3,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,moublu,6,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,mouchi,9,8,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,norfli,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,orcwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,rocwre,51,42,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,sposan,5,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,warvir,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,whcspa,78,61,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,yelwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,HSN,ALL,75,yerwar,8,7,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,amepip,46,46,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,amerob,7,7,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,brebla,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,casfin,5,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,clanut,26,26,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,daejun,27,27,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,dusfly,2,2,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,foxspa,8,8,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,gcrfin,67,67,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,herthr,11,11,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,mallar3,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,moublu,6,6,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,mouchi,9,9,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,norfli,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,orcwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,rocwre,51,51,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,sposan,5,5,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,warvir,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,whcspa,78,78,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,yelwar,1,1,1
+HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,HSN,ALL,100,yerwar,8,8,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Alauda arvensis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Anthus trivialis,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Astur atricapillus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Carduelis carduelis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Certhia brachydactyla,12,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Certhia familiaris,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Chloris chloris,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Cinclus cinclus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Coccothraustes coccothraustes,9,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Coloeus monedula,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Columba oenas,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Columba palumbus,18,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Corvus corax,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Corvus corone,4,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Cuculus canorus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Curruca communis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Cyanistes caeruleus,40,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Dendrocopos major,26,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Dendrocoptes medius,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Dryocopus martius,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Emberiza citrinella,6,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Erithacus rubecula,98,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Ficedula hypoleuca,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Fringilla coelebs,81,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Fringilla montifringilla,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Gallus gallus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Garrulus glandarius,8,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Lophophanes cristatus,8,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Loxia curvirostra,10,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Muscicapa striata,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Parus major,47,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Periparus ater,26,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Phylloscopus collybita,57,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Phylloscopus sibillatrix,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Phylloscopus trochilus,12,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Picus canus,3,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Picus viridis,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Poecile montanus,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Poecile palustris,26,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Prunella modularis,19,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Pyrrhula pyrrhula,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Regulus ignicapilla,33,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Regulus regulus,25,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Scolopax rusticola,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Sitta europaea,24,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Spinus spinus,6,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Streptopelia turtur,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Strix aluco,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Sturnus vulgaris,6,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Sylvia atricapilla,69,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Sylvia borin,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Troglodytes troglodytes,49,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Turdus iliacus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Turdus merula,106,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Turdus philomelos,96,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Turdus pilaris,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Turdus viscivorus,22,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,CEB,ALL,0,Vanellus vanellus,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Alauda arvensis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Anthus trivialis,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Astur atricapillus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Carduelis carduelis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Certhia brachydactyla,12,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Certhia familiaris,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Chloris chloris,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Cinclus cinclus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Coccothraustes coccothraustes,9,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Coloeus monedula,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Columba oenas,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Columba palumbus,18,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Corvus corax,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Corvus corone,4,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Cuculus canorus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Curruca communis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Cyanistes caeruleus,40,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Dendrocopos major,26,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Dendrocoptes medius,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Dryocopus martius,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Emberiza citrinella,6,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Erithacus rubecula,98,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Ficedula hypoleuca,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Fringilla coelebs,81,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Fringilla montifringilla,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Gallus gallus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Garrulus glandarius,8,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Lophophanes cristatus,8,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Loxia curvirostra,10,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Muscicapa striata,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Parus major,47,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Periparus ater,26,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Phylloscopus collybita,57,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Phylloscopus sibillatrix,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Phylloscopus trochilus,12,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Picus canus,3,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Picus viridis,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Poecile montanus,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Poecile palustris,26,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Prunella modularis,19,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Pyrrhula pyrrhula,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Regulus ignicapilla,33,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Regulus regulus,25,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Scolopax rusticola,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Sitta europaea,24,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Spinus spinus,6,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Streptopelia turtur,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Strix aluco,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Sturnus vulgaris,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Sylvia atricapilla,69,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Sylvia borin,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Troglodytes troglodytes,49,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Turdus iliacus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Turdus merula,106,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Turdus philomelos,96,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Turdus pilaris,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Turdus viscivorus,22,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,CEB,ALL,1,Vanellus vanellus,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Alauda arvensis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Anthus trivialis,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Astur atricapillus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Carduelis carduelis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Certhia brachydactyla,12,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Certhia familiaris,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Chloris chloris,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Cinclus cinclus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Coccothraustes coccothraustes,9,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Coloeus monedula,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Columba oenas,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Columba palumbus,18,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Corvus corax,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Corvus corone,4,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Cuculus canorus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Curruca communis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Cyanistes caeruleus,40,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Dendrocopos major,26,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Dendrocoptes medius,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Dryocopus martius,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Emberiza citrinella,6,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Erithacus rubecula,98,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Ficedula hypoleuca,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Fringilla coelebs,81,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Fringilla montifringilla,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Gallus gallus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Garrulus glandarius,8,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Lophophanes cristatus,8,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Loxia curvirostra,10,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Muscicapa striata,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Parus major,47,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Periparus ater,26,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Phylloscopus collybita,57,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Phylloscopus sibillatrix,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Phylloscopus trochilus,12,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Picus canus,3,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Picus viridis,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Poecile montanus,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Poecile palustris,26,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Prunella modularis,19,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Pyrrhula pyrrhula,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Regulus ignicapilla,33,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Regulus regulus,25,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Scolopax rusticola,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Sitta europaea,24,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Spinus spinus,6,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Streptopelia turtur,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Strix aluco,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Sturnus vulgaris,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Sylvia atricapilla,69,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Sylvia borin,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Troglodytes troglodytes,49,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Turdus iliacus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Turdus merula,106,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Turdus philomelos,96,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Turdus pilaris,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Turdus viscivorus,22,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,CEB,ALL,2,Vanellus vanellus,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Alauda arvensis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Anthus trivialis,5,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Astur atricapillus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Carduelis carduelis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Certhia brachydactyla,12,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Certhia familiaris,5,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Chloris chloris,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Cinclus cinclus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Coccothraustes coccothraustes,9,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Coloeus monedula,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Columba oenas,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Columba palumbus,18,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Corvus corax,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Corvus corone,4,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Cuculus canorus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Curruca communis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Cyanistes caeruleus,40,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Dendrocopos major,26,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Dendrocoptes medius,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Dryocopus martius,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Emberiza citrinella,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Erithacus rubecula,98,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Ficedula hypoleuca,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Fringilla coelebs,81,6,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Fringilla montifringilla,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Gallus gallus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Garrulus glandarius,8,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Lophophanes cristatus,8,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Loxia curvirostra,10,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Muscicapa striata,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Parus major,47,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Periparus ater,26,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Phylloscopus collybita,57,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Phylloscopus sibillatrix,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Phylloscopus trochilus,12,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Picus canus,3,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Picus viridis,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Poecile montanus,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Poecile palustris,26,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Prunella modularis,19,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Pyrrhula pyrrhula,7,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Regulus ignicapilla,33,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Regulus regulus,25,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Scolopax rusticola,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Sitta europaea,24,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Spinus spinus,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Streptopelia turtur,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Strix aluco,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Sturnus vulgaris,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Sylvia atricapilla,69,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Sylvia borin,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Troglodytes troglodytes,49,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Turdus iliacus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Turdus merula,106,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Turdus philomelos,96,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Turdus pilaris,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Turdus viscivorus,22,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,CEB,ALL,5,Vanellus vanellus,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Alauda arvensis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Anthus trivialis,5,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Astur atricapillus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Carduelis carduelis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Certhia brachydactyla,12,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Certhia familiaris,5,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Chloris chloris,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Cinclus cinclus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Coccothraustes coccothraustes,9,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Coloeus monedula,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Columba oenas,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Columba palumbus,18,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Corvus corax,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Corvus corone,4,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Cuculus canorus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Curruca communis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Cyanistes caeruleus,40,8,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Dendrocopos major,26,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Dendrocoptes medius,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Dryocopus martius,7,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Emberiza citrinella,6,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Erithacus rubecula,98,10,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Ficedula hypoleuca,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Fringilla coelebs,81,10,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Fringilla montifringilla,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Gallus gallus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Garrulus glandarius,8,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Lophophanes cristatus,8,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Loxia curvirostra,10,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Muscicapa striata,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Parus major,47,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Periparus ater,26,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Phylloscopus collybita,57,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Phylloscopus sibillatrix,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Phylloscopus trochilus,12,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Picus canus,3,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Picus viridis,7,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Poecile montanus,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Poecile palustris,26,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Prunella modularis,19,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Pyrrhula pyrrhula,7,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Regulus ignicapilla,33,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Regulus regulus,25,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Scolopax rusticola,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Sitta europaea,24,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Spinus spinus,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Streptopelia turtur,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Strix aluco,5,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Sturnus vulgaris,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Sylvia atricapilla,69,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Sylvia borin,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Troglodytes troglodytes,49,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Turdus iliacus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Turdus merula,106,12,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Turdus philomelos,96,11,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Turdus pilaris,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Turdus viscivorus,22,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,CEB,ALL,10,Vanellus vanellus,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Alauda arvensis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Anthus trivialis,5,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Astur atricapillus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Carduelis carduelis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Certhia brachydactyla,12,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Certhia familiaris,5,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Chloris chloris,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Cinclus cinclus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Coccothraustes coccothraustes,9,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Coloeus monedula,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Columba oenas,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Columba palumbus,18,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Corvus corax,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Corvus corone,4,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Cuculus canorus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Curruca communis,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Cyanistes caeruleus,40,15,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Dendrocopos major,26,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Dendrocoptes medius,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Dryocopus martius,7,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Emberiza citrinella,6,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Erithacus rubecula,98,25,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Ficedula hypoleuca,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Fringilla coelebs,81,19,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Fringilla montifringilla,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Gallus gallus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Garrulus glandarius,8,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Lophophanes cristatus,8,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Loxia curvirostra,10,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Muscicapa striata,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Parus major,47,13,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Periparus ater,26,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Phylloscopus collybita,57,13,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Phylloscopus sibillatrix,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Phylloscopus trochilus,12,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Picus canus,3,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Picus viridis,7,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Poecile montanus,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Poecile palustris,26,10,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Prunella modularis,19,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Pyrrhula pyrrhula,7,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Regulus ignicapilla,33,8,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Regulus regulus,25,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Scolopax rusticola,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Sitta europaea,24,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Spinus spinus,6,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Streptopelia turtur,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Strix aluco,5,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Sturnus vulgaris,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Sylvia atricapilla,69,15,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Sylvia borin,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Troglodytes troglodytes,49,10,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Turdus iliacus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Turdus merula,106,26,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Turdus philomelos,96,22,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Turdus pilaris,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Turdus viscivorus,22,9,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,CEB,ALL,25,Vanellus vanellus,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Alauda arvensis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Anthus trivialis,5,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Astur atricapillus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Carduelis carduelis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Certhia brachydactyla,12,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Certhia familiaris,5,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Chloris chloris,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Cinclus cinclus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Coccothraustes coccothraustes,9,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Coloeus monedula,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Columba oenas,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Columba palumbus,18,9,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Corvus corax,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Corvus corone,4,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Cuculus canorus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Curruca communis,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Cyanistes caeruleus,40,21,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Dendrocopos major,26,10,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Dendrocoptes medius,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Dryocopus martius,7,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Emberiza citrinella,6,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Erithacus rubecula,98,45,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Ficedula hypoleuca,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Fringilla coelebs,81,38,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Fringilla montifringilla,5,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Gallus gallus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Garrulus glandarius,8,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Lophophanes cristatus,8,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Loxia curvirostra,10,6,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Muscicapa striata,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Parus major,47,27,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Periparus ater,26,16,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Phylloscopus collybita,57,25,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Phylloscopus sibillatrix,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Phylloscopus trochilus,12,6,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Picus canus,3,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Picus viridis,7,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Poecile montanus,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Poecile palustris,26,14,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Prunella modularis,19,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Pyrrhula pyrrhula,7,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Regulus ignicapilla,33,16,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Regulus regulus,25,11,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Scolopax rusticola,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Sitta europaea,24,8,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Spinus spinus,6,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Streptopelia turtur,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Strix aluco,5,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Sturnus vulgaris,6,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Sylvia atricapilla,69,33,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Sylvia borin,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Troglodytes troglodytes,49,23,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Turdus iliacus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Turdus merula,106,51,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Turdus philomelos,96,46,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Turdus pilaris,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Turdus viscivorus,22,14,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,CEB,ALL,50,Vanellus vanellus,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Alauda arvensis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Anthus trivialis,5,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Astur atricapillus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Carduelis carduelis,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Certhia brachydactyla,12,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Certhia familiaris,5,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Chloris chloris,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Cinclus cinclus,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Coccothraustes coccothraustes,9,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Coloeus monedula,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Columba oenas,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Columba palumbus,18,13,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Corvus corax,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Corvus corone,4,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Cuculus canorus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Curruca communis,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Cyanistes caeruleus,40,30,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Dendrocopos major,26,20,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Dendrocoptes medius,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Dryocopus martius,7,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Emberiza citrinella,6,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Erithacus rubecula,98,70,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Ficedula hypoleuca,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Fringilla coelebs,81,58,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Fringilla montifringilla,5,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Gallus gallus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Garrulus glandarius,8,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Lophophanes cristatus,8,6,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Loxia curvirostra,10,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Muscicapa striata,2,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Parus major,47,37,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Periparus ater,26,21,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Phylloscopus collybita,57,37,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Phylloscopus sibillatrix,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Phylloscopus trochilus,12,10,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Picus canus,3,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Picus viridis,7,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Poecile montanus,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Poecile palustris,26,20,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Prunella modularis,19,12,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Pyrrhula pyrrhula,7,6,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Regulus ignicapilla,33,23,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Regulus regulus,25,19,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Scolopax rusticola,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Sitta europaea,24,16,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Spinus spinus,6,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Streptopelia turtur,1,0,0
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Strix aluco,5,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Sturnus vulgaris,6,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Sylvia atricapilla,69,45,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Sylvia borin,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Troglodytes troglodytes,49,35,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Turdus iliacus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Turdus merula,106,76,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Turdus philomelos,96,71,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Turdus pilaris,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Turdus viscivorus,22,18,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,CEB,ALL,75,Vanellus vanellus,2,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Alauda arvensis,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Anthus trivialis,5,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Astur atricapillus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Carduelis carduelis,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Certhia brachydactyla,12,12,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Certhia familiaris,5,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Chloris chloris,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Cinclus cinclus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Coccothraustes coccothraustes,9,9,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Coloeus monedula,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Columba oenas,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Columba palumbus,18,18,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Corvus corax,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Corvus corone,4,4,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Cuculus canorus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Curruca communis,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Cyanistes caeruleus,40,40,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Dendrocopos major,26,26,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Dendrocoptes medius,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Dryocopus martius,7,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Emberiza citrinella,6,6,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Erithacus rubecula,98,98,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Ficedula hypoleuca,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Fringilla coelebs,81,81,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Fringilla montifringilla,5,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Gallus gallus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Garrulus glandarius,8,8,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Lophophanes cristatus,8,8,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Loxia curvirostra,10,10,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Muscicapa striata,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Parus major,47,47,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Periparus ater,26,26,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Phylloscopus collybita,57,57,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Phylloscopus sibillatrix,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Phylloscopus trochilus,12,12,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Picus canus,3,3,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Picus viridis,7,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Poecile montanus,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Poecile palustris,26,26,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Prunella modularis,19,19,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Pyrrhula pyrrhula,7,7,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Regulus ignicapilla,33,33,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Regulus regulus,25,25,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Scolopax rusticola,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Sitta europaea,24,24,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Spinus spinus,6,6,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Streptopelia turtur,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Strix aluco,5,5,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Sturnus vulgaris,6,6,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Sylvia atricapilla,69,69,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Sylvia borin,2,2,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Troglodytes troglodytes,49,49,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Turdus iliacus,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Turdus merula,106,106,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Turdus philomelos,96,96,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Turdus pilaris,1,1,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Turdus viscivorus,22,22,1
+CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,CEB,ALL,100,Vanellus vanellus,2,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Accipiter haplochrous,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Acridotheres tristis,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Chalcophaps longirostris,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Chrysococcyx lucidus,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Clytorhynchus pachycephaloides,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Columba vitiensis,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Coracina caledonica,13,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Corvus moneduloides,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Cyanoramphus saisseti,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Drepanoptila holosericea,19,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Ducula goliath,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Eopsaltria flaviventris,14,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Erythrura psittacea,4,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Eunymphicus cornutus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Gerygone flavolateralis,23,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Gliciphila undulata,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Haliastur sphenurus,4,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Lalage leucopyga,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Lichmera incana,8,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Meleagris gallopavo,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Myiagra caledonica,12,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Myzomela caledonica,7,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Pachycephala caledonica,15,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Pachycephala rufiventris,28,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Pavo cristatus,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Philemon diemenensis,11,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Rhipidura albiscapa,31,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Rhipidura verreauxi,6,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Rhynochetos jubatus,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Todiramphus sanctus,10,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Trichoglossus moluccanus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Zosterops lateralis,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,ALL60,0,Zosterops xanthochroa,21,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Accipiter haplochrous,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Acridotheres tristis,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Chalcophaps longirostris,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Chrysococcyx lucidus,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Clytorhynchus pachycephaloides,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Columba vitiensis,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Coracina caledonica,13,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Corvus moneduloides,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Cyanoramphus saisseti,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Drepanoptila holosericea,19,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Ducula goliath,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Eopsaltria flaviventris,14,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Erythrura psittacea,4,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Eunymphicus cornutus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Gerygone flavolateralis,23,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Gliciphila undulata,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Haliastur sphenurus,4,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Lalage leucopyga,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Lichmera incana,8,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Meleagris gallopavo,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Myiagra caledonica,12,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Myzomela caledonica,7,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Pachycephala caledonica,15,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Pachycephala rufiventris,28,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Pavo cristatus,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Philemon diemenensis,11,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Rhipidura albiscapa,31,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Rhipidura verreauxi,6,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Rhynochetos jubatus,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Todiramphus sanctus,10,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Trichoglossus moluccanus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Zosterops lateralis,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,ALL60,1,Zosterops xanthochroa,21,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Accipiter haplochrous,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Acridotheres tristis,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Chalcophaps longirostris,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Chrysococcyx lucidus,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Clytorhynchus pachycephaloides,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Columba vitiensis,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Coracina caledonica,13,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Corvus moneduloides,5,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Cyanoramphus saisseti,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Drepanoptila holosericea,19,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Ducula goliath,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Eopsaltria flaviventris,14,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Erythrura psittacea,4,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Eunymphicus cornutus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Gerygone flavolateralis,23,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Gliciphila undulata,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Haliastur sphenurus,4,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Lalage leucopyga,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Lichmera incana,8,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Meleagris gallopavo,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Myiagra caledonica,12,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Myzomela caledonica,7,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Pachycephala caledonica,15,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Pachycephala rufiventris,28,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Pavo cristatus,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Philemon diemenensis,11,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Rhipidura albiscapa,31,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Rhipidura verreauxi,6,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Rhynochetos jubatus,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Todiramphus sanctus,10,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Trichoglossus moluccanus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Zosterops lateralis,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,ALL60,2,Zosterops xanthochroa,21,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Accipiter haplochrous,2,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Acridotheres tristis,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Chalcophaps longirostris,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Chrysococcyx lucidus,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Clytorhynchus pachycephaloides,3,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Columba vitiensis,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Coracina caledonica,13,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Corvus moneduloides,5,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Cyanoramphus saisseti,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Drepanoptila holosericea,19,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Ducula goliath,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Eopsaltria flaviventris,14,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Erythrura psittacea,4,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Eunymphicus cornutus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Gerygone flavolateralis,23,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Gliciphila undulata,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Haliastur sphenurus,4,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Lalage leucopyga,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Lichmera incana,8,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Meleagris gallopavo,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Myiagra caledonica,12,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Myzomela caledonica,7,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Pachycephala caledonica,15,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Pachycephala rufiventris,28,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Pavo cristatus,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Philemon diemenensis,11,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Rhipidura albiscapa,31,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Rhipidura verreauxi,6,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Rhynochetos jubatus,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Todiramphus sanctus,10,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Trichoglossus moluccanus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Zosterops lateralis,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,ALL60,5,Zosterops xanthochroa,21,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Accipiter haplochrous,2,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Acridotheres tristis,5,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Chalcophaps longirostris,3,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Chrysococcyx lucidus,9,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Clytorhynchus pachycephaloides,3,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Columba vitiensis,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Coracina caledonica,13,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Corvus moneduloides,5,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Cyanoramphus saisseti,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Drepanoptila holosericea,19,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Ducula goliath,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Eopsaltria flaviventris,14,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Erythrura psittacea,4,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Eunymphicus cornutus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Gerygone flavolateralis,23,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Gliciphila undulata,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Haliastur sphenurus,4,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Lalage leucopyga,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Lichmera incana,8,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Meleagris gallopavo,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Myiagra caledonica,12,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Myzomela caledonica,7,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Pachycephala caledonica,15,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Pachycephala rufiventris,28,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Pavo cristatus,5,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Philemon diemenensis,11,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Rhipidura albiscapa,31,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Rhipidura verreauxi,6,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Rhynochetos jubatus,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Todiramphus sanctus,10,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Trichoglossus moluccanus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Zosterops lateralis,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,ALL60,10,Zosterops xanthochroa,21,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Accipiter haplochrous,2,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Acridotheres tristis,5,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Chalcophaps longirostris,3,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Chrysococcyx lucidus,9,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Clytorhynchus pachycephaloides,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Columba vitiensis,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Coracina caledonica,13,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Corvus moneduloides,5,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Cyanoramphus saisseti,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Drepanoptila holosericea,19,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Ducula goliath,9,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Eopsaltria flaviventris,14,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Erythrura psittacea,4,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Eunymphicus cornutus,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Gerygone flavolateralis,23,6,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Gliciphila undulata,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Haliastur sphenurus,4,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Lalage leucopyga,1,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Lichmera incana,8,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Meleagris gallopavo,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Myiagra caledonica,12,6,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Myzomela caledonica,7,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Pachycephala caledonica,15,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Pachycephala rufiventris,28,9,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Pavo cristatus,5,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Philemon diemenensis,11,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Rhipidura albiscapa,31,7,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Rhipidura verreauxi,6,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Rhynochetos jubatus,2,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Todiramphus sanctus,10,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Trichoglossus moluccanus,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Zosterops lateralis,3,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,ALL60,25,Zosterops xanthochroa,21,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Accipiter haplochrous,2,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Acridotheres tristis,5,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Chalcophaps longirostris,3,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Chrysococcyx lucidus,9,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Clytorhynchus pachycephaloides,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Columba vitiensis,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Coracina caledonica,13,8,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Corvus moneduloides,5,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Cyanoramphus saisseti,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Drepanoptila holosericea,19,10,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Ducula goliath,9,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Eopsaltria flaviventris,14,7,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Erythrura psittacea,4,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Eunymphicus cornutus,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Gerygone flavolateralis,23,11,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Gliciphila undulata,3,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Haliastur sphenurus,4,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Lalage leucopyga,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Lichmera incana,8,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Meleagris gallopavo,2,0,0
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Myiagra caledonica,12,7,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Myzomela caledonica,7,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Pachycephala caledonica,15,6,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Pachycephala rufiventris,28,15,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Pavo cristatus,5,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Philemon diemenensis,11,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Rhipidura albiscapa,31,14,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Rhipidura verreauxi,6,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Rhynochetos jubatus,2,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Todiramphus sanctus,10,6,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Trichoglossus moluccanus,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Zosterops lateralis,3,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,ALL60,50,Zosterops xanthochroa,21,8,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Accipiter haplochrous,2,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Acridotheres tristis,5,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Chalcophaps longirostris,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Chrysococcyx lucidus,9,7,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Clytorhynchus pachycephaloides,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Columba vitiensis,2,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Coracina caledonica,13,11,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Corvus moneduloides,5,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Cyanoramphus saisseti,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Drepanoptila holosericea,19,15,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Ducula goliath,9,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Eopsaltria flaviventris,14,11,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Erythrura psittacea,4,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Eunymphicus cornutus,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Gerygone flavolateralis,23,17,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Gliciphila undulata,3,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Haliastur sphenurus,4,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Lalage leucopyga,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Lichmera incana,8,6,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Meleagris gallopavo,2,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Myiagra caledonica,12,9,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Myzomela caledonica,7,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Pachycephala caledonica,15,10,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Pachycephala rufiventris,28,23,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Pavo cristatus,5,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Philemon diemenensis,11,8,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Rhipidura albiscapa,31,24,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Rhipidura verreauxi,6,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Rhynochetos jubatus,2,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Todiramphus sanctus,10,9,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Trichoglossus moluccanus,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Zosterops lateralis,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,ALL60,75,Zosterops xanthochroa,21,17,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Accipiter haplochrous,2,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Acridotheres tristis,5,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Chalcophaps longirostris,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Chrysococcyx lucidus,9,9,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Clytorhynchus pachycephaloides,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Columba vitiensis,2,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Coracina caledonica,13,13,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Corvus moneduloides,5,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Cyanoramphus saisseti,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Drepanoptila holosericea,19,19,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Ducula goliath,9,9,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Eopsaltria flaviventris,14,14,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Erythrura psittacea,4,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Eunymphicus cornutus,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Gerygone flavolateralis,23,23,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Gliciphila undulata,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Haliastur sphenurus,4,4,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Lalage leucopyga,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Lichmera incana,8,8,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Meleagris gallopavo,2,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Myiagra caledonica,12,12,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Myzomela caledonica,7,7,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Pachycephala caledonica,15,15,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Pachycephala rufiventris,28,28,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Pavo cristatus,5,5,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Philemon diemenensis,11,11,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Rhipidura albiscapa,31,31,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Rhipidura verreauxi,6,6,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Rhynochetos jubatus,2,2,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Todiramphus sanctus,10,10,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Trichoglossus moluccanus,1,1,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Zosterops lateralis,3,3,1
+WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,ALL60,100,Zosterops xanthochroa,21,21,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Acridotheres tristis,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Chalcophaps longirostris,3,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Chrysococcyx lucidus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Columba vitiensis,1,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Coracina caledonica,8,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Corvus moneduloides,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Erythrura psittacea,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Gerygone flavolateralis,17,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Gliciphila undulata,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Haliastur sphenurus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Lichmera incana,8,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Meleagris gallopavo,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Myiagra caledonica,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Pachycephala rufiventris,25,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Pavo cristatus,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Rhipidura albiscapa,25,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Todiramphus sanctus,9,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Zosterops lateralis,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,DEVA30,0,Zosterops xanthochroa,15,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Acridotheres tristis,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Chalcophaps longirostris,3,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Chrysococcyx lucidus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Columba vitiensis,1,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Coracina caledonica,8,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Corvus moneduloides,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Erythrura psittacea,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Gerygone flavolateralis,17,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Gliciphila undulata,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Haliastur sphenurus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Lichmera incana,8,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Meleagris gallopavo,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Myiagra caledonica,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Pachycephala rufiventris,25,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Pavo cristatus,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Rhipidura albiscapa,25,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Todiramphus sanctus,9,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Zosterops lateralis,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,DEVA30,1,Zosterops xanthochroa,15,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Acridotheres tristis,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Chalcophaps longirostris,3,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Chrysococcyx lucidus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Columba vitiensis,1,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Coracina caledonica,8,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Corvus moneduloides,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Erythrura psittacea,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Gerygone flavolateralis,17,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Gliciphila undulata,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Haliastur sphenurus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Lichmera incana,8,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Meleagris gallopavo,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Myiagra caledonica,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Pachycephala rufiventris,25,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Pavo cristatus,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Rhipidura albiscapa,25,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Todiramphus sanctus,9,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Zosterops lateralis,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,DEVA30,2,Zosterops xanthochroa,15,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Acridotheres tristis,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Chalcophaps longirostris,3,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Chrysococcyx lucidus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Columba vitiensis,1,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Coracina caledonica,8,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Corvus moneduloides,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Erythrura psittacea,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Gerygone flavolateralis,17,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Gliciphila undulata,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Haliastur sphenurus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Lichmera incana,8,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Meleagris gallopavo,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Myiagra caledonica,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Pachycephala rufiventris,25,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Pavo cristatus,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Rhipidura albiscapa,25,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Todiramphus sanctus,9,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Zosterops lateralis,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,DEVA30,5,Zosterops xanthochroa,15,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Acridotheres tristis,5,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Chalcophaps longirostris,3,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Chrysococcyx lucidus,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Columba vitiensis,1,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Coracina caledonica,8,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Corvus moneduloides,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Erythrura psittacea,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Gerygone flavolateralis,17,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Gliciphila undulata,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Haliastur sphenurus,4,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Lichmera incana,8,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Meleagris gallopavo,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Myiagra caledonica,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Pachycephala rufiventris,25,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Pavo cristatus,5,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Rhipidura albiscapa,25,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Todiramphus sanctus,9,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Zosterops lateralis,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,DEVA30,10,Zosterops xanthochroa,15,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Acridotheres tristis,5,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Chalcophaps longirostris,3,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Chrysococcyx lucidus,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Columba vitiensis,1,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Coracina caledonica,8,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Corvus moneduloides,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Erythrura psittacea,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Gerygone flavolateralis,17,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Gliciphila undulata,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Haliastur sphenurus,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Lichmera incana,8,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Meleagris gallopavo,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Myiagra caledonica,4,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Pachycephala rufiventris,25,6,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Pavo cristatus,5,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Rhipidura albiscapa,25,5,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Todiramphus sanctus,9,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Zosterops lateralis,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,DEVA30,25,Zosterops xanthochroa,15,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Acridotheres tristis,5,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Chalcophaps longirostris,3,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Chrysococcyx lucidus,4,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Columba vitiensis,1,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Coracina caledonica,8,5,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Corvus moneduloides,4,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Erythrura psittacea,4,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Gerygone flavolateralis,17,9,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Gliciphila undulata,2,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Haliastur sphenurus,4,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Lichmera incana,8,5,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Meleagris gallopavo,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Myiagra caledonica,4,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Pachycephala rufiventris,25,13,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Pavo cristatus,5,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Rhipidura albiscapa,25,11,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Todiramphus sanctus,9,5,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Zosterops lateralis,2,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,DEVA30,50,Zosterops xanthochroa,15,8,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Acridotheres tristis,5,5,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Chalcophaps longirostris,3,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Chrysococcyx lucidus,4,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Columba vitiensis,1,0,0
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Coracina caledonica,8,8,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Corvus moneduloides,4,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Erythrura psittacea,4,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Gerygone flavolateralis,17,11,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Gliciphila undulata,2,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Haliastur sphenurus,4,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Lichmera incana,8,6,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Meleagris gallopavo,2,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Myiagra caledonica,4,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Pachycephala rufiventris,25,20,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Pavo cristatus,5,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Rhipidura albiscapa,25,17,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Todiramphus sanctus,9,7,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Zosterops lateralis,2,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,DEVA30,75,Zosterops xanthochroa,15,10,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Acridotheres tristis,5,5,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Chalcophaps longirostris,3,3,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Chrysococcyx lucidus,4,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Columba vitiensis,1,1,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Coracina caledonica,8,8,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Corvus moneduloides,4,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Erythrura psittacea,4,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Gerygone flavolateralis,17,17,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Gliciphila undulata,2,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Haliastur sphenurus,4,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Lichmera incana,8,8,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Meleagris gallopavo,2,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Myiagra caledonica,4,4,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Pachycephala rufiventris,25,25,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Pavo cristatus,5,5,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Rhipidura albiscapa,25,25,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Todiramphus sanctus,9,9,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Zosterops lateralis,2,2,1
+WABAD2024_DEVA30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,DEVA30,100,Zosterops xanthochroa,15,15,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Accipiter haplochrous,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Chrysococcyx lucidus,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Clytorhynchus pachycephaloides,3,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Columba vitiensis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Coracina caledonica,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Corvus moneduloides,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Cyanoramphus saisseti,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Drepanoptila holosericea,19,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Ducula goliath,9,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Eopsaltria flaviventris,14,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Eunymphicus cornutus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Gerygone flavolateralis,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Gliciphila undulata,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Lalage leucopyga,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Myiagra caledonica,8,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Myzomela caledonica,7,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Pachycephala caledonica,15,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Pachycephala rufiventris,3,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Philemon diemenensis,11,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Rhipidura albiscapa,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Rhipidura verreauxi,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Rhynochetos jubatus,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Todiramphus sanctus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Trichoglossus moluccanus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Zosterops lateralis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b000,WABAD2024,PGF30,0,Zosterops xanthochroa,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Accipiter haplochrous,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Chrysococcyx lucidus,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Clytorhynchus pachycephaloides,3,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Columba vitiensis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Coracina caledonica,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Corvus moneduloides,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Cyanoramphus saisseti,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Drepanoptila holosericea,19,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Ducula goliath,9,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Eopsaltria flaviventris,14,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Eunymphicus cornutus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Gerygone flavolateralis,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Gliciphila undulata,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Lalage leucopyga,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Myiagra caledonica,8,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Myzomela caledonica,7,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Pachycephala caledonica,15,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Pachycephala rufiventris,3,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Philemon diemenensis,11,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Rhipidura albiscapa,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Rhipidura verreauxi,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Rhynochetos jubatus,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Todiramphus sanctus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Trichoglossus moluccanus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Zosterops lateralis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b001,WABAD2024,PGF30,1,Zosterops xanthochroa,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Accipiter haplochrous,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Chrysococcyx lucidus,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Clytorhynchus pachycephaloides,3,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Columba vitiensis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Coracina caledonica,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Corvus moneduloides,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Cyanoramphus saisseti,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Drepanoptila holosericea,19,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Ducula goliath,9,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Eopsaltria flaviventris,14,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Eunymphicus cornutus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Gerygone flavolateralis,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Gliciphila undulata,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Lalage leucopyga,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Myiagra caledonica,8,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Myzomela caledonica,7,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Pachycephala caledonica,15,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Pachycephala rufiventris,3,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Philemon diemenensis,11,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Rhipidura albiscapa,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Rhipidura verreauxi,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Rhynochetos jubatus,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Todiramphus sanctus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Trichoglossus moluccanus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Zosterops lateralis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b002,WABAD2024,PGF30,2,Zosterops xanthochroa,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Accipiter haplochrous,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Chrysococcyx lucidus,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Clytorhynchus pachycephaloides,3,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Columba vitiensis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Coracina caledonica,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Corvus moneduloides,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Cyanoramphus saisseti,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Drepanoptila holosericea,19,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Ducula goliath,9,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Eopsaltria flaviventris,14,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Eunymphicus cornutus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Gerygone flavolateralis,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Gliciphila undulata,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Lalage leucopyga,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Myiagra caledonica,8,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Myzomela caledonica,7,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Pachycephala caledonica,15,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Pachycephala rufiventris,3,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Philemon diemenensis,11,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Rhipidura albiscapa,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Rhipidura verreauxi,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Rhynochetos jubatus,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Todiramphus sanctus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Trichoglossus moluccanus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Zosterops lateralis,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b005,WABAD2024,PGF30,5,Zosterops xanthochroa,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Accipiter haplochrous,2,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Chrysococcyx lucidus,5,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Clytorhynchus pachycephaloides,3,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Columba vitiensis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Coracina caledonica,5,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Corvus moneduloides,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Cyanoramphus saisseti,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Drepanoptila holosericea,19,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Ducula goliath,9,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Eopsaltria flaviventris,14,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Eunymphicus cornutus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Gerygone flavolateralis,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Gliciphila undulata,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Lalage leucopyga,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Myiagra caledonica,8,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Myzomela caledonica,7,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Pachycephala caledonica,15,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Pachycephala rufiventris,3,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Philemon diemenensis,11,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Rhipidura albiscapa,6,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Rhipidura verreauxi,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Rhynochetos jubatus,2,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Todiramphus sanctus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Trichoglossus moluccanus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Zosterops lateralis,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b010,WABAD2024,PGF30,10,Zosterops xanthochroa,6,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Accipiter haplochrous,2,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Chrysococcyx lucidus,5,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Clytorhynchus pachycephaloides,3,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Columba vitiensis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Coracina caledonica,5,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Corvus moneduloides,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Cyanoramphus saisseti,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Drepanoptila holosericea,19,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Ducula goliath,9,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Eopsaltria flaviventris,14,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Eunymphicus cornutus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Gerygone flavolateralis,6,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Gliciphila undulata,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Lalage leucopyga,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Myiagra caledonica,8,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Myzomela caledonica,7,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Pachycephala caledonica,15,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Pachycephala rufiventris,3,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Philemon diemenensis,11,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Rhipidura albiscapa,6,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Rhipidura verreauxi,6,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Rhynochetos jubatus,2,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Todiramphus sanctus,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Trichoglossus moluccanus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Zosterops lateralis,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b025,WABAD2024,PGF30,25,Zosterops xanthochroa,6,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Accipiter haplochrous,2,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Chrysococcyx lucidus,5,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Clytorhynchus pachycephaloides,3,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Columba vitiensis,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Coracina caledonica,5,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Corvus moneduloides,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Cyanoramphus saisseti,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Drepanoptila holosericea,19,9,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Ducula goliath,9,4,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Eopsaltria flaviventris,14,7,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Eunymphicus cornutus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Gerygone flavolateralis,6,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Gliciphila undulata,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Lalage leucopyga,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Myiagra caledonica,8,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Myzomela caledonica,7,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Pachycephala caledonica,15,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Pachycephala rufiventris,3,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Philemon diemenensis,11,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Rhipidura albiscapa,6,4,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Rhipidura verreauxi,6,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Rhynochetos jubatus,2,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Todiramphus sanctus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Trichoglossus moluccanus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Zosterops lateralis,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b050,WABAD2024,PGF30,50,Zosterops xanthochroa,6,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Accipiter haplochrous,2,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Chrysococcyx lucidus,5,4,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Clytorhynchus pachycephaloides,3,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Columba vitiensis,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Coracina caledonica,5,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Corvus moneduloides,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Cyanoramphus saisseti,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Drepanoptila holosericea,19,15,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Ducula goliath,9,4,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Eopsaltria flaviventris,14,11,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Eunymphicus cornutus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Gerygone flavolateralis,6,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Gliciphila undulata,1,0,0
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Lalage leucopyga,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Myiagra caledonica,8,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Myzomela caledonica,7,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Pachycephala caledonica,15,10,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Pachycephala rufiventris,3,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Philemon diemenensis,11,8,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Rhipidura albiscapa,6,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Rhipidura verreauxi,6,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Rhynochetos jubatus,2,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Todiramphus sanctus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Trichoglossus moluccanus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Zosterops lateralis,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b075,WABAD2024,PGF30,75,Zosterops xanthochroa,6,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Accipiter haplochrous,2,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Chrysococcyx lucidus,5,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Clytorhynchus pachycephaloides,3,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Columba vitiensis,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Coracina caledonica,5,5,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Corvus moneduloides,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Cyanoramphus saisseti,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Drepanoptila holosericea,19,19,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Ducula goliath,9,9,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Eopsaltria flaviventris,14,14,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Eunymphicus cornutus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Gerygone flavolateralis,6,6,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Gliciphila undulata,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Lalage leucopyga,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Myiagra caledonica,8,8,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Myzomela caledonica,7,7,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Pachycephala caledonica,15,15,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Pachycephala rufiventris,3,3,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Philemon diemenensis,11,11,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Rhipidura albiscapa,6,6,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Rhipidura verreauxi,6,6,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Rhynochetos jubatus,2,2,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Todiramphus sanctus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Trichoglossus moluccanus,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Zosterops lateralis,1,1,1
+WABAD2024_PGF30_fides_hybrid_semantic_acoustic_50_50_per_byte_b100,WABAD2024,PGF30,100,Zosterops xanthochroa,6,6,1
