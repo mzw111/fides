@@ -1,0 +1,51 @@
+pool,source_collection,budget_percent,policy,candidate_files,candidate_bytes,budget_bytes,selected_files,selected_bytes,expert_species_retained,expert_species_total,metrics_file,run_id
+High Sierras,High Sierras,5,fides_hybrid_semantic_acoustic_50_50_per_byte,100,1419134791,70956739,5,70517265,16,21,results/fides_strc_afc_fusion_v1/metrics.csv,HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005
+High Sierras,High Sierras,5,predicted_species_coverage_per_byte,100,1419134791,70956739,5,70275187,12,21,results/hsn_external_v1/metrics.csv,predicted_species_coverage_per_byte_s000_b005
+High Sierras,High Sierras,5,acoustic_facility_per_byte,100,1419134791,70956739,5,69719832,8,21,results/hsn_external_v1/metrics.csv,acoustic_facility_per_byte_s000_b005
+High Sierras,High Sierras,5,confidence_first,100,1419134791,70956739,5,70894842,8,21,results/hsn_external_v1/metrics.csv,confidence_first_s000_b005
+High Sierras,High Sierras,5,smallest_first,100,1419134791,70956739,6,69181771,5,21,results/hsn_external_v1/metrics.csv,smallest_first_s000_b005
+High Sierras,High Sierras,10,fides_hybrid_semantic_acoustic_50_50_per_byte,100,1419134791,141913479,10,139925142,17,21,results/fides_strc_afc_fusion_v1/metrics.csv,HSN_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010
+High Sierras,High Sierras,10,predicted_species_coverage_per_byte,100,1419134791,141913479,10,140255766,16,21,results/hsn_external_v1/metrics.csv,predicted_species_coverage_per_byte_s000_b010
+High Sierras,High Sierras,10,acoustic_facility_per_byte,100,1419134791,141913479,10,141249708,12,21,results/hsn_external_v1/metrics.csv,acoustic_facility_per_byte_s000_b010
+High Sierras,High Sierras,10,confidence_first,100,1419134791,141913479,9,130932625,11,21,results/hsn_external_v1/metrics.csv,confidence_first_s000_b010
+High Sierras,High Sierras,10,smallest_first,100,1419134791,141913479,12,139060288,6,21,results/hsn_external_v1/metrics.csv,smallest_first_s000_b010
+CEB test,Central European Birds,5,fides_hybrid_semantic_acoustic_50_50_per_byte,147,493367331,24668366,7,22277165,31,58,results/fides_strc_afc_fusion_v1/metrics.csv,CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b005
+CEB test,Central European Birds,5,predicted_species_coverage_per_byte,147,493367331,24668366,7,22958763,29,58,results/ceb_external_v1/metrics.csv,predicted_species_coverage_per_byte_s000_b005
+CEB test,Central European Birds,5,acoustic_facility_per_byte,147,493367331,24668366,7,24214411,23,58,results/ceb_external_v1/metrics.csv,acoustic_facility_per_byte_s000_b005
+CEB test,Central European Birds,5,confidence_first,147,493367331,24668366,8,24325243,31,58,results/ceb_external_v1/metrics.csv,confidence_first_s000_b005
+CEB test,Central European Birds,5,smallest_first,147,493367331,24668366,9,23516412,11,58,results/ceb_external_v1/metrics.csv,smallest_first_s000_b005
+CEB test,Central European Birds,10,fides_hybrid_semantic_acoustic_50_50_per_byte,147,493367331,49336733,15,49200317,38,58,results/fides_strc_afc_fusion_v1/metrics.csv,CEB_ALL_fides_hybrid_semantic_acoustic_50_50_per_byte_b010
+CEB test,Central European Birds,10,predicted_species_coverage_per_byte,147,493367331,49336733,15,48301211,37,58,results/ceb_external_v1/metrics.csv,predicted_species_coverage_per_byte_s000_b010
+CEB test,Central European Birds,10,acoustic_facility_per_byte,147,493367331,49336733,15,48912679,26,58,results/ceb_external_v1/metrics.csv,acoustic_facility_per_byte_s000_b010
+CEB test,Central European Birds,10,confidence_first,147,493367331,49336733,16,49219450,35,58,results/ceb_external_v1/metrics.csv,confidence_first_s000_b010
+CEB test,Central European Birds,10,smallest_first,147,493367331,49336733,18,48161898,25,58,results/ceb_external_v1/metrics.csv,smallest_first_s000_b010
+WABAD 2024,WABAD,5,fides_hybrid_semantic_acoustic_50_50_per_byte,60,317546280,15877314,3,15877314,11,33,results/fides_strc_afc_fusion_v1/metrics.csv,WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b005
+WABAD 2024,WABAD,5,predicted_species_coverage_per_byte,60,317546280,15877314,3,15877314,12,33,results/wabad2024_external_v1/metrics.csv,ALL60_predicted_species_coverage_per_byte_s000_b005
+WABAD 2024,WABAD,5,acoustic_facility_per_byte,60,317546280,15877314,3,15877314,14,33,results/wabad2024_external_v1/metrics.csv,ALL60_acoustic_facility_per_byte_s000_b005
+WABAD 2024,WABAD,5,confidence_first,60,317546280,15877314,3,15877314,11,33,results/wabad2024_external_v1/metrics.csv,ALL60_confidence_first_s000_b005
+WABAD 2024,WABAD,5,smallest_first,60,317546280,15877314,3,15877314,6,33,results/wabad2024_external_v1/metrics.csv,ALL60_smallest_first_s000_b005
+WABAD 2024,WABAD,10,fides_hybrid_semantic_acoustic_50_50_per_byte,60,317546280,31754628,6,31754628,16,33,results/fides_strc_afc_fusion_v1/metrics.csv,WABAD2024_ALL60_fides_hybrid_semantic_acoustic_50_50_per_byte_b010
+WABAD 2024,WABAD,10,predicted_species_coverage_per_byte,60,317546280,31754628,6,31754628,16,33,results/wabad2024_external_v1/metrics.csv,ALL60_predicted_species_coverage_per_byte_s000_b010
+WABAD 2024,WABAD,10,acoustic_facility_per_byte,60,317546280,31754628,6,31754628,19,33,results/wabad2024_external_v1/metrics.csv,ALL60_acoustic_facility_per_byte_s000_b010
+WABAD 2024,WABAD,10,confidence_first,60,317546280,31754628,6,31754628,18,33,results/wabad2024_external_v1/metrics.csv,ALL60_confidence_first_s000_b010
+WABAD 2024,WABAD,10,smallest_first,60,317546280,31754628,6,31754628,13,33,results/wabad2024_external_v1/metrics.csv,ALL60_smallest_first_s000_b010
+WABAD new sites,WABAD,5,fides_hybrid_semantic_acoustic_50_50_per_byte,180,921814236,46090711,10,44162828,24,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_fides_hybrid_semantic_acoustic_50_50_per_byte_s000_b005
+WABAD new sites,WABAD,5,predicted_species_coverage_per_byte,180,921814236,46090711,11,46080666,25,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_predicted_species_coverage_per_byte_s000_b005
+WABAD new sites,WABAD,5,acoustic_facility_per_byte,180,921814236,46090711,10,46086592,19,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_acoustic_facility_per_byte_s000_b005
+WABAD new sites,WABAD,5,confidence_first,180,921814236,46090711,9,44172022,21,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_confidence_first_s000_b005
+WABAD new sites,WABAD,5,smallest_first,180,921814236,46090711,12,46032562,11,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_smallest_first_s000_b005
+WABAD new sites,WABAD,10,fides_hybrid_semantic_acoustic_50_50_per_byte,180,921814236,92181423,20,92160210,32,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_fides_hybrid_semantic_acoustic_50_50_per_byte_s000_b010
+WABAD new sites,WABAD,10,predicted_species_coverage_per_byte,180,921814236,92181423,20,92168332,33,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_predicted_species_coverage_per_byte_s000_b010
+WABAD new sites,WABAD,10,acoustic_facility_per_byte,180,921814236,92181423,19,90255358,27,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_acoustic_facility_per_byte_s000_b010
+WABAD new sites,WABAD,10,confidence_first,180,921814236,92181423,19,92174266,27,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_confidence_first_s000_b010
+WABAD new sites,WABAD,10,smallest_first,180,921814236,92181423,24,92109654,15,60,results/wabad2023_fusion_v1/metrics.csv,ALL180_smallest_first_s000_b010
+A2O Australia,Australian Acoustic Observatory,5,fides_hybrid_semantic_acoustic_50_50_per_byte,156,972609810,48630490,12,48565874,62,157,results/a2o_fusion_v1/metrics.csv,ALL156_fides_hybrid_semantic_acoustic_50_50_per_byte_s000_b005
+A2O Australia,Australian Acoustic Observatory,5,predicted_species_coverage_per_byte,156,972609810,48630490,11,47647207,64,157,results/a2o_fusion_v1/metrics.csv,ALL156_predicted_species_coverage_per_byte_s000_b005
+A2O Australia,Australian Acoustic Observatory,5,acoustic_facility_per_byte,156,972609810,48630490,14,48553259,49,157,results/a2o_fusion_v1/metrics.csv,ALL156_acoustic_facility_per_byte_s000_b005
+A2O Australia,Australian Acoustic Observatory,5,confidence_first,156,972609810,48630490,9,48144778,39,157,results/a2o_fusion_v1/metrics.csv,ALL156_confidence_first_s000_b005
+A2O Australia,Australian Acoustic Observatory,5,smallest_first,156,972609810,48630490,17,46150994,11,157,results/a2o_fusion_v1/metrics.csv,ALL156_smallest_first_s000_b005
+A2O Australia,Australian Acoustic Observatory,10,fides_hybrid_semantic_acoustic_50_50_per_byte,156,972609810,97260981,20,97042930,83,157,results/a2o_fusion_v1/metrics.csv,ALL156_fides_hybrid_semantic_acoustic_50_50_per_byte_s000_b010
+A2O Australia,Australian Acoustic Observatory,10,predicted_species_coverage_per_byte,156,972609810,97260981,19,97034769,75,157,results/a2o_fusion_v1/metrics.csv,ALL156_predicted_species_coverage_per_byte_s000_b010
+A2O Australia,Australian Acoustic Observatory,10,acoustic_facility_per_byte,156,972609810,97260981,21,96941404,72,157,results/a2o_fusion_v1/metrics.csv,ALL156_acoustic_facility_per_byte_s000_b010
+A2O Australia,Australian Acoustic Observatory,10,confidence_first,156,972609810,97260981,16,96915618,73,157,results/a2o_fusion_v1/metrics.csv,ALL156_confidence_first_s000_b010
+A2O Australia,Australian Acoustic Observatory,10,smallest_first,156,972609810,97260981,27,95852302,14,157,results/a2o_fusion_v1/metrics.csv,ALL156_smallest_first_s000_b010
