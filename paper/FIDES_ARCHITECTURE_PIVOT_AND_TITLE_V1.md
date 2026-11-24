@@ -22,6 +22,16 @@ The evaluated part runs on a workstation **as an offline fog proxy** after a fix
 
 The diagram is a **deployment interpretation**, not a report of installed sensors, network transfers or cloud latency. Available experiments do not establish on-device BirdNET throughput, memory, energy or online scheduling. The selection rules presently see the whole fixed batch, so a streaming fog implementation would require additional engineering and measurement.
 
+| Original FIDES block | What the current paper actually tests |
+|---|---|
+| Edge recorders | Released field recordings stand in for captured audio; recorder operation is not measured by us. |
+| STRC | Exact byte-identical SHA-256 copies only; unsafe acoustic near-duplicate deletion is disabled. |
+| BirdNET | One pinned pretrained model supplies predictions at the fog decision stage; the team did not train it. |
+| SNS | An unlabeled acoustic resemblance score helps rank diverse sounds; biological rarity is unverified. |
+| AFC | Fixed whole-file ranking under a real compressed-byte cap, compared with simpler rules. |
+| Cloud and network | Saved selected-file IDs and byte totals are evaluated offline; packet delivery, energy and latency are not measured. |
+| Unity scene | Historical visualization concept; no verified 50-sensor performance result. |
+
 ## Why the original FIDES claim changed
 
 The first slides proposed a broader Edge → Fog → Cloud system: near-duplicate STRC, BirdNET recognition, SNS novelty, AFC upload control and a 50-sensor Unity demonstration. That is still the motivation. The slide's 161-example STRC and 43-of-56 upload figures could not be traced to a reproducible manifest and result table. Later source-grouped near-STRC tests missed many altered copies and flagged distinct recordings, so automatic near-duplicate deletion was unsafe. No same-event cross-sensor labels exist to validate that stage. SNS has acoustic-distance scores but no independently verified biological-novelty or rarity labels. No measured 50-sensor fog or network deployment was supplied.
