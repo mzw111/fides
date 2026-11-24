@@ -1,0 +1,8 @@
+field_name,metadata_level,type,description
+site_name,deployment,str,Name of the site
+latitude,deployment,float,Latitude
+longitude,deployment,float,Longitude
+condition,deployment,str,Environmental condition (Dry/Wet)
+year,recording,int,Year of recording
+date,recording,str,Date of recording (YYYY-MM-DD)
+time,recording,str,Time of recording (HH:MM:SS)
