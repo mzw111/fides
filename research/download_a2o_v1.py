@@ -18,7 +18,7 @@ URL = "https://zenodo.org/records/23108062/files/doohan_a2o.zip?download=1"
 EXPECTED_SIZE = 973_349_954
 EXPECTED_MD5 = "1a62d2683b72c7dc7922ece818840b29"
 CHUNK = 1024 * 1024
-WORKERS = 16
+WORKERS = 48
 
 
 def fetch(start: int, end: int) -> bytes:

@@ -80,6 +80,12 @@ def main() -> None:
             raise RuntimeError("Annotation/recording membership or provisional row count differs")
         if len({r["recording"] for r in recordings}) != 156:
             raise RuntimeError("Duplicate recording metadata ID")
+        if Counter(r["year"] for r in recordings) != {
+                "2019": 9, "2020": 62, "2021": 45, "2022": 29, "2023": 11}:
+            raise RuntimeError("Source recording-year distribution differs")
+        recording_metadata = {r["recording"]: r for r in recordings}
+        if any(r["recording"].rsplit("/", 1)[-1][:4] != r["year"] for r in recordings):
+            raise RuntimeError("Recording filename year conflicts with source metadata")
         types = Counter(r["label_type"] for r in annotations)
         if types != {"positive": 22_668, "negative": 23_303}:
             raise RuntimeError(f"Positive/negative source counts changed: {types}")
@@ -143,6 +149,9 @@ def main() -> None:
             manifest.append({"filename": name, "source_recording_key": key,
                              "source_member": member.filename,
                              "recording_id": Path(name).stem, "xc_recording_id": "",
+                             "recording_year": recording_metadata[key]["year"],
+                             "recording_date": recording_metadata[key]["date"],
+                             "recording_time": recording_metadata[key]["time"],
                              "deployment_id": point,
                              "geographic_site": point_location[point]["Site_Name"],
                              "file_size_bytes": target.stat().st_size,
@@ -190,6 +199,7 @@ def main() -> None:
              "original_flac_bytes": sum(int(r["file_size_bytes"]) for r in manifest),
              "unique_audio_sha256": len({r["sha256"] for r in manifest}),
              "geographic_sites": dict(Counter(r["geographic_site"] for r in manifest)),
+             "recording_years": dict(Counter(r["recording_year"] for r in manifest)),
              "nonempty_deployment_points": len({r["deployment_id"] for r in manifest}),
              "reference_rows": len(annotations), "positive_rows": types["positive"],
              "negative_rows": types["negative"], "positive_scientific_names": len(positive_names),
