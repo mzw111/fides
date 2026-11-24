@@ -59,7 +59,8 @@ def main() -> None:
             raise RuntimeError("ZIP member count or uniqueness differs")
         if any(PurePosixPath(n).is_absolute() or ".." in PurePosixPath(n).parts for n in names):
             raise RuntimeError("Unsafe ZIP member path")
-        flacs = sorted(m for m in members if m.filename.lower().endswith(".flac"))
+        flacs = sorted((m for m in members if m.filename.lower().endswith(".flac")),
+                       key=lambda m: m.filename)
         if len(flacs) != 156 or len({PurePosixPath(m.filename).name for m in flacs}) != 156:
             raise RuntimeError("Frozen 156-FLAC inventory or basename uniqueness differs")
         if source.testzip() is not None:
@@ -182,12 +183,19 @@ def main() -> None:
                             "end_offset_s": row["end_offset_s"], "decoded_duration_seconds":
                             source_row["duration_seconds"]})
     if invalid:
-        # Preserve the raw anomaly ledger and stop before any inference or endpoint calculation.
+        # Preserve every raw anomaly before accepting the frozen negative-only exception.
         text = io.StringIO(newline="")
         writer = csv.DictWriter(text, fieldnames=list(invalid[0]), lineterminator="\n")
         writer.writeheader(); writer.writerows(invalid)
         checked_write(BASE / "invalid_annotation_geometry.csv", text.getvalue().encode("utf-8"))
-        raise RuntimeError(f"{len(invalid)} source intervals exceed decoded FLAC bounds; inspect ledger")
+    anomaly = "site_0259/20201014T000000+1000_Bowra-Dry-B_450387.flac"
+    if (len(invalid) != 156 or any(r["recording"] != anomaly
+                                   or r["label_type"] != "negative"
+                                   or r["start_offset_s"] != "0.0"
+                                   or r["end_offset_s"] != "260.0"
+                                   or abs(float(r["decoded_duration_seconds"]) -
+                                          259.842267574) > 1e-9 for r in invalid)):
+        raise RuntimeError("Source interval anomaly differs from pre-inference amendment")
     output = io.StringIO(newline="")
     writer = csv.DictWriter(output, fieldnames=list(manifest[0]), lineterminator="\n")
     writer.writeheader(); writer.writerows(manifest)
@@ -203,7 +211,10 @@ def main() -> None:
              "nonempty_deployment_points": len({r["deployment_id"] for r in manifest}),
              "reference_rows": len(annotations), "positive_rows": types["positive"],
              "negative_rows": types["negative"], "positive_scientific_names": len(positive_names),
-             "invalid_time_intervals": 0, "point_name_disagreements": point_name_disagreements,
+             "invalid_time_intervals": len(invalid), "invalid_positive_intervals": 0,
+             "invalid_negative_intervals": len(invalid),
+             "invalid_geometry_ledger_sha256": digest(BASE / "invalid_annotation_geometry.csv"),
+             "point_name_disagreements": point_name_disagreements,
              "reference_sha256": {name: digest(BASE / "reference" / name) for name in REFERENCE_FILES}}
     checked_write(BASE / "source_audit.json", (json.dumps(audit, indent=2) + "\n").encode())
     print(json.dumps({k: audit[k] for k in ("status", "audio_files", "original_flac_bytes",
