@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "code_cells_executed": 4,
+  "notebook_sha256": "1cea8468297f7dec577dd1ca6bd86f45b19b38416750f0122f066dc47fb258b2",
+  "figure_sha256": "e5a6be64bc26253dd9b2f55e5974e89075173fc2775956f28ee8565afbe01dfa",
+  "builder_sha256": "bd1d185f88e4777286b102e38a47f4b5ac61304d5afd818760995afc2c1cf0ad",
+  "verifier_sha256": "46d097abfb6b2147def79e3acc54ad5d5890eb37d5de19a24619a3d5038bbe9a"
+}

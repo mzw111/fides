@@ -7,6 +7,7 @@
 - `research/A2O_INDEPENDENT_FINDINGS_V1.md`, `research/summarize_a2o_v1.py`: full verified result and checked all-cap extraction.
 - `paper/MANUSCRIPT_DRAFT_V5_FIDES_A2O.md`, `research/verify_manuscript_table_v5.py`, `paper/MANUSCRIPT_DRAFT_V5_TABLE_VERIFICATION.json`: v5 paper and 54 checked headline numeric cells.
 - `research/render_fides_five_field_figure_v1.py`, `paper/figures/fides_five_field_curves_v1.{png,svg}`, matching provenance JSON: five field pools from four sources, nine fixed caps.
+- `research/build_fides_five_pool_notebook_v1.py`, `research/verify_fides_five_pool_notebook_v1.py`, `notebooks/FIDES_FIVE_POOL_PAPER_RESULTS_2026-11-25.ipynb`, `results/mentor_review_2026-11-25/`: pre-rendered mentor notebook and HTML from the saved verified tables; all four reader cells replayed successfully.
 
 ## Pending independent A2O test and paper framing, 24 November 2026
 
