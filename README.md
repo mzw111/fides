@@ -6,6 +6,8 @@ The result is mixed: predicted-label coverage preserved more expert-documented s
 
 The [frozen STRC/AFC fusion protocol](research/FIDES_STRC_AFC_FUSION_PROTOCOL_V1.md) reconnects this paper direction with the original presentation. Its safe exact-hash STRC gate removed zero original files in each of the five field pools. The [A2O independent-source finding](research/A2O_INDEPENDENT_FINDINGS_V1.md) uses unchanged policies and all nine caps; all 981 runs passed independent replay. Earlier v3/v4 manuscripts remain preserved.
 
+The [v5 clean-copy check](research/CLEAN_COPY_REPRO_CHECK_2026-11-25.md) reproduced the saved manuscript, findings, notebook and figure from tracked files alone. A second-machine run from raw field audio and BirdNET weights remains a separate final submission check.
+
 ## Read first
 
 - **Connect the old slides to the new paper:** [`paper/FIDES_COMBINED_STORY_V1.md`](paper/FIDES_COMBINED_STORY_V1.md), with the [four-pool full-cap figure](paper/figures/fides_four_field_curves_v1.svg) and [mathematical note](research/FIDES_FUSION_MATHEMATICAL_NOTE_V1.md).
