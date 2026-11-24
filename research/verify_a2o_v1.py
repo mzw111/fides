@@ -140,8 +140,13 @@ def main() -> None:
         raise AssertionError("Model score membership differs")
     model_labels = sorted(set().union(*(prediction[n] for n in names)))
     profiles = np.array([[prediction[n].get(label, 0) for label in model_labels] for n in names])
-    confidence = np.array([float(r["max_confidence"]) for r in sorted(
-        read(SCORES / "file_scores.csv"), key=lambda r: r["filename"])])
+    file_scores = read(SCORES / "file_scores.csv")
+    if (len(file_scores) != 156 or {r["filename"] for r in file_scores} != set(names)
+            or any(r["input_sha256"] != name_to_row[r["filename"]]["sha256"]
+                   for r in file_scores)):
+        raise AssertionError("File-level score membership/hash differs")
+    score_by_name = {r["filename"]: r for r in file_scores}
+    confidence = np.array([float(score_by_name[n]["max_confidence"]) for n in names])
     if not np.allclose(confidence, profiles.max(axis=1), atol=1e-6, rtol=0):
         raise AssertionError("File-level confidence differs")
     features = np.load(RESULT / "acoustic_features.npy", allow_pickle=False)
@@ -219,8 +224,8 @@ def main() -> None:
         choices = by_run[run_id]
         if len(choices) != 156 or {r["filename"] for r in choices} != set(names):
             raise AssertionError(f"Incomplete decisions: {run_id}")
-        if any((r["sha256"] != name_to_row[r["filename"]]["sha256"]
-                or int(r["file_size_bytes"]) != int(name_to_row[r["filename"]]["file_size_bytes"])
+        if any(r["sha256"] != name_to_row[r["filename"]]["sha256"]
+               or int(r["file_size_bytes"]) != int(name_to_row[r["filename"]]["file_size_bytes"])
                for r in choices):
             raise AssertionError(f"Decision source identity differs: {run_id}")
         selected = sorted((r for r in choices if r["selected"] == "1"),
