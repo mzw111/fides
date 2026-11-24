@@ -2,7 +2,7 @@
 
 ## Panel presentation package, 25 November 2026
 
-- [FIDES Research Review — Verified Field Study](https://chatgpt.com/space/page_2cd417cd244c819190ca28b5069d0a70): 21-slide Spaces presentation imported from and replacing the content of a copy of `final_ppt_1st.pptx`; the capstone original is unchanged. Includes on-slide citations and speaker notes with full source URLs, verified result tables and five-pool figure. The Spaces presentation itself is stored in the user's account rather than as a repository PPTX.
+- [FIDES Research Review — Verified Field Study](https://chatgpt.com/space/page_2cd417cd244c819190ca28b5069d0a70): 23-slide Spaces presentation (21 main slides, STRC/SNS evidence backups) imported from and replacing the content of a copy of `final_ppt_1st.pptx`; the capstone original is unchanged. Includes on-slide citations and speaker notes with full source URLs, verified result tables and five-pool figure. The Spaces presentation itself is stored in the user's account rather than as a repository PPTX.
 - `paper/PANEL_PRESENTATION_GUIDE_2026-11-25.md`: slide-by-slide script, plain-language algorithm descriptions, panel questions, novelty and publication boundaries.
 - `paper/PANEL_EVIDENCE_INDEX_2026-11-25.md`: result file paths, verifiers, exact displayed counts, source records and claim-specific method citations.
 - `paper/SLIDE_REVISION_MAP_2026-11-25.md`: old 25-slide claim-to-new-21-slide mapping.

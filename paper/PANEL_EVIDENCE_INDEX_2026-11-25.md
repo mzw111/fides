@@ -69,6 +69,15 @@ The source pages may use broader or approximate counts. Cite FIDES source audits
 
 Use `research/FIDES_FUSION_MATHEMATICAL_NOTE_V1.md` for the exact `C(S)`, `A(S)`, `H(S)` definitions and proof that the normalized coverage terms are monotone submodular. It expressly does **not** claim an approximation guarantee for our density-greedy knapsack implementation.
 
+## STRC and SNS evidence for backup slides
+
+| Stage | Files and measured finding | Limit |
+|---|---|---|
+| Near-duplicate STRC held-out proxy test | `research/STRC_EXTERNAL_225_FINDINGS_V1.md`; `results/strc_external_225_v1/verification.json`. Threshold trained on 150 originals, then tested on 225 disjoint originals: exact copies 225/225; mild variants 41/225; stronger variants 9/225; distinct-ID within-test false flags 5/225, exceeding the prespecified 1% proxy-safety criterion. | Constructed variants and distinct recording IDs are not expert-verified same-event/different-event sensor labels. This rule is disabled for field deletion. |
+| Exact-copy field STRC | `results/fides_strc_afc_fusion_v1/verification.json`, `results/wabad2023_fusion_v1/verification.json`, `results/a2o_fusion_v1/verification.json` and the source manifests. All five original field pools have zero within-pool exact SHA-256 repeats. | The byte cap, not STRC, causes the large measured selection reduction. |
+| Descriptive SNS on 150 OGG files | `research/SNS_AFC_REVIEW_RESULTS_V1.md`; `results/sns_150_descriptive_v1/`. Median raw novelty 0.0841, median scaled 0.2591, 90th percentile scaled 0.4967. | No independent biological novelty/rarity labels; scores are relative to this pool. |
+| Historical confidence + SNS AFC | `results/fides_integrated_150_v1/metrics.csv` and `verification.json`; old rule retains 11/14 metadata species at 5%, versus 12/14 smallest-first and 13/14 predicted coverage. A2O separate-source old-AFC results are in `results/a2o_fusion_v1/metrics.csv`: 12/157 at 5%, 19/157 at 10%. | Do not merge the 150 OGG and 156 A2O FLAC denominators. The 0.65/0.35 weight is a historical heuristic, not a literature-derived optimum. |
+
 ## Historical claims to keep separate
 
 The original 161-example slide benchmark (61 original, 25 exact, 75 near), 61→56 STRC result, 41/14/1 BirdNET triage and 43-of-56 AFC upload are **unreproduced** from a matching manifest and result trail. The 150-file local OGG study, 196-file historical runner, 50-file embedding experiment and 8-file prototype are distinct data contexts. None is merged with the five field pools above. `RESULTS_AUDIT.md` and `FIDES_MASTER_HANDOVER.md` document these distinctions.

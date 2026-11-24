@@ -1,6 +1,6 @@
 # FIDES panel guide — verified field study
 
-**Use with:** the 21-slide Spaces presentation, *FIDES Research Review — Verified Field Study*, saved at <https://chatgpt.com/space/page_2cd417cd244c819190ca28b5069d0a70>. The original `final_ppt_1st.pptx` is preserved. The revised deck has speaker notes; this file is the fuller explanation. Result filenames and source URLs are separately indexed in `PANEL_EVIDENCE_INDEX_2026-11-25.md`.
+**Use with:** the 23-slide Spaces presentation, *FIDES Research Review — Verified Field Study*, saved at <https://chatgpt.com/space/page_2cd417cd244c819190ca28b5069d0a70>. Slides 1–21 form the main talk; slides 22–23 are STRC and SNS evidence backup for questions. The original `final_ppt_1st.pptx` is preserved. The revised deck has speaker notes; this file is the fuller explanation. Result filenames and source URLs are separately indexed in `PANEL_EVIDENCE_INDEX_2026-11-25.md`.
 
 **Truth boundary:** The offline upload-selection research is complete enough to draft a bounded empirical paper. A conference submission is not complete: final venue formatting, author approval, citations, figure checks, and a clean-machine reproduction remain. This is not a deployed fog system, network benchmark, or validated same-event cross-sensor deduplicator.
 
@@ -33,6 +33,8 @@
 | 19. Evidence files | Open the mentor HTML or notebook for the panel; open the CSV and verification JSON when challenged on any number. | Paths are in the evidence index. |
 | 20. Citations | “Data records establish provenance, method papers motivate components, and the saved FIDES outputs establish our **own** results.” | Do not cite a method paper as evidence that our result happened. |
 | 21. Discussion | Finish: “The strongest practical lesson is that choosing soundscapes intelligently matters under a fixed cap, but the best rule depends on source and budget.” | Invite questions on the exact scope. |
+| 22. STRC backup | “A threshold set from 150 training originals found all 225 exact constructed copies in a disjoint test, but only 41/225 mild altered copies and 9/225 stronger altered copies. It also flagged 5/225 distinct-ID test originals, failing our prespecified safety limit.” | These are source-origin proxies, not real cross-sensor same-event labels. This is separate from the five field pools. |
+| 23. SNS backup | “On a separate 150-file OGG pool, scaled acoustic novelty had median 0.2591. This tells us the score varies, not that high-scoring files contain rare species. The old confidence-plus-SNS AFC retained 11/14 metadata labels at a 5% cap, below two simple comparators.” | Keep the 150-OGG denominator separate from the expert field-pool denominators. |
 
 ## Explain the four blocks without jargon
 
