@@ -1,6 +1,6 @@
 # FIDES results audit
 
-**A2O independent-source follow-up (24 November 2026): unreproduced/pending.** The complete-source protocol and unchanged policies were committed before any A2O BirdNET or retention outcome. A provisional ZIP directory/schema audit is not an ecological result. Do not add A2O to the verified field-pool count or quote a selection metric until archive MD5, full decode, positive-reference joins, scoring, selection and independent replay pass. See `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`.
+**A2O independent-source follow-up (24 November 2026): unreproduced/pending.** The complete-source protocol and unchanged policies were committed before any A2O BirdNET or retention outcome. The complete ZIP MD5/CRC, all 156 FLAC hashes/full decodes and positive-reference joins passed and were committed before inference; this source audit is not an ecological outcome. Do not add A2O to the verified field-pool count or quote a selection metric until scoring, selection and independent replay pass. See `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`.
 
 ## 24 November 2026 prospective WABAD three-site STRC/AFC result
 

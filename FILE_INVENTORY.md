@@ -2,7 +2,7 @@
 
 ## Pending independent A2O test and paper framing, 24 November 2026
 
-- `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`: pre-outcome complete-source rule, unchanged policies/caps, positive-label endpoint, site-mapping/date caveats and stop conditions. `research/download_a2o_v1.py`, `research/audit_a2o_source_v1.py`, `research/evaluate_a2o_v1.py`, `research/verify_a2o_v1.py`: versioned acquisition, source validation, fixed evaluation and independent replay code. `dataset/external_a2o_v1/archive/` and `audio/` are Git-ignored source media; no validated A2O result directory exists yet.
+- `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`: pre-outcome complete-source rule, unchanged policies/caps, positive-label endpoint, site-mapping/date caveats and stop conditions. `research/download_a2o_v1.py`, `research/audit_a2o_source_v1.py`, `research/evaluate_a2o_v1.py`, `research/verify_a2o_v1.py`: versioned acquisition, source validation, fixed evaluation and independent replay code. `dataset/external_a2o_v1/manifest.csv`, `source_audit.json`, `invalid_annotation_geometry.csv` and `reference/` are committed, hash-checked source evidence; `archive/` and `audio/` are Git-ignored source media. `research/A2O_SOURCE_AUDIT_V1.md` records the passed source gate. No verified A2O selection result exists yet.
 - `paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md`: plain-language fog architecture, original-plan pivot, applications, simulation scope, contribution boundary and working title.
 
 ## Completed fusion follow-up and current paper, 24 November 2026

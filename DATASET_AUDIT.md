@@ -1,6 +1,10 @@
 # FIDES dataset audit
 
-## Pending A2O independent-source validation, 24 November 2026
+## Validated A2O source, 24 November 2026
+
+The complete A2O v1 source ZIP matched published MD5 `1a62d2683b72c7dc7922ece818840b29`; all 156 original FLACs passed CRC, source/extracted SHA-256 equality, full decode and exact source-metadata joins. They total **972,609,810 original FLAC bytes**, with 156 unique audio hashes, zero audio exclusions and zero exact SHA-256 overlap with HSN/CEB/WABAD field manifests. The released source provides 22,668 valid `positive` time intervals, 23,303 explicit `negative` rows and **157 exact positive scientific names** across ten geographic sites. Exactly 156 negative-only rows on one Bowra file end 0.157732426 s after decoded duration; no positive bird interval is invalid. The anomaly and the three Mourachan point-condition name disagreements are preserved, while geographic site membership remains unambiguous. The source page's broad 13-hour/173-species/22,828-box description is not the audited ZIP denominator: this release decodes to 42,604.842267574 s and has 157 positive names. See `research/A2O_SOURCE_AUDIT_V1.md`, committed manifest, original reference tables and source audit. BirdNET/selection outcomes remain pending.
+
+## Earlier A2O pre-validation source view, 24 November 2026
 
 The complete [A2O v1 Zenodo archive](https://zenodo.org/records/23108062) was fixed before FIDES outcomes. Its remote directory provisionally lists 156 FLACs across 39 nonempty point folders; the released metadata list ten geographic sites and recording years 2019–2023. A provisional schema check found 22,668 positive and 23,303 explicit negative time-interval rows in `hoplite_annotations.csv`, with no frequency columns; three Mourachan point names disagree between location and deployment metadata but share geographic site. These observations are **not yet a source-validated experiment denominator**. The 973,349,954-byte ZIP download, published MD5 `1a62d2683b72c7dc7922ece818840b29`, full CRC/decode, exact audio/reference joins and source overlap audit are required before BirdNET inference. Do not quote the source page's aggregate species or box counts as this selected archive's verified endpoint. See `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`.
 

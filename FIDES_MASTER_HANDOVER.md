@@ -1,5 +1,7 @@
 # FIDES master project handover
 
+**A2O source update, 24 November 2026:** The new independent-source cohort passed official MD5/CRC, 156/156 FLAC hash/full-decode/metadata joins, and exact-hash nonoverlap with prior field cohorts. It contains 972,609,810 original FLAC bytes and 22,668 valid positive expert intervals for 157 exact scientific names. The negative-only terminal-rounding anomaly was documented and committed before BirdNET inference, which is now active. No A2O policy result is yet verified. See `research/A2O_SOURCE_AUDIT_V1.md` and the frozen `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`.
+
 ## Independent-source test underway, 24 November 2026
 
 The next fixed-policy replication uses the complete released Australian Acoustic Observatory (A2O) source archive, a separate dataset from HSN, CEB and WABAD. `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md` was committed and pushed before A2O model or species-retention outcomes. The source archive directory provisionally contains 156 FLAC soundscapes; the official ZIP MD5, full decode, positive expert-label joins, pinned BirdNET scoring and independent selection verifier must pass before this becomes a result. The released A2O recording metadata are mostly from 2019–2022, so independent source does not imply proven absence from BirdNET training. `paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md` states the fog-side architecture, reason for the paper pivot, application scope and why no Unity/network performance claim is made. The verified WABAD/HSN/CEB results below remain unchanged.
