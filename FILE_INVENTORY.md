@@ -1,5 +1,7 @@
 # FIDES file inventory
 
+- `paper/RESEARCH_EXECUTION_FREEZE_2026-11-25.md`: bounded offline research completion decision, final verifier statuses, 15–20 minute panel structure and paper-only remaining work.
+
 ## Panel presentation package, 25 November 2026
 
 - [FIDES Research Review — Verified Field Study](https://chatgpt.com/space/page_2cd417cd244c819190ca28b5069d0a70): 23-slide Spaces presentation (21 main slides, STRC/SNS evidence backups) imported from and replacing the content of a copy of `final_ppt_1st.pptx`; the capstone original is unchanged. Includes on-slide citations and speaker notes with full source URLs, verified result tables and five-pool figure. The Spaces presentation itself is stored in the user's account rather than as a repository PPTX.
