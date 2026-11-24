@@ -1,5 +1,7 @@
 # FIDES architecture and implementation status
 
+The [plain-language architecture and pivot note](paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md) explains the proposed Edge → Fog → Cloud use, the measured offline fog proxy, applications, and why the current species-retention paper makes no Unity/network performance claim. An independent A2O source test is frozen but has no verified outcome yet; see `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`.
+
 ## Current field fusion prototype, 24 November 2026
 
 The original diagram remains Edge audio → Fog STRC → BirdNET → acoustic SNS/AFC → cloud upload. The field-tested **offline** portion now consists of SHA-256 exact-copy gating, pinned pretrained BirdNET inference, 64-dimensional unlabeled log-mel features/RBF acoustic similarity, and greedy whole-file AFC selection under original-byte caps. The new fixed AFC objective normalizes and equally combines predicted-label coverage and acoustic facility gain per byte. A secondary site-proportional AFC allocates each source site the same percentage of its original bytes. It is evaluated after all candidate recordings and scores are available, on a workstation acting as a fog proxy. The three-field exploratory replay and prospectively fixed 180-file new-site study both passed independent checks, with mixed outcomes and zero exact-copy removals. Neither ecological same-event cross-sensor STRC, biological SNS, physical fog runtime, nor network delivery is implemented or measured by this test.

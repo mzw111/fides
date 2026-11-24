@@ -1,5 +1,11 @@
 # FIDES experiment registry
 
+## Frozen, pending independent-source study
+
+| ID | Collection | Frozen method and artifacts | Current status |
+|---|---|---|---|
+| A2O-INDEPENDENT-FIELD-v1 | Complete official A2O Zenodo record 23108062 archive; 156 provisional FLAC soundscapes from ten geographic sites; no outcome denominator yet | `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md` committed and pushed before model/outcomes; unchanged exact STRC, pinned BirdNET 2.4, coverage/acoustic/fixed hybrid and baselines at nine original-FLAC-byte caps; 100 random seeds; exact positive expert scientific names only. Source acquisition, audit, evaluator and verifier code are versioned. | **Unreproduced/pending.** Official ZIP MD5, CRC, full decode, source joins, model scoring, saved choices and independent verification have not all passed. Do not quote a species-retention metric or count A2O as a fourth verified field dataset yet. |
+
 ## Executed, versioned studies
 
 | ID | Collection | Frozen method and artifacts | Verified outcome / interpretation |

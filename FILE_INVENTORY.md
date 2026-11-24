@@ -1,5 +1,10 @@
 # FIDES file inventory
 
+## Pending independent A2O test and paper framing, 24 November 2026
+
+- `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`: pre-outcome complete-source rule, unchanged policies/caps, positive-label endpoint, site-mapping/date caveats and stop conditions. `research/download_a2o_v1.py`, `research/audit_a2o_source_v1.py`, `research/evaluate_a2o_v1.py`, `research/verify_a2o_v1.py`: versioned acquisition, source validation, fixed evaluation and independent replay code. `dataset/external_a2o_v1/archive/` and `audio/` are Git-ignored source media; no validated A2O result directory exists yet.
+- `paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md`: plain-language fog architecture, original-plan pivot, applications, simulation scope, contribution boundary and working title.
+
 ## Completed fusion follow-up and current paper, 24 November 2026
 
 - `results/birdnet_scores_wabad2023_v1/`: pinned BirdNET 2.4 scores for all 180 metadata-selected WABAD DUNAS/GLEN/SCHF WAVs. `results/wabad2023_fusion_v1/`: 3,897 policy-run metrics, compressed saved choices and per-species outcomes, exact-STRC audit, and passed independent `verification.json`. `research/WABAD_2023_FUSION_FINDINGS_V1.md` gives the full result and limitations; `research/verify_wabad_2023_findings_v1.py` and its JSON record check the report table.
