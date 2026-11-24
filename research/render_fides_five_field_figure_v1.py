@@ -80,10 +80,10 @@ def main() -> None:
                       else old_fusion if policy.startswith("fides_hybrid_") else baseline)
             y = curve(source, policy, pool=pool if cohort.startswith("WABAD") or cohort == "A2O" else None,
                       cohort=cohort if source is old_fusion else None)
-            ax.plot(CAPS, y, label=label, color=color, marker=marker,
+            ax.plot(range(len(CAPS)), y, label=label, color=color, marker=marker,
                     linewidth=1.6, markersize=4, linestyle=line)
         ax.set_title(f"{name}\n{count}", fontsize=10.5)
-        ax.set_xticks(CAPS, [str(c) for c in CAPS], fontsize=8)
+        ax.set_xticks(range(len(CAPS)), [str(c) for c in CAPS], fontsize=8)
         ax.set_xlabel("Original-byte cap (%)")
         ax.grid(axis="y", alpha=0.2)
         ax.set_ylim(0, 1.03)
