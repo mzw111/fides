@@ -1,10 +1,10 @@
 # FIDES experiment registry
 
-## Frozen, pending independent-source study
+## Frozen independent-source study, now verified
 
 | ID | Collection | Frozen method and artifacts | Current status |
 |---|---|---|---|
-| A2O-INDEPENDENT-FIELD-v1 | Complete official A2O Zenodo record 23108062 archive; 156 validated FLAC soundscapes from ten geographic sites; 972,609,810 original FLAC bytes and 157 positive expert scientific names | `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md` committed and pushed before model/outcomes; unchanged exact STRC, pinned BirdNET 2.4, coverage/acoustic/fixed hybrid and baselines at nine original-FLAC-byte caps; 100 random seeds; exact positive expert scientific names only. Source manifest, reference CSVs, audit and evaluator/verifier code are versioned. | **Source validated; selection unreproduced/pending.** Official ZIP MD5/CRC, all 156 SHA/full decodes and source joins passed before inference. Pinned BirdNET scoring is active; saved choices and independent verification remain. Do not quote a species-retention metric or count A2O as a fourth verified field dataset yet. |
+| A2O-INDEPENDENT-FIELD-v1 | Complete official A2O Zenodo record 23108062 archive; 156 validated FLAC soundscapes from ten geographic sites; 972,609,810 original FLAC bytes and 157 positive expert scientific names | `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md` committed and pushed before model/outcomes; unchanged exact STRC, pinned BirdNET 2.4, coverage/acoustic/fixed hybrid and baselines at nine original-FLAC-byte caps; 100 random seeds; exact positive expert scientific names only. Source manifest, reference CSVs, audit and evaluator/verifier code are versioned. | **Verified, mixed efficacy:** 156/156 pinned model files, 71,130 prediction rows; 981 policy runs, 153,036 decisions and 154,017 per-species rows independently checked. At 5%, predicted coverage/hybrid/smallest retained 64/62/11 of 157; at 10%, 75/83/14. No exact original duplicates. See `research/A2O_INDEPENDENT_FINDINGS_V1.md`; training nonoverlap and fog deployment unproven. |
 
 ## Executed, versioned studies
 

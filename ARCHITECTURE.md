@@ -1,5 +1,7 @@
 # FIDES architecture and implementation status
 
+**25 November update:** The frozen independent-source A2O test is verified: 156 original FLACs, 981 checked policy runs, 157 expert species, and a 5%/10% hybrid-versus-prediction crossover. This gives five field pools from four released sources. The offline fog proxy, proposed deployment and simulation boundary below remain unchanged; earlier pending language is historical.
+
 The [plain-language architecture and pivot note](paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md) explains the proposed Edge → Fog → Cloud use, the measured offline fog proxy, applications, and why the current species-retention paper makes no Unity/network performance claim. An independent A2O source test is frozen but has no verified outcome yet; see `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`.
 
 ## Current field fusion prototype, 24 November 2026

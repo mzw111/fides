@@ -1,5 +1,13 @@
 # FIDES file inventory
 
+## Verified A2O result package, 25 November 2026
+
+- `results/birdnet_scores_a2o_v1/`: complete pinned model segment/file score CSVs and provenance for 156 FLACs; 71,130 prediction rows.
+- `results/a2o_fusion_v1/`: 64D acoustic feature and 156×156 similarity arrays, exact STRC audit, 153,036 compressed choices, 981 metrics rows, 154,017 compressed per-species rows, vocabulary crosswalk, provenance, independent verification and all-cap summary.
+- `research/A2O_INDEPENDENT_FINDINGS_V1.md`, `research/summarize_a2o_v1.py`: full verified result and checked all-cap extraction.
+- `paper/MANUSCRIPT_DRAFT_V5_FIDES_A2O.md`, `research/verify_manuscript_table_v5.py`, `paper/MANUSCRIPT_DRAFT_V5_TABLE_VERIFICATION.json`: v5 paper and 54 checked headline numeric cells.
+- `research/render_fides_five_field_figure_v1.py`, `paper/figures/fides_five_field_curves_v1.{png,svg}`, matching provenance JSON: five field pools from four sources, nine fixed caps.
+
 ## Pending independent A2O test and paper framing, 24 November 2026
 
 - `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`: pre-outcome complete-source rule, unchanged policies/caps, positive-label endpoint, site-mapping/date caveats and stop conditions. `research/download_a2o_v1.py`, `research/audit_a2o_source_v1.py`, `research/evaluate_a2o_v1.py`, `research/verify_a2o_v1.py`: versioned acquisition, source validation, fixed evaluation and independent replay code. `dataset/external_a2o_v1/manifest.csv`, `source_audit.json`, `invalid_annotation_geometry.csv` and `reference/` are committed, hash-checked source evidence; `archive/` and `audio/` are Git-ignored source media. `research/A2O_SOURCE_AUDIT_V1.md` records the passed source gate. No verified A2O selection result exists yet.

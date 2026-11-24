@@ -1,5 +1,7 @@
 # FIDES master project handover
 
+**Verified independent-source result, 25 November 2026; earlier A2O notes below are historical checkpoints.** The complete A2O Australian release is now the fifth verified field pool from four released source collections. All 156 FLACs and 71,130 pinned BirdNET predictions passed membership/hash checks; frozen selection produced 981 runs and all 153,036 decisions plus 154,017 per-species rows passed independent replay. With 157 expert scientific names and 972,609,810 original FLAC bytes, predicted coverage/hybrid retained **64/62** at 5% and **75/83** at 10%. Exact STRC removed zero original files. This supports a budget-dependent, conditional AFC paper, not a universal hybrid claim or measured fog network. See `research/A2O_INDEPENDENT_FINDINGS_V1.md`, the v5 manuscript, and `paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md`.
+
 **A2O source update, 24 November 2026:** The new independent-source cohort passed official MD5/CRC, 156/156 FLAC hash/full-decode/metadata joins, and exact-hash nonoverlap with prior field cohorts. It contains 972,609,810 original FLAC bytes and 22,668 valid positive expert intervals for 157 exact scientific names. The negative-only terminal-rounding anomaly was documented and committed before BirdNET inference, which is now active. No A2O policy result is yet verified. See `research/A2O_SOURCE_AUDIT_V1.md` and the frozen `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`.
 
 ## Independent-source test underway, 24 November 2026

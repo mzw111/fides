@@ -1,5 +1,7 @@
 # FIDES paper and publication direction
 
+**Verified independent-source replication, 25 November 2026; earlier pending notes below are historical.** The complete A2O Australian field archive was protocol-frozen before outcomes and passed source, model, selection and independent result checks. At 5% original bytes, predicted coverage retained 64/157 expert species versus 62/157 for fixed hybrid AFC; at 10%, hybrid retained 83/157 versus predicted coverage 75/157. The older confidence/SNS AFC retained 12/157 and 19/157. This fourth released source strengthens a conditional, budget-dependent paper; it does not prove BirdNET training separation or measured fog performance. The [v5 draft](paper/MANUSCRIPT_DRAFT_V5_FIDES_A2O.md), [full findings](research/A2O_INDEPENDENT_FINDINGS_V1.md), and [architecture/pivot note](paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md) contain the current publication framing.
+
 **Next independent-source replication, 24 November 2026:** The complete A2O Australian field archive is protocol-frozen before outcomes to test the current FIDES policies unchanged outside HSN, CEB and WABAD. It remains pending; the source's 2019–2023 released audio years do not prove BirdNET training separation. The current v4 manuscript remains the verified result base until this study passes. The [architecture and paper-framing note](paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md) gives the working title and explains the original-plan pivot and simulation boundary.
 
 ## 24 November 2026 STRC/AFC extension completed
