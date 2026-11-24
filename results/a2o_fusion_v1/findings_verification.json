@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "numeric_cells_checked": 108,
+  "findings_sha256": "4d70e5b0fcc8e76408a4c7ec7e7f8495b0c8ccff07951480ad6cd6669de4a5fb",
+  "metrics_sha256": "afcee346c2a2362ed4d940419ecd916ac7850d112383f2d2d834738b59454ca1",
+  "script_sha256": "6a4805870513887deaf0c957751ee3c4d53752bec57c82cc47e8fc62f7cf03aa"
+}
