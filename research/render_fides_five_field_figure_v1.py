@@ -9,6 +9,7 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
+matplotlib.rcParams["svg.hashsalt"] = "fides-five-field-v1"
 import matplotlib.pyplot as plt
 
 
@@ -97,7 +98,7 @@ def main() -> None:
     png = OUTPUT / "fides_five_field_curves_v1.png"
     svg = OUTPUT / "fides_five_field_curves_v1.svg"
     fig.savefig(png, dpi=190)
-    fig.savefig(svg)
+    fig.savefig(svg, metadata={"Date": "2026-11-25"})
     plt.close(fig)
     record = {"status": "derived_from_independently_verified_tables", "sources": inputs,
               "script_sha256": sha(Path(__file__)), "png_sha256": sha(png),

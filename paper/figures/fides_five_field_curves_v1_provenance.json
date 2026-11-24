@@ -10,8 +10,8 @@
     "WABAD2023_baseline_sha256": "e187cc533fb1a791a89da328b9cb5df2e69bdfaa4a4a2a8152b460b18d8fa172",
     "A2O_baseline_sha256": "afcee346c2a2362ed4d940419ecd916ac7850d112383f2d2d834738b59454ca1"
   },
-  "script_sha256": "3b163d342a71e4e4dac80dacb8774e49548278b2280d3795bb73d9d3470452e5",
+  "script_sha256": "5f3d3b30749345ed6d20f9d42471c6074aae67a1137722b2468ef09171815dc8",
   "png_sha256": "e5a6be64bc26253dd9b2f55e5974e89075173fc2775956f28ee8565afbe01dfa",
-  "svg_sha256": "65215b32f74db8a422f7985a658cfe38eeb4b1630f7533edcdd6fe384595fb85",
+  "svg_sha256": "0775506fa4f471e01f1dccbb81a1dda54cc667c01c75e725e7b41e06670aca89",
   "interpretation": "Five pools from four source collections; WABAD new sites remain within WABAD."
 }
