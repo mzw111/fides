@@ -1,5 +1,7 @@
 # FIDES file inventory
 
+- `latest1_revised_crisp_2026-11-25.pptx`, `research/build_fides_crisp_review_v2.py`, `paper/CRISP_17_SLIDE_GUIDE_2026-11-25.md`: 17-slide editable review deck in the first capstone deck's white/black/lavender/PES style, deterministic builder from verified result CSVs and six passed verifiers, and timed panel guide. Convenience copies of the PPTX are in the FIDES parent folder and the capstone folder beside unchanged `latest1.pptx`.
+
 - `FIDES_RESEARCH_REVIEW_2026-11-25.pptx`: editable 23-slide local PowerPoint fallback, with a matching convenience copy one folder above the repository. Built by `research/build_local_fides_panel_pptx.py` from the verified 50-row panel extract and five-panel figure, rendered in PowerPoint and visually checked. It uses the same research narrative as the Spaces copy but has a separately constructed layout; the original `final_ppt_1st.pptx` remains unchanged.
 
 - `paper/RESEARCH_EXECUTION_FREEZE_2026-11-25.md`: bounded offline research completion decision, final verifier statuses, 15–20 minute panel structure and paper-only remaining work.
