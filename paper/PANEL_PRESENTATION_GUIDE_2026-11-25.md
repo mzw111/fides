@@ -1,6 +1,6 @@
 # FIDES panel guide — verified field study
 
-**Use with:** the 23-slide Spaces presentation, *FIDES Research Review — Verified Field Study*, saved at <https://chatgpt.com/space/page_2cd417cd244c819190ca28b5069d0a70>. Slides 1–21 form the main talk; slides 22–23 are STRC and SNS evidence backup for questions. The original `final_ppt_1st.pptx` is preserved. The revised deck has speaker notes; this file is the fuller explanation. Result filenames and source URLs are separately indexed in `PANEL_EVIDENCE_INDEX_2026-11-25.md`.
+**Use with:** `FIDES_RESEARCH_REVIEW_2026-11-25.pptx` at the repository root (and an identical convenience copy in the parent FIDES folder). It is a local, editable 23-slide fallback because the saved Spaces Page is unavailable in the current ChatGPT window. Slides 1–21 form the main talk; slides 22–23 are STRC and SNS evidence backup for questions. The original `final_ppt_1st.pptx` is preserved. This file is the full speaker guide. Result filenames and source URLs are separately indexed in `PANEL_EVIDENCE_INDEX_2026-11-25.md`.
 
 **Truth boundary:** The offline upload-selection research is complete enough to draft a bounded empirical paper. A conference submission is not complete: final venue formatting, author approval, citations, figure checks, and a clean-machine reproduction remain. This is not a deployed fog system, network benchmark, or validated same-event cross-sensor deduplicator.
 

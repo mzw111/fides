@@ -5,6 +5,7 @@ __pycache__/
 .venv/
 .venv-birdnet/
 .venv-birdnet-clean/
+.venv-presentation/
 models/birdnet_cache/
 venv/
 .env

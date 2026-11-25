@@ -1,5 +1,7 @@
 # FIDES file inventory
 
+- `FIDES_RESEARCH_REVIEW_2026-11-25.pptx`: editable 23-slide local PowerPoint fallback, with a matching convenience copy one folder above the repository. Built by `research/build_local_fides_panel_pptx.py` from the verified 50-row panel extract and five-panel figure, rendered in PowerPoint and visually checked. It uses the same research narrative as the Spaces copy but has a separately constructed layout; the original `final_ppt_1st.pptx` remains unchanged.
+
 - `paper/RESEARCH_EXECUTION_FREEZE_2026-11-25.md`: bounded offline research completion decision, final verifier statuses, 15–20 minute panel structure and paper-only remaining work.
 
 ## Panel presentation package, 25 November 2026

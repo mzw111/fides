@@ -1,6 +1,6 @@
 # From the first capstone deck to the verified field-study deck
 
-The original `C:/Users/mzwad/OneDrive/Desktop/capstone/final_ppt_1st.pptx` remains untouched. An imported Spaces copy was rebuilt as a 23-slide panel presentation: 21 main slides and two STRC/SNS evidence backups. The new deck retains the FIDES motivation and PES identity, but it changes the status of unverified historical numbers and makes the new expert-label experiment central.
+The original `C:/Users/mzwad/OneDrive/Desktop/capstone/final_ppt_1st.pptx` remains untouched. A 23-slide panel presentation has 21 main slides and two STRC/SNS evidence backups. The saved Spaces copy became unavailable in the current ChatGPT window, so `FIDES_RESEARCH_REVIEW_2026-11-25.pptx` is a separate editable local fallback with the same verified narrative and a slightly different layout. It retains the FIDES motivation and PES identity, but changes the status of unverified historical numbers and makes the new expert-label experiment central.
 
 | Original slide(s) | Decision in revised deck | Why |
 |---|---|---|
