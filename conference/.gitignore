@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+reproduced_results/
+*.aux
+*.log
+*.out
+*.synctex.gz
+inputs/*.npz
+inputs/*_labels.json

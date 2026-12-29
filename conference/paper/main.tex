@@ -1,0 +1,391 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{Times New Roman}
+  \setsansfont{Arial}
+\fi
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{placeins}
+\begin{document}
+
+\title{Bird Soundscape Selection Under Upload Byte Budgets: Species Retention Across Four Field Datasets}
+
+\author{%
+\begin{tabular}{@{}c@{}}
+\makebox[\textwidth][c]{%
+\makebox[0.25\textwidth][c]{\shortstack[c]{\textbf{Mohammad Zaid Wadood}\\\texttt{pes1ug23cs365@pesu.pes.edu}\\PES University\\Bengaluru, India}}%
+\hspace{0.06\textwidth}%
+\makebox[0.25\textwidth][c]{\shortstack[c]{\textbf{Sagar Singh}\\\texttt{pes1ug23cs497@pesu.pes.edu}\\PES University\\Bengaluru, India}}%
+\hspace{0.06\textwidth}%
+\makebox[0.25\textwidth][c]{\shortstack[c]{\textbf{Shubham Kumar}\\\texttt{pes1ug23cs572@pesu.pes.edu}\\PES University\\Bengaluru, India}}%
+}\\[1.2em]
+\makebox[\textwidth][c]{%
+\makebox[0.25\textwidth][c]{\shortstack[c]{\textbf{Shaurya Pratap Rana}\\\texttt{pes1ug23cs544@pesu.pes.edu}\\PES University\\Bengaluru, India}}%
+\hspace{0.06\textwidth}%
+\makebox[0.25\textwidth][c]{\shortstack[c]{\textbf{Dr. Prafullata K Auradkar}\\\texttt{prafullatak@pes.edu}\\PES University\\Bengaluru, India}}%
+}
+\end{tabular}%
+}
+
+\maketitle
+
+\begin{abstract}
+When a field recorder has a limited number of upload bytes, it must decide which recordings to send. We investigate that decision using complete recordings from four annotated soundscape datasets (five field pools). An upload rule combines BirdNET species predictions with an unlabeled audio summary. We compare it with each component alone and simple upload rules, including random selection. Expert annotations are used only to assess the selected files. In the Australian Acoustic Observatory (A2O) pool, the fixed hybrid retains 83 of 157 documented species at a 10\% byte cap, compared with 75 for predicted coverage. At 5\%, predicted coverage retains 64 versus 62 for the hybrid. Across 500 A2O subsamples at 10\%, the hybrid wins 376 times, with a mean gap of 3.7 species. We also vary the acoustic and predicted-coverage weights on three previously examined pools. The results change with the weights, pool, and byte cap; no setting wins throughout.
+\end{abstract}
+
+\begin{IEEEkeywords}
+bioacoustics, BirdNET, byte-constrained selection, passive acoustic monitoring, species retention
+\end{IEEEkeywords}
+
+\section{Introduction}
+In passive acoustic monitoring, a recorder may capture more audio than it can
+upload. A 10\% byte allowance sets how much can be sent from a device, but
+not which recordings should be sent. Different recordings contain different
+species, so a remote analyst may receive different information depending on
+which files are selected.
+
+Our method uses file size, BirdNET species predictions, and an acoustic
+summary to select recordings for upload. It has no access to the expert
+annotations used for evaluation. Judging the selected files only by the
+model's own predictions could reward the model for repeating its errors. To
+avoid this, we count expert-documented species in the selected recordings.
+
+We examine a fixed 0.5/0.5 blend of predicted-label coverage and acoustic
+representativeness, as well as each component separately. We also compare
+confidence-first, smallest-first, and random selection. Analyses of the first
+three field pools informed this work and are exploratory. The combined rule
+was then applied unchanged to a second set of WABAD sites and a separate
+Australian dataset. Later, we varied the weights on the first three pools to
+see how much their results depend on the equal split. Overall, we provide a
+controlled comparison of selection rules under equal byte caps, including how
+their ranking changes, and a species-level analysis of one such change.
+
+\section{Related Work and Research Question}
+BirdNET \cite{birdnet} provides pretrained bird predictions. A label or observation
+becomes less useful once it is already covered, an idea related to cost-aware
+observation selection \cite{krause}. Facility-style objectives have also been used to
+represent large collections with fewer items \cite{lin}. These works motivate our
+objective, but neither establishes that a 0.5/0.5 weighting is best for bird
+audio. BirdNET-guided sampling has been explored to reduce manual annotation
+\cite{bernard}. We use the expert annotations released with each dataset \cite{hsn,ceb,wabad,a2o} to
+evaluate our rules.
+
+Here, the limited resource is the number of original bytes in the recordings
+selected for upload. We ask how many independently documented species each
+rule retains under this constraint.
+
+\section{Field Data and Evaluation Labels}
+We analyze four datasets: High Sierras \cite{hsn}, Central European Birds (CEB) \cite{ceb},
+WABAD \cite{wabad}, and the Australian Acoustic Observatory (A2O) \cite{a2o}. WABAD provides
+two sets of sites, giving four data sources and five field pools. Each pool
+has its own file sizes, byte cap, and expert species total (Table~\ref{tab:pools}). Checks
+of the source file lists and full audio decoding found no included recording
+that was unreadable or could not be matched to its annotations.
+
+\begin{table*}[t]
+\caption{Field pools. Species counts are distinct positive expert names, not BirdNET predictions.}
+\label{tab:pools}
+\centering
+\footnotesize
+\begin{tabular}{lrrrr}
+\hline
+Pool & Files & Original bytes & Expert species & Audio \\
+\hline
+High Sierras & 100 & 1,419,134,791 & 21 & FLAC \\
+CEB test & 147 & 493,367,331 & 58 & FLAC \\
+WABAD 2024 & 60 & 317,546,280 & 33 & WAV \\
+WABAD new sites & 180 & 921,814,236 & 60 & WAV \\
+A2O Australia & 156 & 972,609,810 & 157 & FLAC \\
+\hline
+\end{tabular}
+\end{table*}
+
+We excluded 18 zero-area annotation boxes from CEB and two from the WABAD new
+sites. These are annotation errors, and no audio files were removed. For A2O,
+the total of 157 is the number of unique positive scientific names in the 156
+files analyzed, not a figure from a wider dataset description.
+
+After each rule has selected its files, our code reads the expert
+annotations. A species is counted as retained if at least one selected file
+contains a valid positive annotation for it, so one file may contribute
+several species. We do not check whether BirdNET correctly identifies these
+species after upload.
+
+\section{Selection Method}
+\subsection{Predicted and Acoustic Features}
+We analyze audio using a pinned version of the BirdNET acoustic 2.4 FP32
+LiteRT model (\texttt{birdnet==1.4.0}) without location filtering. Each file
+is split into nonoverlapping three-second segments, and the top five scores
+per segment are stored at a threshold of zero. For file $i$, let $p_{i\ell}$
+be the highest segment score for label $\ell$. A high $p_{i\ell}$ may favor
+selecting file $i$, but it is a prediction and has not been confirmed by
+experts.
+
+For each file, we also derive a 64-dimensional pooled log-mel summary at
+16~kHz. Within a pool, the summaries are standardized and compared using an
+RBF similarity $s_{ji}$, whose bandwidth is the median positive squared
+distance. This can favor a file whose audio is not well represented by the
+files already chosen, even if their predicted labels overlap. Because this
+step uses the whole pool before selection, we do not claim that it is a
+streaming method.
+
+\subsection{Coverage, Facility, and Hybrid Objective}
+Let $V$ be the files in a pool, $S \subseteq V$ a chosen subset, and $b_i$
+the original size of file $i$ in bytes. Empty-set maxima are zero.
+Predicted-label coverage is
+\begin{equation}
+C(S) = \frac{\sum_{\ell} \max_{i \in S} p_{i\ell}}
+            {\sum_{\ell} \max_{i \in V} p_{i\ell}},
+\end{equation}
+and acoustic facility is
+\begin{equation}
+A(S) = \frac{1}{|V|} \sum_{j \in V} \max_{i \in S} s_{ji}.
+\end{equation}
+The fixed hybrid is then
+\begin{equation}
+H(S) = 0.5\,C(S) + 0.5\,A(S).
+\end{equation}
+
+Adding a second file with the same strong predicted labels, or a very similar
+acoustic summary, brings less benefit than adding the first. $C$ is
+normalized by the predicted-label coverage available in the pool, and $A$
+measures how well the chosen files represent the pool's acoustic summaries.
+Both range from 0 to 1. The 0.5 weights were fixed in advance and were not
+learned or taken from previous work. We set them before analyzing the
+follow-up pools and did not tune them using expert annotations.
+
+Later, we also assessed a weighted version of the hybrid:
+\begin{equation}
+H_w(S) = w\,A(S) + (1-w)\,C(S).
+\end{equation}
+Table~\ref{tab:weights} lists the nine acoustic weights. Only High Sierras, CEB, and WABAD
+2024 were used for this analysis, with the same caps, stored scores, acoustic
+similarities, and selection rule. Files were selected before the expert
+annotations were opened. The alternative weights were not used in the fixed
+five-pool comparison.
+
+For a cap of $q$ percent, the allowance in bytes is
+\begin{equation}
+B_q = \left\lfloor \frac{q}{100} \sum_{i \in V} b_i \right\rfloor.
+\end{equation}
+Beginning with an empty set, we repeatedly add the full file that fits and
+gives the largest value of $[H(S \cup \{i\}) - H(S)]/b_i$. Ties are broken by
+filename. After each addition, the gains of the remaining files are
+recalculated. The gain is measured per original byte, not per second of
+audio. For the predicted-only and acoustic-only rules, $C$ or $A$ replaces
+$H$. Files that do not fit the remaining allowance are skipped, and selection
+stops when no remaining file fits. This greedy method does not guarantee an
+optimal solution.
+
+\subsection{Baselines and Budgets}
+We compare the hybrid, predicted-only, and acoustic-only rules at caps of 0,
+1, 2, 5, 10, 25, 50, 75, and 100\% of each pool's original bytes.
+Confidence-first orders files by their highest BirdNET score, and
+smallest-first orders them by original size. For the random baseline,
+filenames are shuffled using seeds 0--999, and each full file that fits is
+taken in that order. Table~\ref{tab:results} gives the mean across these orders. A secondary
+site-proportional hybrid gives each WABAD new-site or A2O site a share of the
+budget and does not reallocate unused bytes. It tests whether spreading the
+budget across sites affects species retention and is not our main hybrid.
+
+\begin{table*}[t]
+\caption{Expert species retained at 5\% / 10\% original-byte caps. Random gives the mean of 1,000 orders. All policies in a row share the maximum allowance; actual bytes may differ.}
+\label{tab:results}
+\centering
+\footnotesize
+\begin{tabular}{lrrrrrrr}
+\hline
+Pool (denominator) & Hybrid & Predicted & Acoustic & Confidence & Smallest & Random & Site hybrid \\
+\hline
+High Sierras (21) & 16 / 17 & 12 / 16 & 8 / 12 & 8 / 11 & 5 / 6 & 8.2 / 11.0 & --- \\
+CEB test (58) & 31 / 38 & 29 / 37 & 23 / 26 & 31 / 35 & 11 / 25 & 22.0 / 29.4 & --- \\
+WABAD 2024 (33) & 11 / 16 & 12 / 16 & 14 / 19 & 11 / 18 & 6 / 13 & 10.9 / 16.6 & --- \\
+WABAD new sites (60) & 24 / 32 & 25 / 33 & 19 / 27 & 21 / 27 & 11 / 15 & 17.6 / 25.8 & 23 / 34 \\
+A2O Australia (157) & 62 / 83 & 64 / 75 & 49 / 72 & 39 / 73 & 11 / 14 & 43.0 / 67.4 & 7 / 63 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\section{Evaluation and Verification}
+Our primary metric is the fraction of expert-documented species present in at
+least one selected full file. All rules have the same maximum number of
+original bytes within a pool. Because files cannot be divided, different
+rules may leave different amounts unused, so we record both the allowance and
+the bytes selected. A nominal 90\% reduction in the allowance should not be
+confused with a 90\% reduction in selected bytes.
+
+Results from High Sierras, CEB, and WABAD 2024 are exploratory. The hybrid
+and tie-breaking rules were then kept fixed for the WABAD new sites and the
+separately released A2O dataset. Expert annotations were not used in BirdNET
+inference, acoustic processing, or file selection. Separate verification
+scripts re-checked all 180 WABAD new-site files and 3,897 policy outcomes,
+and all 156 A2O files and 981 policy runs. From the stored selections and
+expert annotations, these scripts recalculated the selected bytes and species
+sets. For the later weight analysis, separate checks replayed 351 runs,
+including 81 comparisons with the original acoustic-only, 50/50, and
+predicted-only selections.
+
+\section{Results}
+Table~\ref{tab:results} compares the rules at the 5\% and 10\% byte caps, and Fig.~\ref{fig:a2o}
+illustrates the change in A2O rankings. The nine-cap results may be
+reproduced using the released scripts and the derived inputs, which are
+available on request.
+
+
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\columnwidth]{figures/a2o_low_cap_comparison.png}
+\caption{A2O species retained at 5\% and 10\% byte caps. The random bar shows the mean and its whisker the 2.5--97.5 percentiles over 1,000 orders.}
+\label{fig:a2o}
+\end{figure}
+
+No single ranking holds across the exploratory pools. At 5\%, the hybrid
+retains 16 of 21 species on High Sierras, four more than predicted coverage.
+On CEB, the hybrid and confidence-first rules both retain 31 of 58. WABAD
+2024 provides an example where acoustic-only outperforms the hybrid,
+retaining 14/33 and 19/33 at 5\% and 10\%, compared with 11 and 16. On the
+WABAD new sites, predicted coverage outperforms the primary hybrid by one
+species at both caps. The site-proportional hybrid leads the primary hybrid
+by two at 10\%, but it allocates bytes differently, so this is not a win for
+the primary hybrid. Predicted coverage outperforms smallest-first at both
+caps in every pool.
+
+On A2O at 5\%, predicted coverage retains 64 of 157 species using 47,647,207
+bytes, and the hybrid retains 62 using 48,565,874 bytes. At 10\%, the hybrid
+retains 83 species (97,042,930 bytes) and predicted coverage retains 75
+(97,034,769 bytes). Both are under the shared cap of 97,260,981 bytes and
+differ by just 8,161 bytes. Hence, the eight-species difference is not due to
+substantially more bytes being selected.
+
+We also analyzed which A2O species each rule retained at 10\%. Seventy-one
+species were common to both rules, 12 were specific to the hybrid, and four
+were specific to predicted coverage. Neither rule retained the other 70. The
+two rules had 16 selected files in common. The hybrid's eight-species lead
+therefore comes from retaining 12 extra species while missing four that
+predicted coverage retains. Combining the two sets of files would exceed the
+byte cap, so it does not give a usable improved rule. 
+
+For random selection, the 2.5--97.5 percentile ranges at 5\% and 10\% were
+4--12 and 7--15 for High Sierras, 14--29 and 22--36 for CEB, 7--15 and 12--21
+for WABAD 2024, 12--23 and 20--32 for the WABAD new sites, and 23--61 and
+48.0--83.0 for A2O. These reflect variation across random orders of the same
+files.
+
+The hybrid outperformed the random mean in nine of the ten pool--cap
+combinations and surpassed the random 97.5th percentile in six. On WABAD
+2024, it retained 11 species at 5\% (random mean 10.9) and 16 at 10\% (random
+mean 16.6). On A2O at 10\%, the hybrid's 83 is close to the top of the random
+range, while predicted coverage's 75 is within it.
+
+To test the sensitivity of the A2O result, we drew 500 subsets of 124 files
+without replacement. For each, we recalculated the 10\% byte cap and acoustic
+scaling, then reran the fixed hybrid and predicted-only rules. The hybrid
+outperformed predicted coverage in 376 subsets (75.2\%), tied in 27 (5.4\%),
+and underperformed in 97 (19.4\%). The mean difference was 3.74 species, with
+2.5--97.5 percentiles of $-6$ to 14. These overlapping subsets reflect
+sensitivity to the available recordings and do not give a population
+confidence interval.
+
+\subsection{Weight Sensitivity on the Exploratory Pools}
+Table~\ref{tab:weights} shows the nine weightings tested. At the 10\% cap,
+$0.70A + 0.30C$ retains 20 of 33 WABAD 2024 species, compared with 16 for the
+fixed 50/50 rule. Both select six equal-size WAV files and use 31,754,628
+bytes, so a larger upload does not explain the difference. High Sierras and
+CEB remain at 17/21 and 38/58. At 5\%, the same weighting gains three WABAD
+2024 species but loses one on High Sierras and four on CEB. No single
+weighting performs best at every pool and cap.
+
+\begin{table}[t]
+\caption{Exploratory A/C weights. Cells give expert species retained at 5\% / 10\% byte caps; denominators are High Sierras 21, CEB 58, and WABAD 2024 33.}
+\label{tab:weights}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrr@{}}
+\hline
+$w_A$ / $(1-w_A)$ & High Sierras & CEB & WABAD \\
+\hline
+0.10 / 0.90 & 13 / 16 & 29 / 37 & 11 / 17 \\
+0.25 / 0.75 & 15 / 16 & 29 / 38 & 11 / 19 \\
+0.30 / 0.70 & 15 / 15 & 29 / 38 & 11 / 19 \\
+0.40 / 0.60 & 16 / 16 & 29 / 38 & 12 / 17 \\
+0.50 / 0.50 & 16 / 17 & 31 / 38 & 11 / 16 \\
+0.60 / 0.40 & 16 / 17 & 27 / 38 & 13 / 19 \\
+0.70 / 0.30 & 15 / 17 & 27 / 38 & 14 / 20 \\
+0.75 / 0.25 & 15 / 17 & 28 / 37 & 14 / 20 \\
+0.90 / 0.10 & 12 / 15 & 26 / 35 & 14 / 19 \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Discussion and Limitations}
+On WABAD 2024, the hybrid shows no clear benefit over random selection at
+either reported byte cap. This calls for further evaluation of the weights on
+different datasets.
+
+On A2O, adding acoustic information to predicted coverage lowers
+expert-species retention at the 5\% cap but raises it at 10\%. One reason
+could be that the acoustic component spends limited bytes on recordings that
+add no further documented species. With more bytes available, those recordings
+may contain species that the predictions missed. We have not established
+whether this occurs.
+
+Acoustic-only selection performed best among the rules in Table~\ref{tab:results} on WABAD
+2024, and the main hybrid trailed another method at both WABAD new-site caps.
+The 50/50 split should therefore not be assumed optimal for all situations.
+However, the three datasets in the weight sweep had already been analyzed, so
+using them to both select and validate a weight would be circular. Both WABAD
+pools also come from the same source and are not independent.
+
+We assess which species are present in the selected files. We do not assess
+detection accuracy after upload or how many detections an analyst would
+verify. Expert annotations provide the basis for assessment, but experts may
+not have labeled every audible species, and their taxonomy may differ from
+BirdNET's. We also do not know whether any of these recordings were used to
+train BirdNET. Standardizing features within a fixed pool and selecting only
+full files further limit this analysis.
+
+Ongoing use on a fog device would require a sliding window of candidate
+files, along with measurements of processing time, memory, power, and network
+activity. We have not made these measurements. Our findings support an
+offline comparison of upload choices, but do not quantify any network or
+ecological benefit.
+
+\section{Conclusion}
+Across four released datasets and five field pools, the best full-file upload
+choice depends on both the recordings and the byte cap. On A2O, the fixed
+hybrid retains eight more documented species than predicted coverage at 10\%,
+while predicted coverage retains two more at 5\%. Across the 80\% subsamples
+at the 10\% cap, the mean difference was 3.7 species (2.5--97.5 percentile
+range: $-6$ to 14). The weighting within the hybrid also affects which
+species are retained. Any new weight would need to be fixed and then
+validated on a separate annotated dataset before generalizing.
+
+\section*{Data and Code Availability}
+The selection code and summary results for the weight sweep, random baseline,
+and subsampling analyses are available at
+\url{https://github.com/mzw111/fides}. File-level data can be requested from
+the authors, subject to source terms. Audio files are available from the
+cited dataset records.
+
+\FloatBarrier
+\begin{thebibliography}{00}
+\bibitem{birdnet} S. Kahl \emph{et al.}, ``BirdNET: A deep learning solution for avian diversity monitoring,'' \emph{Ecological Informatics}, vol. 61, art. 101236, 2021, doi: 10.1016/j.ecoinf.2021.101236.
+\bibitem{krause} A. Krause and C. Guestrin, ``Near-optimal observation selection using submodular functions,'' in \emph{Proc. AAAI}, 2007.
+\bibitem{lin} H. Lin and J. Bilmes, ``A class of submodular functions for document summarization,'' in \emph{Proc. ACL}, 2011, pp. 510--520.
+\bibitem{bernard} C. Bernard, B. McEwen, B. Cretois, H. Glotin, D. Stowell, and R. Marxer, ``Data-driven sampling strategies for fine-tuning bird detection models,'' \emph{J. Acoust. Soc. Am.}, vol. 159, pp. 4891--4903, 2026, doi: 10.1121/10.0043947.
+\bibitem{hsn} M. Clapp, S. Kahl, E. Meyer, M. McKenna, H. Klinck, and G. Patricelli, ``A collection of fully-annotated soundscape recordings from the southern Sierra Nevada mountain range,'' Zenodo, 2023, doi: 10.5281/zenodo.7525805.
+\bibitem{ceb} R. Martin, H. Reers, M. Abraham, \emph{et al.}, ``CEB: A collection of strongly-labeled bird soundscapes and Xeno-Canto recordings from Central Europe, with bounding boxes and vocalization types,'' Zenodo, ver. 1.1, 2026. [Online]. Available: \url{https://zenodo.org/records/21821133}
+\bibitem{wabad} C. P\'erez-Granados, J. Morant, K. Darras, \emph{et al.}, ``WABAD: A world annotated bird acoustic dataset for passive acoustic monitoring,'' \emph{Ecology}, vol. 107, no. 2, e70317, 2026, doi: 10.1002/ecy.70317. Dataset ver. 4, Zenodo, doi: 10.5281/zenodo.20513304.
+\bibitem{a2o} B. Doohan, P. Roe, and T. Denton, ``Annotated avian acoustics from the Australian Acoustic Observatory,'' Zenodo, 2026, doi: 10.5281/zenodo.23108062.
+\end{thebibliography}
+
+\end{document}
