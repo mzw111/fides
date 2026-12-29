@@ -1,14 +1,59 @@
 # FIDES file inventory
 
+- `deliverables/latest1_question_led_2026-11-26.pptx`: versioned 17-slide presentation with slide 2 rewritten as research questions. All other slide package members, including the editable chart and workbook, match `latest1_revised_crisp_2026-11-25.pptx` byte for byte. Convenience copies are beside the user's capstone deck and in the FIDES parent folder.
+
+- `latest1_revised_crisp_2026-11-25.pptx`, `research/build_fides_crisp_review_v2.py`, `paper/CRISP_17_SLIDE_GUIDE_2026-11-25.md`: 17-slide editable review deck in the first capstone deck's white/black/lavender/PES style, deterministic builder from verified result CSVs and six passed verifiers, and timed panel guide. Convenience copies of the PPTX are in the FIDES parent folder and the capstone folder beside unchanged `latest1.pptx`.
+
+- `FIDES_RESEARCH_REVIEW_2026-11-25.pptx`: editable 23-slide local PowerPoint fallback, with a matching convenience copy one folder above the repository. Built by `research/build_local_fides_panel_pptx.py` from the verified 50-row panel extract and five-panel figure, rendered in PowerPoint and visually checked. It uses the same research narrative as the Spaces copy but has a separately constructed layout; the original `final_ppt_1st.pptx` remains unchanged.
+
+- `paper/RESEARCH_EXECUTION_FREEZE_2026-11-25.md`: bounded offline research completion decision, final verifier statuses, 15–20 minute panel structure and paper-only remaining work.
+
+## Panel presentation package, 25 November 2026
+
+- [FIDES Research Review — Verified Field Study](https://chatgpt.com/space/page_2cd417cd244c819190ca28b5069d0a70): 23-slide Spaces presentation (21 main slides, STRC/SNS evidence backups) imported from and replacing the content of a copy of `final_ppt_1st.pptx`; the capstone original is unchanged. Includes on-slide citations and speaker notes with full source URLs, verified result tables and five-pool figure. The Spaces presentation itself is stored in the user's account rather than as a repository PPTX.
+- `paper/PANEL_PRESENTATION_GUIDE_2026-11-25.md`: slide-by-slide script, plain-language algorithm descriptions, panel questions, novelty and publication boundaries.
+- `paper/PANEL_EVIDENCE_INDEX_2026-11-25.md`: result file paths, verifiers, exact displayed counts, source records and claim-specific method citations.
+- `paper/SLIDE_REVISION_MAP_2026-11-25.md`: old 25-slide claim-to-new-21-slide mapping.
+- `research/export_panel_result_extract_v1.py`, `results/panel_review_2026-11-25/PANEL_RESULTS_5_AND_10_PERCENT.csv` and `provenance.json`: reproducible 50-row, two-cap presentation extract from six independently verified metric tables, including source row IDs, selected bytes and hashes.
+- `paper/presentation_assets/pes_logo_from_original.jpeg`: logo extracted from the original deck for the imported presentation copy.
+
+## Verified A2O result package, 25 November 2026
+
+- `results/birdnet_scores_a2o_v1/`: complete pinned model segment/file score CSVs and provenance for 156 FLACs; 71,130 prediction rows.
+- `results/a2o_fusion_v1/`: 64D acoustic feature and 156×156 similarity arrays, exact STRC audit, 153,036 compressed choices, 981 metrics rows, 154,017 compressed per-species rows, vocabulary crosswalk, provenance, independent verification and all-cap summary.
+- `research/A2O_INDEPENDENT_FINDINGS_V1.md`, `research/summarize_a2o_v1.py`: full verified result and checked all-cap extraction.
+- `paper/MANUSCRIPT_DRAFT_V5_FIDES_A2O.md`, `research/verify_manuscript_table_v5.py`, `paper/MANUSCRIPT_DRAFT_V5_TABLE_VERIFICATION.json`: v5 paper and 54 checked headline numeric cells.
+- `research/render_fides_five_field_figure_v1.py`, `paper/figures/fides_five_field_curves_v1.{png,svg}`, matching provenance JSON: five field pools from four sources, nine fixed caps.
+- `research/build_fides_five_pool_notebook_v1.py`, `research/verify_fides_five_pool_notebook_v1.py`, `notebooks/FIDES_FIVE_POOL_PAPER_RESULTS_2026-11-25.ipynb`, `results/mentor_review_2026-11-25/`: pre-rendered mentor notebook and HTML from the saved verified tables; all four reader cells replayed successfully.
+- `research/CLEAN_COPY_REPRO_CHECK_2026-11-25.md`: tracked-only clean-copy verification of 54 manuscript cells, 108 A2O findings cells, four notebook cells, and byte-identical regenerated PNG/SVG.
+
+## Pending independent A2O test and paper framing, 24 November 2026
+
+- `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`: pre-outcome complete-source rule, unchanged policies/caps, positive-label endpoint, site-mapping/date caveats and stop conditions. `research/download_a2o_v1.py`, `research/audit_a2o_source_v1.py`, `research/evaluate_a2o_v1.py`, `research/verify_a2o_v1.py`: versioned acquisition, source validation, fixed evaluation and independent replay code. `dataset/external_a2o_v1/manifest.csv`, `source_audit.json`, `invalid_annotation_geometry.csv` and `reference/` are committed, hash-checked source evidence; `archive/` and `audio/` are Git-ignored source media. `research/A2O_SOURCE_AUDIT_V1.md` records the passed source gate. No verified A2O selection result exists yet.
+- `paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md`: plain-language fog architecture, original-plan pivot, applications, simulation scope, contribution boundary and working title.
+
+## Completed fusion follow-up and current paper, 24 November 2026
+
+- `results/birdnet_scores_wabad2023_v1/`: pinned BirdNET 2.4 scores for all 180 metadata-selected WABAD DUNAS/GLEN/SCHF WAVs. `results/wabad2023_fusion_v1/`: 3,897 policy-run metrics, compressed saved choices and per-species outcomes, exact-STRC audit, and passed independent `verification.json`. `research/WABAD_2023_FUSION_FINDINGS_V1.md` gives the full result and limitations; `research/verify_wabad_2023_findings_v1.py` and its JSON record check the report table.
+- `paper/MANUSCRIPT_DRAFT_V4_FIDES_FUSION.md`: current combined venue-neutral draft, preserving earlier drafts. `research/verify_manuscript_table_v4.py` and `paper/MANUSCRIPT_DRAFT_V4_TABLE_VERIFICATION.json` check its eight headline result rows against verified saved metrics. `research/render_fides_four_field_figure_v1.py` and `paper/figures/fides_four_field_curves_v1.{png,svg}` show all nine byte caps for four pools from three source datasets, with a source-hash record.
+- `notebooks/FIDES_STRC_AFC_PAPER_RESULTS_2026-11-24.ipynb`, `results/mentor_review_2026-11-24/FIDES_STRC_AFC_PAPER_RESULTS.html`, and `research/build_fides_fusion_mentor_notebook_v1.py`: pre-rendered mentor walkthrough, portable HTML and deterministic builder from verified saved result tables and figure. No audio inference or network simulation is run by the notebook.
+- `research/CLEAN_COPY_REPRO_CHECK_2026-11-24.md`: tracked-files-only archive check of the v4 manuscript table, new-site findings table, and mentor calculation cells. It documents the scope and remaining raw-audio rerun gap.
+
+## STRC/AFC fusion and prospective source follow-up, 23 November 2026
+
+- `research/FIDES_STRC_AFC_FUSION_PROTOCOL_V1.md`: frozen exact-STRC/hybrid-AFC definitions, cohort/cap rules and pre-inference geometry amendment. `research/fides_strc_afc_fusion_v1.py`, `research/verify_fides_strc_afc_fusion_v1.py`, `research/FIDES_STRC_AFC_FUSION_EXPLORATORY_FINDINGS_V1.md` and `results/fides_strc_afc_fusion_v1/`: exploratory three-field replay, all saved choices/outcomes and passed independent check. The partial failed CEB crosswalk attempt is retained locally in `results/fides_strc_afc_fusion_v1_failed_reference_gate/` and is not a valid result source.
+- `research/FIDES_FUSION_MATHEMATICAL_NOTE_V1.md`: definitions and monotone-submodular explanation without an optimizer-optimality claim. `research/render_fides_fusion_exploratory_figure_v1.py` and `results/fides_strc_afc_fusion_v1/fusion_species_curves.{svg,png}`: figure derived from verified full-cap tables, with source-hash record. `paper/FIDES_COMBINED_STORY_V1.md`: plain-language map from the original presentation to current measured evidence and paper direction.
+- `research/download_wabad_2023_sites_v1.py`, `research/extract_wabad_2023_sites_v1.py`, `research/evaluate_wabad_2023_fusion_v1.py`, `research/verify_wabad_2023_fusion_v1.py`: pre-outcome public source acquisition, full decode/manifest, fixed policy evaluation and independent reconstruction for the new DUNAS/GLEN/SCHF cohort. `dataset/external_wabad2023_v1/archives/` and `audio/` are ignored source media; `dataset/external_wabad2023_v1/manifest.csv`, `source_audit.json` and `invalid_annotation_geometry.csv` preserve the preliminary nominal-duration audit. `research/audit_wabad_2023_decoded_geometry_v2.py` and `dataset/external_wabad2023_v1/reference_geometry_decoded_duration_v2.csv/.json` record the superseding two-box primary exclusion before model outcomes. `research/WABAD_2023_SITES_SOURCE_AUDIT_V1.md` explains source and limitations. Completed scores and outcomes are listed in the 24 November section above.
+
 ## Mentor-facing verified results, 20 November 2026
 
 - `notebooks/FIDES_MENTOR_RESULTS_2026-11-20.ipynb`: pre-rendered, read-only mentor walkthrough with verified field tables, embedded low-cap figures, distinct 150-OGG stage comparison, synthetic-model caveat and plain-language talk track.
 - `results/mentor_review_2026-11-20/FIDES_MENTOR_RESULTS.html`: portable browser rendering of that notebook with the saved figures embedded. `research/build_mentor_results_notebook_v1.py` rebuilds both from verified tables and figure files; it does not run BirdNET or touch original recordings.
 
-## Current paper and public guide, 20 November 2026
+## Earlier paper and public guide, 20 November 2026
 
 - `README.md`: detailed public guide from initial FIDES concept through current paper scope, implementation status, separate cohorts, verified results, reproduction and limited-time submission priorities.
-- `paper/MANUSCRIPT_DRAFT_V3.md`: current venue-neutral three-field paper draft; v1 and v2 remain preserved prior states. `research/verify_manuscript_table_v3.py` checks all six primary table rows against verified saved metrics, and `paper/MANUSCRIPT_DRAFT_V3_TABLE_VERIFICATION.json` records the pass and input hashes. No source result was changed.
+- `paper/MANUSCRIPT_DRAFT_V3.md`: preserved three-field paper draft; v1 and v2 remain preserved prior states. `research/verify_manuscript_table_v3.py` checks all six primary table rows against verified saved metrics, and `paper/MANUSCRIPT_DRAFT_V3_TABLE_VERIFICATION.json` records the pass and input hashes. No source result was changed.
 
 The 16 November mentor-review notebook, slides, synthetic SNS/AFC demonstration and `.review_build/`/`.review_reference/` files listed below remain **local, untracked review artifacts**. They were preserved in the workspace but are not part of the current public Git clone or scientific result package. The versioned research code, primary source manifests, verified results and manuscript artifacts are tracked.
 

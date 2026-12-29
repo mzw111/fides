@@ -1,0 +1,17 @@
+{
+  "status": "derived_from_independently_verified_tables",
+  "sources": {
+    "exploratory_fusion_metrics_sha256": "10b1f1b1e47384e3d4e7539e0b1844e1c51893c29099e1b33a9d30ef47262e34",
+    "new_site_metrics_sha256": "e187cc533fb1a791a89da328b9cb5df2e69bdfaa4a4a2a8152b460b18d8fa172",
+    "a2o_metrics_sha256": "afcee346c2a2362ed4d940419ecd916ac7850d112383f2d2d834738b59454ca1",
+    "HSN_baseline_sha256": "4dc259ccef2e9362ef691699743229d6010ffb9ac3f2340b9866bd03d082d972",
+    "CEB_baseline_sha256": "c44d481753b5e9c5013570b0900c7b8bd66af947ffd512d3c9a131a42e1295ac",
+    "WABAD2024_baseline_sha256": "e0be7115698d57e09643df426463cb9263b50d9a73997b4271c9273ab804b1fe",
+    "WABAD2023_baseline_sha256": "e187cc533fb1a791a89da328b9cb5df2e69bdfaa4a4a2a8152b460b18d8fa172",
+    "A2O_baseline_sha256": "afcee346c2a2362ed4d940419ecd916ac7850d112383f2d2d834738b59454ca1"
+  },
+  "script_sha256": "5f3d3b30749345ed6d20f9d42471c6074aae67a1137722b2468ef09171815dc8",
+  "png_sha256": "e5a6be64bc26253dd9b2f55e5974e89075173fc2775956f28ee8565afbe01dfa",
+  "svg_sha256": "0775506fa4f471e01f1dccbb81a1dda54cc667c01c75e725e7b41e06670aca89",
+  "interpretation": "Five pools from four source collections; WABAD new sites remain within WABAD."
+}

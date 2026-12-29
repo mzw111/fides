@@ -1,0 +1,53 @@
+{
+  "status": "source_validated_before_inference",
+  "source_record": "https://zenodo.org/records/23108062",
+  "published_zip_md5": "1a62d2683b72c7dc7922ece818840b29",
+  "observed_zip_md5": "1a62d2683b72c7dc7922ece818840b29",
+  "zip_sha256": "c73bbccf40b37d1ab20032721dad130204d851df7f3fb7a8fbcb3145e27c44b9",
+  "manifest_sha256": "7434d5db7d065cf63b8bc2239af4290bcd9bd83a8d81c9655773f82a4cc09821",
+  "audio_files": 156,
+  "original_flac_bytes": 972609810,
+  "unique_audio_sha256": 156,
+  "geographic_sites": {
+    "Bowra": 17,
+    "Carnarvon Station Reserve": 16,
+    "Chillagoe": 16,
+    "Binya": 16,
+    "Scottsdale": 14,
+    "Duval": 16,
+    "Tarcutta Hills": 12,
+    "Mourachan": 16,
+    "Rinyirru (Lakefield) National Park": 17,
+    "Yourka": 16
+  },
+  "recording_years": {
+    "2019": 9,
+    "2020": 62,
+    "2021": 45,
+    "2022": 29,
+    "2023": 11
+  },
+  "nonempty_deployment_points": 39,
+  "reference_rows": 45971,
+  "positive_rows": 22668,
+  "negative_rows": 23303,
+  "positive_scientific_names": 157,
+  "invalid_time_intervals": 156,
+  "invalid_positive_intervals": 0,
+  "invalid_negative_intervals": 156,
+  "invalid_geometry_ledger_sha256": "8dea1407c0140e30e33cf05661738c08c41e1bf3312e7da968442da956fb5471",
+  "point_name_disagreements": [
+    "site_0422",
+    "site_0423",
+    "site_0424"
+  ],
+  "reference_sha256": {
+    "hoplite_annotations.csv": "e24a7d4c727efb895fbb52296a6ecaa3d1f35598e66faed9349d5e2ab088b1aa",
+    "hoplite_deployments_metadata.csv": "e8a210706794ea6796261d959597fc2a25e456d7f4a471962093740600c123bc",
+    "hoplite_metadata_description.csv": "89ebfb16adaa357c2cfe5a7d7cfc2abb54780b61d96b29444fba995cd4030bc6",
+    "hoplite_recordings_metadata.csv": "7a931bc4b0196c4a6a65a3a6666ca6591577ee65898335a6c638282f0b532b35",
+    "metadata_description.csv": "89ebfb16adaa357c2cfe5a7d7cfc2abb54780b61d96b29444fba995cd4030bc6",
+    "recording_locations.txt": "68013385e8ef36c77b1fc27fac4c8801fa6e1adac374f46558a0aca289b9d99c",
+    "species.csv": "e33aab8e8ca6956fb003f06cf803a0414b7db9ae3e519c7ede763a76b5986f6f"
+  }
+}

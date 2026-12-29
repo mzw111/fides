@@ -1,5 +1,13 @@
 # FIDES architecture and implementation status
 
+**25 November update:** The frozen independent-source A2O test is verified: 156 original FLACs, 981 checked policy runs, 157 expert species, and a 5%/10% hybrid-versus-prediction crossover. This gives five field pools from four released sources. The offline fog proxy, proposed deployment and simulation boundary below remain unchanged; earlier pending language is historical.
+
+The [plain-language architecture and pivot note](paper/FIDES_ARCHITECTURE_PIVOT_AND_TITLE_V1.md) explains the proposed Edge → Fog → Cloud use, the measured offline fog proxy, applications, and why the current species-retention paper makes no Unity/network performance claim. An independent A2O source test is frozen but has no verified outcome yet; see `research/A2O_INDEPENDENT_FIELD_PROTOCOL_V1.md`.
+
+## Current field fusion prototype, 24 November 2026
+
+The original diagram remains Edge audio → Fog STRC → BirdNET → acoustic SNS/AFC → cloud upload. The field-tested **offline** portion now consists of SHA-256 exact-copy gating, pinned pretrained BirdNET inference, 64-dimensional unlabeled log-mel features/RBF acoustic similarity, and greedy whole-file AFC selection under original-byte caps. The new fixed AFC objective normalizes and equally combines predicted-label coverage and acoustic facility gain per byte. A secondary site-proportional AFC allocates each source site the same percentage of its original bytes. It is evaluated after all candidate recordings and scores are available, on a workstation acting as a fog proxy. The three-field exploratory replay and prospectively fixed 180-file new-site study both passed independent checks, with mixed outcomes and zero exact-copy removals. Neither ecological same-event cross-sensor STRC, biological SNS, physical fog runtime, nor network delivery is implemented or measured by this test.
+
 ## Third field evaluator, 20 November 2026
 
 The offline evaluation path now also processes the frozen WABAD 2024 DEVA/PGF cohort: official source ZIP/metadata/annotation integrity audit (`research/extract_wabad_2024.py`) → original-WAV manifest (60 files, 317,546,280 bytes) → pinned BirdNET 2.4 score cache (`research/birdnet_score_cache.py`) plus unlabeled 64D log-mel features → unchanged byte-cap selectors (`research/evaluate_wabad_2024.py`) → reference labels loaded only after choices → independent reconstruction (`research/verify_wabad_2024.py`) → saved tables/figures. The all-60 pool is primary; 30-file sites are secondary. Verification passed 2,889 runs. This extends **offline field selection**, not the 150-file STRC/SNS/AFC integration or real fog/network execution. Read `research/WABAD_2024_FINDINGS_V1.md` for the weaker coverage-policy outcome and uniform-WAV tie caveat.

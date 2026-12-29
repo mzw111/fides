@@ -1,0 +1,6 @@
+cohort,pool,input_files,input_bytes,unique_sha256_files,exact_removed_files,exact_removed_bytes
+HSN,ALL,100,1419134791,100,0,0
+CEB,ALL,147,493367331,147,0,0
+WABAD2024,ALL60,60,317546280,60,0,0
+WABAD2024,DEVA30,30,158773140,30,0,0
+WABAD2024,PGF30,30,158773140,30,0,0

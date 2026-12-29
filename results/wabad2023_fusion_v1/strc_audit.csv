@@ -1,0 +1,5 @@
+pool,input_files,input_bytes,unique_sha256_files,exact_removed_files,exact_removed_bytes
+ALL180,180,921814236,180,0,0
+DUNAS60,60,345629280,60,0,0
+GLEN60,60,230555676,60,0,0
+SCHF60,60,345629280,60,0,0

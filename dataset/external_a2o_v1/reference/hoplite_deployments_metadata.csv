@@ -1,0 +1,292 @@
+deployment,site_name,latitude,longitude,condition
+site_0001,Mt Barney Dry A,-28.24206,152.64429,Dry
+site_0002,Mt Barney Wet A,-28.2364,152.64151,Wet
+site_0003,Mt Barney Dry B,-28.24121,152.64072,Dry
+site_0004,Mt Barney Wet B,-28.24441,152.64385,Wet
+site_0005,Bon Bon Station Wet A,-30.32584,135.40742,Dry
+site_0006,Bon Bon Station Dry A,-30.33113,135.39958,Wet
+site_0007,Bon Bon Station Wet B,-30.57541,135.50204,Dry
+site_0008,Bon Bon Station Dry B,-30.57001,135.49763,Wet
+site_0009,Boolcoomatta Wet A,-32.01736,140.52645,Dry
+site_0010,Boolcoomatta Dry A,-32.01698,140.52115,Wet
+site_0011,Boolcoomatta Wet B,-31.95638,140.66851,Dry
+site_0012,Boolcoomatta Dry B,-31.95945,140.66995,Wet
+site_0021,Brogo Dry A,-36.51927,149.77463,Dry
+site_0022,Brogo Wet A,-36.52135,149.77396,Wet
+site_0023,Brogo Dry B,-36.50593,149.7849,Dry
+site_0024,Brogo Wet B,-36.50412,149.78808,Wet
+site_0025,Charles Darwin Reserve Wet A,-29.60445,116.96849,Dry
+site_0026,Charles Darwin Reserve Dry A,-29.61074,116.96906,Wet
+site_0027,Charles Darwin Reserve Wet B,-29.50619,117.05396,Dry
+site_0028,Charles Darwin Reserve Dry B,-29.51053,117.04261,Wet
+site_0037,Hamelin Station Dry B,-26.37567,114.25378,Dry
+site_0038,Hamelin Station Wet B,-26.3689,114.2585,Wet
+site_0039,Hamelin Station Wet A,-26.35518,114.22841,Dry
+site_0040,Hamelin Station Dry A,-26.34824,114.22159,Wet
+site_0041,Little Llangothlin Reserve/Warra National Park  Dry A,-30.05799,151.8642,Dry
+site_0042,Little Llangothlin Reserve/Warra National Park  Wet B,-30.08854,151.78298,Wet
+site_0043,Little Llangothlin Reserve/Warra National Park  Wet A,-30.09212,151.77562,Dry
+site_0044,Little Llangothlin Reserve/Warra National Park  Dry B,-30.07914,151.77647,Wet
+site_0045,Naree Station Wet A,-29.2443,145.06243,Dry
+site_0046,Naree Station Dry A,-29.24965,145.06871,Wet
+site_0047,Naree Station Wet B,-29.27245,145.08429,Dry
+site_0048,Naree Station Dry B,-29.25289,145.08218,Wet
+site_0049,Reedy Creek Dry A,-24.2555,151.92548,Dry
+site_0050,Reedy Creek Wet A,-24.24979,151.92435,Wet
+site_0051,Reedy Creek Dry B,-24.21812,151.91479,Dry
+site_0052,Reedy Creek Wet B,-24.22706,151.91768,Wet
+site_0053,Scottsdale Dry A,-35.88949,149.1401,Dry
+site_0054,Scottsdale Wet A,-35.88372,149.13507,Wet
+site_0055,Scottsdale Dry B,-35.89331,149.11937,Dry
+site_0056,Scottsdale Wet B,-35.88662,149.11803,Wet
+site_0057,Tarcutta Hills Dry A,-35.36786,147.69848,Dry
+site_0058,Tarcutta Hills Wet A,-35.36121,147.69877,Wet
+site_0059,Tarcutta Hills Dry B,-35.3804,147.70393,Dry
+site_0060,Tarcutta Hills Wet B,-35.36714,147.70867,Wet
+site_0061,Uunguu Indigenous Protected Area (Wunambal Gaambera) Dry A,-14.81964,125.70644,Dry
+site_0062,Uunguu Indigenous Protected Area (Wunambal Gaambera) Wet A,-14.82347,125.71117,Wet
+site_0063,Uunguu Indigenous Protected Area (Wunambal Gaambera) Wet B,-14.64064,125.77628,Dry
+site_0064,Uunguu Indigenous Protected Area (Wunambal Gaambera) Dry B,-14.63351,125.80555,Wet
+site_0069,Gluepot Reserve Dry A,-33.79838,140.3476,Dry
+site_0070,Gluepot Reserve Wet A,-33.80308,140.3474,Wet
+site_0071,Gluepot Reserve Dry B,-33.75338,140.34622,Dry
+site_0072,Gluepot Reserve Wet B,-33.76052,140.34747,Wet
+site_0085,Doonan Creek Environmental Reserve Dry A,-26.49425,153.04543,Dry
+site_0086,Doonan Creek Environmental Reserve Wet A,-26.50116,153.05228,Wet
+site_0087,Doonan Creek Environmental Reserve Dry B,-26.49071,153.06034,Dry
+site_0088,Doonan Creek Environmental Reserve Wet B,-26.49351,153.04701,Wet
+site_0089,Duval Dry B,-30.40351,151.62319,Dry
+site_0090,Duval Wet A,-30.41634,151.61054,Wet
+site_0091,Duval Dry A,-30.41698,151.62225,Dry
+site_0092,Duval Wet B,-30.40027,151.6302,Wet
+site_0093,Fowlers Gap Dry A,-31.09933,141.71453,Dry
+site_0094,Fowlers Gap Wet A,-31.09983,141.71199,Wet
+site_0095,Fowlers Gap Dry B,-31.07298,141.75062,Dry
+site_0096,Fowlers Gap Wet B,-31.07291,141.74446,Wet
+site_0101,Boodjamulla (Lawn Hill) National Park Dry A,-18.69554,138.4836,Dry
+site_0102,Boodjamulla (Lawn Hill) National Park Wet A,-18.70131,138.48248,Wet
+site_0103,Boodjamulla (Lawn Hill) National Park Dry B,-18.70749,138.48427,Dry
+site_0104,Boodjamulla (Lawn Hill) National Park Wet B,-18.70557,138.48049,Wet
+site_0109,Eungella Wet A,-21.17537,148.51765,Dry
+site_0110,Eungella Dry A,-21.17793,148.51396,Wet
+site_0111,Eungella Wet B,-21.18161,148.54468,Dry
+site_0112,Eungella Dry B,-21.18141,148.51879,Wet
+site_0113,Blacksoil Creek (Bowling Green Bay National Park) Dry A,-19.4723,147.00799,Dry
+site_0114,Blacksoil Creek (Bowling Green Bay National Park) Wet A,-19.45637,146.98176,Wet
+site_0115,Blacksoil Creek (Bowling Green Bay National Park) Dry B,-19.46636,147.00266,Dry
+site_0116,Blacksoil Creek (Bowling Green Bay National Park) Wet B,-19.45606,146.98355,Wet
+site_0117,Blackdown Tableland Dry A,-23.76292,149.08154,Dry
+site_0118,Blackdown Tableland Wet A,-23.76763,149.07532,Wet
+site_0119,Blackdown Tableland Dry B,-23.76999,149.09475,Dry
+site_0120,Blackdown Tableland Wet B,-23.78376,149.08255,Wet
+site_0121,Blackbraes National Park Dry A,-19.56961,144.08177,Dry
+site_0122,Blackbraes National Park Wet A,-19.5664,144.04268,Wet
+site_0123,Blackbraes National Park Dry B,-19.40896,144.18212,Dry
+site_0124,Blackbraes National Park Wet B,-19.40658,144.16505,Wet
+site_0125,Moorrinya National Park Dry A,-21.33547,144.92312,Dry
+site_0126,Moorrinya National Park Wet A,-21.41857,145.00339,Wet
+site_0127,Moorrinya National Park Dry B,-21.33875,144.92199,Dry
+site_0128,Moorrinya National Park Wet B,-21.42124,145.00271,Wet
+site_0129,White Mountains National Park Wet A,-20.44667,144.83238,Dry
+site_0130,White Mountains National Park Dry A,-20.4381,144.85041,Wet
+site_0131,White Mountains National Park Dry B,-20.61229,145.11571,Dry
+site_0132,White Mountains National Park Wet B,-20.59022,145.10299,Wet
+site_0133,Porcupine Gorge National Park Dry A,-20.31682,144.46669,Dry
+site_0134,Porcupine Gorge National Park Wet A,-20.32512,144.46555,Wet
+site_0135,Porcupine Gorge National Park Dry B,-20.29934,144.49747,Dry
+site_0136,Porcupine Gorge National Park Wet B,-20.30341,144.4864,Wet
+site_0137,Townsville Town Common Conservation Park Dry A,-19.19813,146.71432,Dry
+site_0138,Townsville Town Common Conservation Park Wet A,-19.19775,146.72949,Wet
+site_0139,Townsville Town Common Conservation Park Dry B,-19.20483,146.71375,Dry
+site_0140,Townsville Town Common Conservation Park Wet B,-19.19372,146.73056,Wet
+site_0141,Undara National Park Wet B,-18.26493,144.5559,Dry
+site_0142,Undara National Park Wet A,-18.18363,144.53366,Wet
+site_0143,Undara National Park Dry A,-18.18544,144.53897,Dry
+site_0144,Undara National Park Dry B,-18.24567,144.55288,Wet
+site_0153,Paluma Range National Park Dry A,-18.85856,146.12033,Dry
+site_0154,Paluma Range National Park Wet A,-18.85708,146.12645,Wet
+site_0155,Paluma Range National Park Dry B,-18.84741,146.11826,Dry
+site_0156,Paluma Range National Park Wet B,-18.85105,146.12343,Wet
+site_0157,Rinyirru (Lakefield) National Park Dry B,-15.04224,144.24441,Dry
+site_0158,Rinyirru (Lakefield) National Park Wet A,-15.0478,144.26154,Wet
+site_0159,Rinyirru (Lakefield) National Park Dry A,-15.05611,144.25575,Dry
+site_0160,Rinyirru (Lakefield) National Park Wet B,-15.04324,144.25964,Wet
+site_0161,Staaten River National Park Dry A,-16.89724,143.27731,Dry
+site_0162,Staaten River National Park Wet A,-16.92087,143.28266,Wet
+site_0163,Staaten River National Park Dry B,-16.89655,143.27235,Dry
+site_0164,Staaten River National Park Wet B,-16.92244,143.27456,Wet
+site_0165,Chillagoe Wet A,-17.21469,144.52342,Dry
+site_0166,Chillagoe Dry A,-17.21491,144.51764,Wet
+site_0167,Chillagoe Wet B,-17.22467,144.52176,Dry
+site_0168,Chillagoe Dry B,-17.23047,144.5218,Wet
+site_0169,Orpheus Island Dry A,-18.60972,146.49645,Dry
+site_0170,Orpheus Island Wet A,-18.61279,146.49068,Wet
+site_0171,Orpheus Island Dry B,-18.61364,146.48347,Dry
+site_0172,Orpheus Island Wet B,-18.61411,146.48732,Wet
+site_0173,Spyglass Wet A,-19.30959,145.73714,Dry
+site_0174,Spyglass Dry A,-19.3137,145.74254,Wet
+site_0175,Spyglass Wet B,-19.38235,145.7363,Dry
+site_0176,Spyglass Dry B,-19.37742,145.75272,Wet
+site_0177,Wambiana Cattle Station Dry A,-20.53159,146.11236,Dry
+site_0178,Wambiana Cattle Station Wet A,-20.53401,146.10356,Wet
+site_0179,Wambiana Cattle Station Dry B,-20.52662,146.11237,Dry
+site_0180,Wambiana Cattle Station Wet B,-20.53253,146.10179,Wet
+site_0181,Yourka Dry A,-18.0168,145.51141,Dry
+site_0182,Yourka Wet A,-18.02059,145.51369,Wet
+site_0183,Yourka Dry B,-17.98142,145.51684,Dry
+site_0184,Yourka Wet B,-17.9877,145.51645,Wet
+site_0197,Daintree Rainforest Observatory Dry A,-16.1046,145.45124,Dry
+site_0198,Daintree Rainforest Observatory Dry B,-16.10291,145.45368,Wet
+site_0199,Daintree Rainforest Observatory Wet A,-16.10323,145.45147,Dry
+site_0200,Daintree Rainforest Observatory Wet B,-16.10409,145.44606,Wet
+site_0201,Robson Creek Dry A,-17.16041,145.54427,Dry
+site_0202,Robson Creek Wet A,-17.115,145.6318,Wet
+site_0203,Robson Creek Dry B,-17.15452,145.54615,Dry
+site_0204,Robson Creek Wet B,-17.12183,145.62957,Wet
+site_0205,Litchfield Savanna Dry A,-13.16933,130.80671,Dry
+site_0206,Litchfield Savanna Wet A,-13.16118,130.80381,Wet
+site_0207,Litchfield Savanna Wet B,-13.16153,130.8018,Dry
+site_0208,Litchfield Savanna Dry B,-13.147,130.80196,Wet
+site_0209,Cumberland Plain Dry A,-33.61566,150.72164,Dry
+site_0210,Cumberland Plain Wet A,-33.62154,150.7367,Wet
+site_0211,Cumberland Plain Dry B,-33.61617,150.72331,Dry
+site_0212,Cumberland Plain Wet B,-33.62007,150.73688,Wet
+site_0217,Boyagin Nature Reserve Dry A,-32.48175,116.93565,Dry
+site_0218,Boyagin Nature Reserve Dry B,-32.48533,116.94497,Wet
+site_0219,Boyagin Nature Reserve Wet A,-32.49253,116.93786,Dry
+site_0220,Boyagin Nature Reserve Wet B,-32.48164,116.92584,Wet
+site_0221,Calperum Mallee Dry A,-34.00103,140.58632,Dry
+site_0222,Calperum Mallee Dry B,-34.01214,140.59418,Wet
+site_0223,Calperum Mallee Wet B,-34.06125,140.74956,Dry
+site_0224,Calperum Mallee Wet A,-34.05432,140.73461,Wet
+site_0225,Gingin Dry A,-31.37611,115.73852,Dry
+site_0226,Gingin Dry B,-31.37645,115.71639,Wet
+site_0227,Gingin Wet B,-31.35156,115.75836,Dry
+site_0228,Gingin Wet A,-31.34835,115.74377,Wet
+site_0229,Great Western Woodlands Dry A,-30.19133,120.65383,Dry
+site_0230,Great Western Woodlands Wet A,-30.19236,120.65216,Wet
+site_0231,Great Western Woodlands Wet B,-30.19253,120.64149,Dry
+site_0232,Great Western Woodlands Dry B,-30.19527,120.63544,Wet
+site_0233,Mitchell Grass Rangeland Dry A,-23.52367,144.30953,Dry
+site_0234,Mitchell Grass Rangeland Wet A,-23.50955,144.32421,Wet
+site_0235,Mitchell Grass Rangeland Dry B,-23.53142,144.31835,Dry
+site_0236,Mitchell Grass Rangeland Wet B,-23.52161,144.33248,Wet
+site_0237,Tumbarumba Wet Eucalypt Dry A,-35.65726,148.15059,Dry
+site_0238,Tumbarumba Wet Eucalypt Wet A,-35.65967,148.15002,Wet
+site_0239,Tumbarumba Wet Eucalypt Dry B,-35.66332,148.15695,Dry
+site_0240,Tumbarumba Wet Eucalypt Wet B,-35.65598,148.15959,Wet
+site_0241,Fletcherview Research Station Dry A,-19.8754,146.16723,Dry
+site_0242,Fletcherview Research Station Wet A,-19.87279,146.17162,Wet
+site_0243,Fletcherview Research Station Wet B,-19.87555,146.18785,Dry
+site_0244,Fletcherview Research Station Dry B,-19.87965,146.19666,Wet
+site_0245,Victorian Dry Eucalypt: Wombat Dry A,-37.42257,144.09452,Dry
+site_0246,Victorian Dry Eucalypt: Wombat Wet A,-37.42061,144.0863,Wet
+site_0247,Victorian Dry Eucalypt: Wombat Wet B,-37.42603,144.08063,Dry
+site_0248,Victorian Dry Eucalypt: Wombat Dry B,-37.42855,144.09349,Wet
+site_0249,Warra Tall Eucalypt Wet A,-43.09538,146.65836,Dry
+site_0250,Warra Tall Eucalypt Wet B,-43.09732,146.71141,Wet
+site_0251,Warra Tall Eucalypt Dry B,-43.08632,146.70061,Dry
+site_0252,Warra Tall Eucalypt Dry A,-43.09191,146.65072,Wet
+site_0253,SEQP Samford Dry A,-27.39047,152.88262,Dry
+site_0254,SEQP Samford Wet A,-27.38546,152.87578,Wet
+site_0255,SEQP Samford Dry B,-27.39241,152.87642,Dry
+site_0256,SEQP Samford Wet B,-27.39008,152.87039,Wet
+site_0257,Bowra Dry A,-27.98563,145.52971,Dry
+site_0258,Bowra Wet A,-27.99835,145.52526,Wet
+site_0259,Bowra Dry B,-27.96987,145.55559,Dry
+site_0260,Bowra Wet B,-27.96328,145.57825,Wet
+site_0269,Katarapko Dry A,-34.4213,140.50364,Dry
+site_0270,Katarapko Wet A,-34.42133,140.49822,Wet
+site_0271,Katarapko Dry B,-34.43518,140.50488,Dry
+site_0272,Katarapko Wet B,-34.4334,140.497,Wet
+site_0277,Five Rivers Dry A,-42.01234,146.36353,Dry
+site_0278,Five Rivers Dry B,-42.01017,146.35827,Wet
+site_0279,Five Rivers Wet A,-42.00802,146.36433,Dry
+site_0280,Five Rivers Wet B,-42.00769,146.36071,Wet
+site_0281,Kalamurina Dry A,-27.87432,138.14647,Dry
+site_0282,Kalamurina Wet A,-27.86906,138.14653,Wet
+site_0283,Kalamurina Dry B,-27.88264,138.1385,Dry
+site_0284,Kalamurina Wet B,-27.87392,138.13726,Wet
+site_0285,Arkaba Dry A,-31.76616,138.48975,Dry
+site_0286,Arkaba Wet A,-31.75949,138.49059,Wet
+site_0287,Arkaba Dry B,-31.75378,138.4894,Dry
+site_0288,Arkaba Wet B,-31.74766,138.48725,Wet
+site_0289,Newhaven Wet A,-22.71336,131.32037,Dry
+site_0290,Newhaven Wet B,-22.69768,131.34619,Wet
+site_0291,Newhaven Dry B,-22.7182,131.37072,Dry
+site_0292,Newhaven Dry A,-22.72358,131.3666,Wet
+site_0293,Little Desert Nature Lodge Wet A,-36.45579,141.67383,Dry
+site_0294,Little Desert Nature Lodge Dry A,-36.45689,141.67287,Wet
+site_0295,Little Desert Nature Lodge Wet B,-36.45423,141.66541,Dry
+site_0296,Little Desert Nature Lodge Dry B,-36.45739,141.66748,Wet
+site_0301,Cape Barren Island Dry A,-40.39437,148.04768,Dry
+site_0302,Cape Barren Island Dry B,-40.39755,148.04419,Wet
+site_0303,Cape Barren Island Wet A,-40.35736,148.23529,Dry
+site_0304,Cape Barren Island Wet B,-40.36037,148.23463,Wet
+site_0305,Booroopki Dry A,-36.82993,141.21861,Dry
+site_0306,Booroopki Wet A,-36.83285,141.21723,Wet
+site_0307,Booroopki Dry B,-36.83026,141.22566,Dry
+site_0308,Booroopki Wet B,-36.82424,141.21734,Wet
+site_0313,Sturt National Park Dry A,-29.46266,142.23366,Dry
+site_0314,Sturt National Park Wet A,-29.47965,142.25106,Wet
+site_0315,Sturt National Park Dry B,-29.45897,142.26741,Dry
+site_0316,Sturt National Park Wet B,-29.39682,142.24651,Wet
+site_0317,Sturt National Park (NW) Wet A,-29.10641,141.21501,Dry
+site_0318,Sturt National Park (NW) Dry A,-29.10556,141.21553,Wet
+site_0319,Sturt National Park (NW) Dry B,-29.07748,141.07353,Dry
+site_0320,Sturt National Park (NW) Wet B,-29.02913,141.11176,Wet
+site_0321,Toorale National Park Dry A,-30.26241,145.35896,Dry
+site_0322,Toorale National Park Wet A,-30.31854,145.35814,Wet
+site_0323,Toorale National Park Dry B,-30.27698,145.35532,Dry
+site_0324,Toorale National Park Wet B,-30.28198,145.36678,Wet
+site_0325,Great Cumbung Wet B,-34.26784,144.03894,Dry
+site_0326,Great Cumbung Dry B,-34.2561,144.03792,Wet
+site_0328,Great Cumbung Dry A,-34.2495,144.01093,Wet
+site_0333,Binya Dry B,-34.22547,146.25946,Dry
+site_0334,Binya Dry A,-34.23262,146.25478,Wet
+site_0335,Binya Wet B,-34.2483,146.23578,Dry
+site_0336,Binya Wet A,-34.25063,146.23677,Wet
+site_0341,Minjerribah Dry A,-27.67169,153.43337,Dry
+site_0342,Minjerribah Dry B,-27.65834,153.42088,Wet
+site_0343,Minjerribah Wet A,-27.65983,153.43463,Dry
+site_0344,Minjerribah Wet B,-27.65116,153.42235,Wet
+site_0349,Staaten River National Park West Dry A,-16.55893,142.27162,Dry
+site_0350,Staaten River National Park West Wet A,-16.58428,142.27632,Wet
+site_0351,Staaten River National Park West Dry B,-16.55311,142.24856,Dry
+site_0352,Staaten River National Park West Wet B,-16.5784,142.25422,Wet
+site_0357,Matuwa Indigenous Protected Area Wet A,-26.26422,121.4979,Dry
+site_0358,Matuwa Indigenous Protected Area Dry B,-26.25848,121.56164,Wet
+site_0359,Matuwa Indigenous Protected Area Wet B,-26.23272,121.4461,Dry
+site_0360,Matuwa Indigenous Protected Area Dry A,-26.18747,121.40712,Wet
+site_0361,Monjebup Reserve/SWWA Floristic Region Dry A,-34.2346,118.6044,Dry
+site_0362,Monjebup Reserve/SWWA Floristic Region Wet A,-34.23866,118.60539,Wet
+site_0363,Monjebup Reserve/SWWA Floristic Region Dry B,-34.23962,118.61191,Dry
+site_0364,Monjebup Reserve/SWWA Floristic Region Wet B,-34.24026,118.60752,Wet
+site_0365,Carnarvon Station Reserve Dry A,-24.8057,147.69008,Dry
+site_0366,Carnarvon Station Reserve Wet A,-24.79807,147.69267,Wet
+site_0367,Carnarvon Station Reserve Dry B,-24.78687,147.66403,Dry
+site_0368,Carnarvon Station Reserve Wet B,-24.77962,147.65757,Wet
+site_0369,Strzelecki 93 Wet B,-27.70143,140.8369,Dry
+site_0370,Strzelecki 93 Wet A,-27.70064,140.83224,Wet
+site_0371,Strzelecki 93 Dry B,-27.70988,140.83413,Dry
+site_0372,Strzelecki 93 Dry A,-27.70667,140.83701,Wet
+site_0377,Birdsville Track A Dry B,-29.39172,139.97869,Dry
+site_0378,Birdsville Track A Wet B,-29.38737,139.97668,Wet
+site_0379,Birdsville Track A Dry A,-29.39365,139.97839,Dry
+site_0380,Birdsville Track A Wet A,-29.38761,139.97831,Wet
+site_0385,Strzelecki 97 Dry B,-27.71109,140.8757,Dry
+site_0386,Strzelecki 97 Dry A,-27.71275,140.87223,Wet
+site_0387,Strzelecki 97 Wet A,-27.70665,140.87465,Dry
+site_0388,Strzelecki 97 Wet B,-27.70779,140.87917,Wet
+site_0409,Kangaroo Island Dry A,-35.927,137.38824,Dry
+site_0410,Kangaroo Island Wet A,-35.92034,137.39235,Wet
+site_0411,Kangaroo Island Dry B,-35.92997,137.39119,Dry
+site_0412,Kangaroo Island Wet B,-35.92466,137.39582,Wet
+site_0417,Steve Irwin Wildlife Reserve Dry A,-12.38259,142.17638,Dry
+site_0418,Steve Irwin Wildlife Reserve Wet A,-12.38719,142.17535,Wet
+site_0419,Steve Irwin Wildlife Reserve Dry B,-12.36812,142.20562,Dry
+site_0420,Steve Irwin Wildlife Reserve Wet B,-12.37444,142.20229,Wet
+site_0421,Mourachan Dry A,-27.77829,149.03247,Dry
+site_0422,Mourachan Wet B,-27.77915,148.97243,Wet
+site_0423,Mourachan Dry B,-27.7815,148.98228,Dry
+site_0424,Mourachan Wet A,-27.78348,149.02268,Wet

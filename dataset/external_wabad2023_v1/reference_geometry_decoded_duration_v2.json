@@ -1,0 +1,44 @@
+{
+  "status": "pre_model_outcome_decoded_geometry_correction",
+  "reference_csv_sha256": "7da2ceee2c6fca0fc7aa590dd27576dabee32571014a7d4e58afb755e2e844f2",
+  "source_manifest_sha256": "2e2275f2797b8e5bbe885fd4e2015a2f79097a09e74232b60498db7ab16e5d0c",
+  "ledger_sha256": "3dc953bc729fe3d507efbb6f6a059c54b0f221f49c16e325a705e4826f516e1b",
+  "source_rows": 3355,
+  "primary_valid_boxes": 3353,
+  "primary_excluded_zero_area_boxes": 2,
+  "valid_beyond_nominal_60_inside_decoded_wav": 18,
+  "audio_files_retained": 180,
+  "per_site_category_counts": [
+    {
+      "site": "DUNAS",
+      "category": "excluded_zero_or_negative_frequency_width",
+      "rows": 1
+    },
+    {
+      "site": "DUNAS",
+      "category": "valid_inside_nominal_60",
+      "rows": 1717
+    },
+    {
+      "site": "GLEN",
+      "category": "valid_beyond_nominal_60_within_decoded_audio",
+      "rows": 18
+    },
+    {
+      "site": "GLEN",
+      "category": "valid_inside_nominal_60",
+      "rows": 735
+    },
+    {
+      "site": "SCHF",
+      "category": "excluded_zero_or_negative_time_width",
+      "rows": 1
+    },
+    {
+      "site": "SCHF",
+      "category": "valid_inside_nominal_60",
+      "rows": 883
+    }
+  ],
+  "note": "Original 20-row nominal-60 ledger is preserved; 18 entries are valid in decoded audio."
+}

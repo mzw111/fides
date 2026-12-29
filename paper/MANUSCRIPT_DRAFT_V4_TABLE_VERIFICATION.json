@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "numeric_cells_checked": 42,
+  "manuscript_sha256": "bb251b54ad2edf3f3ac78331ce39c3e9a4785306538f9f8c1c3795fb72fd8f04",
+  "source_metrics_sha256": {
+    "fusion": "10b1f1b1e47384e3d4e7539e0b1844e1c51893c29099e1b33a9d30ef47262e34",
+    "WABAD2023": "e187cc533fb1a791a89da328b9cb5df2e69bdfaa4a4a2a8152b460b18d8fa172",
+    "HSN": "4dc259ccef2e9362ef691699743229d6010ffb9ac3f2340b9866bd03d082d972",
+    "CEB": "c44d481753b5e9c5013570b0900c7b8bd66af947ffd512d3c9a131a42e1295ac",
+    "WABAD2024": "e0be7115698d57e09643df426463cb9263b50d9a73997b4271c9273ab804b1fe"
+  },
+  "script_sha256": "069a0d7306a8dbf1c7c8dbc6024e581681a4c1c53abd2eb5f494445728303cb8"
+}

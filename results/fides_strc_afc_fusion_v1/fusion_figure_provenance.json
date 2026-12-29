@@ -1,0 +1,13 @@
+{
+  "status": "derived_figure_only",
+  "source_tables": {
+    "fusion_metrics_sha256": "10b1f1b1e47384e3d4e7539e0b1844e1c51893c29099e1b33a9d30ef47262e34",
+    "HSN_baseline_metrics_sha256": "4dc259ccef2e9362ef691699743229d6010ffb9ac3f2340b9866bd03d082d972",
+    "CEB_baseline_metrics_sha256": "c44d481753b5e9c5013570b0900c7b8bd66af947ffd512d3c9a131a42e1295ac",
+    "WABAD2024_baseline_metrics_sha256": "e0be7115698d57e09643df426463cb9263b50d9a73997b4271c9273ab804b1fe"
+  },
+  "script_sha256": "889a4d954cbe81752c7a0df210e8db162c1b116ae91aa3df732bf36e93f80727",
+  "png_sha256": "38435bf30031a828102387053eac5b7a149c50eef1b861e71907bc540132bf93",
+  "svg_sha256": "dbaf6401a63cdc0bde19a0d2e86d62b4aa5308cd60bba49dc43280359589d81b",
+  "note": "Categorical x positions display nine caps; each pool uses its own original-byte denominator."
+}

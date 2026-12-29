@@ -1,0 +1,1468 @@
+{
+  "collection": "WABAD v4, 2023 DUNAS+GLEN+SCHF",
+  "included_files": 180,
+  "excluded_files": 0,
+  "sites": {
+    "DUNAS": 60,
+    "GLEN": 60,
+    "SCHF": 60
+  },
+  "original_wav_bytes": 921814236,
+  "reference_annotation_rows": {
+    "DUNAS": 1718,
+    "GLEN": 753,
+    "SCHF": 884
+  },
+  "valid_reference_annotation_rows": 3335,
+  "excluded_invalid_annotation_rows": {
+    "zero_or_negative_frequency_width": 1,
+    "end_beyond_nominal_60s": 18,
+    "zero_or_negative_time_width": 1
+  },
+  "non_audio_archive_members": [
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20221013_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230201_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_085000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_091000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_093000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230314_100000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230501_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230501_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230501_100000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230502_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230502_102000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230503_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230503_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230503_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230503_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230504_091000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230504_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230504_093000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230504_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230612_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230613_102000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230614_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230614_100000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230614_101000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230615_093000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230703_085000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230703_102000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230717_104000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230717_110000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230717_113000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230717_115000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230718_111000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230719_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230720_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230720_101000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230721_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230731_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230731_103000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230801_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230801_103000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230801_110000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230804_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230804_101000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230828_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230828_112000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230925_082000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230925_083000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230925_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230925_085000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230925_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230925_091000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230925_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20230925_093000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20231120_091000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Audacity annotations/DUNAS_20231123_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20221013_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230201_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_085000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_091000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_093000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230314_100000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230501_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230501_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230501_100000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230502_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230502_102000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230503_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230503_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230503_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230503_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230504_091000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230504_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230504_093000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230504_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230612_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230613_102000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230614_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230614_100000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230614_101000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230615_093000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230703_085000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230703_102000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230717_104000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230717_110000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230717_113000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230717_115000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230718_111000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230719_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230720_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230720_101000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230721_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230731_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230731_103000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230801_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230801_103000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230801_110000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230804_094000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230804_101000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230828_095000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230828_112000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230925_082000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230925_083000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230925_084000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230925_085000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230925_090000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230925_091000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230925_092000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20230925_093000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20231120_091000.txt"
+    },
+    {
+      "site": "DUNAS",
+      "member": "Raven Pro annotations/DUNAS_20231123_092000.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230415_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230415_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230415_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230415_050005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230415_050006.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230418_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230418_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230418_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230418_050004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230418_050005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230421_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230421_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230421_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230422_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230422_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230422_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230422_060004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230424_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230424_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230424_050006.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230424_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230424_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230425_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230425_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230425_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230425_050004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230426_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230426_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230426_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230501_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230501_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230501_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230503_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230503_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230505_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230505_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230507_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230507_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230509_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230509_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230509_060004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230509_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230509_060006.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230511_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230511_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230511_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230514_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230518_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230518_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230518_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230518_060004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230518_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230520_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230522_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230522_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230522_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230522_060004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230522_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230522_060006.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Audacity annotations/GLEN_20230522_060007.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230415_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230415_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230415_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230415_050005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230415_050006.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230418_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230418_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230418_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230418_050004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230418_050005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230421_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230421_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230421_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230422_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230422_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230422_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230422_060004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230424_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230424_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230424_050006.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230424_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230424_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230425_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230425_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230425_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230425_050004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230426_050001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230426_050002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230426_050003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230501_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230501_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230501_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230503_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230503_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230505_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230505_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230507_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230507_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230509_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230509_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230509_060004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230509_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230509_060006.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230511_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230511_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230511_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230514_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230518_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230518_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230518_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230518_060004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230518_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230520_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230522_060001.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230522_060002.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230522_060003.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230522_060004.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230522_060005.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230522_060006.txt"
+    },
+    {
+      "site": "GLEN",
+      "member": "Raven Pro annotations/GLEN_20230522_060007.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_045610.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_050710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_080310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_084710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_093110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_101510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_114310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_131110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_152310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_165110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_173510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_175710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_181910.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_184110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_185211.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_190310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_190311.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_193610.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_194710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_194711.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_195810.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_202100.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_203110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_204210.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_205310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230422_224310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_050710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_063510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_071910.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_080310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_084710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_093110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_101510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_105910.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_131110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_143910.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_152310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_153410.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230423_190310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230424_151210.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230424_154510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230428_063510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230428_103710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_035000.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_043400.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_051800.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_060200.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_064600.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_073000.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_081400.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_085800.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_094200.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_102600.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_140600.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_153400.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_183000.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_191400.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_195800.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_204200.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Audacity annotations/SCHF_20230609_212600.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_045610.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_050710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_080310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_084710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_093110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_101510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_114310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_131110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_152310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_165110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_173510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_175710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_181910.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_184110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_185211.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_190310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_190311.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_193610.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_194710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_194711.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_195810.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_202100.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_203110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_204210.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_205310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230422_224310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_050710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_063510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_071910.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_080310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_084710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_093110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_101510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_105910.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_131110.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_143910.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_152310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_153410.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230423_190310.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230424_151210.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230424_154510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230428_063510.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230428_103710.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_035000.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_043400.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_051800.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_060200.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_064600.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_073000.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_081400.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_085800.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_094200.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_102600.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_140600.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_153400.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_183000.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_191400.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_195800.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_204200.txt"
+    },
+    {
+      "site": "SCHF",
+      "member": "Raven Pro annotations/SCHF_20230609_212600.txt"
+    }
+  ],
+  "reference_metadata_sha256": "44b15257e344783899a1bfa59313fda0b3855c02bd8481f91b7821cd5e11c9da",
+  "reference_annotations_sha256": "7da2ceee2c6fca0fc7aa590dd27576dabee32571014a7d4e58afb755e2e844f2",
+  "manifest_sha256": "2e2275f2797b8e5bbe885fd4e2015a2f79097a09e74232b60498db7ab16e5d0c",
+  "label_policy": "Species outcomes deliberately not computed before selection"
+}

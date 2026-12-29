@@ -1,0 +1,668 @@
+{
+  "status": "derived_from_independently_verified_metrics",
+  "metrics_sha256": "afcee346c2a2362ed4d940419ecd916ac7850d112383f2d2d834738b59454ca1",
+  "verification_sha256": "9341d1c07804d5600958292e389a69b80acb7834f775aa078df9f2e3ae6c4ee7",
+  "script_sha256": "c153a0a06360fe4af05554441293d316739cc4550eb12fba720718b5eaf1ac07",
+  "candidate_files": 156,
+  "candidate_bytes": 972609810,
+  "expert_species": 157,
+  "caps": [
+    {
+      "budget_percent": 0,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        },
+        "confidence_first": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        },
+        "smallest_first": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 0,
+          "selected_bytes": 0,
+          "selected_files": 0,
+          "named_species_represented": 0,
+          "unused_budget_bytes": 0
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 0,
+        "species_min": 0,
+        "species_max": 0
+      }
+    },
+    {
+      "budget_percent": 1,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 9659736,
+          "selected_files": 3,
+          "named_species_represented": 17,
+          "unused_budget_bytes": 66362
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 9477612,
+          "selected_files": 3,
+          "named_species_represented": 18,
+          "unused_budget_bytes": 248486
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 8913519,
+          "selected_files": 5,
+          "named_species_represented": 5,
+          "unused_budget_bytes": 812579
+        },
+        "confidence_first": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 9382961,
+          "selected_files": 2,
+          "named_species_represented": 13,
+          "unused_budget_bytes": 343137
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 9429117,
+          "selected_files": 6,
+          "named_species_represented": 5,
+          "unused_budget_bytes": 296981
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 9429117,
+          "selected_files": 6,
+          "named_species_represented": 5,
+          "unused_budget_bytes": 296981
+        },
+        "smallest_first": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 8672669,
+          "selected_files": 6,
+          "named_species_represented": 5,
+          "unused_budget_bytes": 1053429
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 9371463,
+          "selected_files": 3,
+          "named_species_represented": 4,
+          "unused_budget_bytes": 354635
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 9726098,
+          "selected_bytes": 1510136,
+          "selected_files": 2,
+          "named_species_represented": 2,
+          "unused_budget_bytes": 8215962
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 9.2,
+        "species_min": 1,
+        "species_max": 25
+      }
+    },
+    {
+      "budget_percent": 2,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 19056483,
+          "selected_files": 6,
+          "named_species_represented": 32,
+          "unused_budget_bytes": 395713
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 19083514,
+          "selected_files": 6,
+          "named_species_represented": 32,
+          "unused_budget_bytes": 368682
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 19110205,
+          "selected_files": 7,
+          "named_species_represented": 13,
+          "unused_budget_bytes": 341991
+        },
+        "confidence_first": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 19287581,
+          "selected_files": 4,
+          "named_species_represented": 26,
+          "unused_budget_bytes": 164615
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 18026311,
+          "selected_files": 9,
+          "named_species_represented": 8,
+          "unused_budget_bytes": 1425885
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 18026311,
+          "selected_files": 9,
+          "named_species_represented": 8,
+          "unused_budget_bytes": 1425885
+        },
+        "smallest_first": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 19119255,
+          "selected_files": 10,
+          "named_species_represented": 8,
+          "unused_budget_bytes": 332941
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 19392324,
+          "selected_files": 4,
+          "named_species_represented": 6,
+          "unused_budget_bytes": 59872
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 19452196,
+          "selected_bytes": 2915937,
+          "selected_files": 3,
+          "named_species_represented": 3,
+          "unused_budget_bytes": 16536259
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 19.25,
+        "species_min": 4,
+        "species_max": 36
+      }
+    },
+    {
+      "budget_percent": 5,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 48565874,
+          "selected_files": 12,
+          "named_species_represented": 62,
+          "unused_budget_bytes": 64616
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 47647207,
+          "selected_files": 11,
+          "named_species_represented": 64,
+          "unused_budget_bytes": 983283
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 48553259,
+          "selected_files": 14,
+          "named_species_represented": 49,
+          "unused_budget_bytes": 77231
+        },
+        "confidence_first": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 48144778,
+          "selected_files": 9,
+          "named_species_represented": 39,
+          "unused_budget_bytes": 485712
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 47881217,
+          "selected_files": 16,
+          "named_species_represented": 11,
+          "unused_budget_bytes": 749273
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 47686034,
+          "selected_files": 16,
+          "named_species_represented": 12,
+          "unused_budget_bytes": 944456
+        },
+        "smallest_first": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 46150994,
+          "selected_files": 17,
+          "named_species_represented": 11,
+          "unused_budget_bytes": 2479496
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 48622247,
+          "selected_files": 9,
+          "named_species_represented": 20,
+          "unused_budget_bytes": 8243
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 48630490,
+          "selected_bytes": 25595123,
+          "selected_files": 11,
+          "named_species_represented": 7,
+          "unused_budget_bytes": 23035367
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 43.56,
+        "species_min": 18,
+        "species_max": 72
+      }
+    },
+    {
+      "budget_percent": 10,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 97042930,
+          "selected_files": 20,
+          "named_species_represented": 83,
+          "unused_budget_bytes": 218051
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 97034769,
+          "selected_files": 19,
+          "named_species_represented": 75,
+          "unused_budget_bytes": 226212
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 96941404,
+          "selected_files": 21,
+          "named_species_represented": 72,
+          "unused_budget_bytes": 319577
+        },
+        "confidence_first": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 96915618,
+          "selected_files": 16,
+          "named_species_represented": 73,
+          "unused_budget_bytes": 345363
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 97229955,
+          "selected_files": 26,
+          "named_species_represented": 15,
+          "unused_budget_bytes": 31026
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 96536591,
+          "selected_files": 25,
+          "named_species_represented": 19,
+          "unused_budget_bytes": 724390
+        },
+        "smallest_first": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 95852302,
+          "selected_files": 27,
+          "named_species_represented": 14,
+          "unused_budget_bytes": 1408679
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 97184980,
+          "selected_files": 17,
+          "named_species_represented": 51,
+          "unused_budget_bytes": 76001
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 97260981,
+          "selected_bytes": 74848691,
+          "selected_files": 18,
+          "named_species_represented": 63,
+          "unused_budget_bytes": 22412290
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 69.49,
+        "species_min": 44,
+        "species_max": 95
+      }
+    },
+    {
+      "budget_percent": 25,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 241852839,
+          "selected_files": 44,
+          "named_species_represented": 126,
+          "unused_budget_bytes": 1299613
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 242504976,
+          "selected_files": 43,
+          "named_species_represented": 121,
+          "unused_budget_bytes": 647476
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 242093991,
+          "selected_files": 45,
+          "named_species_represented": 115,
+          "unused_budget_bytes": 1058461
+        },
+        "confidence_first": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 243098809,
+          "selected_files": 40,
+          "named_species_represented": 109,
+          "unused_budget_bytes": 53643
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 242166594,
+          "selected_files": 50,
+          "named_species_represented": 61,
+          "unused_budget_bytes": 985858
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 241585675,
+          "selected_files": 49,
+          "named_species_represented": 74,
+          "unused_budget_bytes": 1566777
+        },
+        "smallest_first": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 241409866,
+          "selected_files": 52,
+          "named_species_represented": 43,
+          "unused_budget_bytes": 1742586
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 242860115,
+          "selected_files": 40,
+          "named_species_represented": 95,
+          "unused_budget_bytes": 292337
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 243152452,
+          "selected_bytes": 226848568,
+          "selected_files": 43,
+          "named_species_represented": 117,
+          "unused_budget_bytes": 16303884
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 106.3,
+        "species_min": 87,
+        "species_max": 119
+      }
+    },
+    {
+      "budget_percent": 50,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 485095781,
+          "selected_files": 81,
+          "named_species_represented": 142,
+          "unused_budget_bytes": 1209124
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 486092353,
+          "selected_files": 79,
+          "named_species_represented": 140,
+          "unused_budget_bytes": 212552
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 484826666,
+          "selected_files": 80,
+          "named_species_represented": 139,
+          "unused_budget_bytes": 1478239
+        },
+        "confidence_first": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 486269065,
+          "selected_files": 77,
+          "named_species_represented": 135,
+          "unused_budget_bytes": 35840
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 485501181,
+          "selected_files": 87,
+          "named_species_represented": 121,
+          "unused_budget_bytes": 803724
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 485393184,
+          "selected_files": 87,
+          "named_species_represented": 125,
+          "unused_budget_bytes": 911721
+        },
+        "smallest_first": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 480356651,
+          "selected_files": 89,
+          "named_species_represented": 114,
+          "unused_budget_bytes": 5948254
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 486121918,
+          "selected_files": 79,
+          "named_species_represented": 123,
+          "unused_budget_bytes": 182987
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 486304905,
+          "selected_bytes": 464594724,
+          "selected_files": 79,
+          "named_species_represented": 142,
+          "unused_budget_bytes": 21710181
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 133.56,
+        "species_min": 119,
+        "species_max": 142
+      }
+    },
+    {
+      "budget_percent": 75,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 728564934,
+          "selected_files": 118,
+          "named_species_represented": 155,
+          "unused_budget_bytes": 892423
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 729331951,
+          "selected_files": 117,
+          "named_species_represented": 156,
+          "unused_budget_bytes": 125406
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 728633473,
+          "selected_files": 116,
+          "named_species_represented": 151,
+          "unused_budget_bytes": 823884
+        },
+        "confidence_first": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 729402178,
+          "selected_files": 115,
+          "named_species_represented": 153,
+          "unused_budget_bytes": 55179
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 727842794,
+          "selected_files": 122,
+          "named_species_represented": 146,
+          "unused_budget_bytes": 1614563
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 728321222,
+          "selected_files": 122,
+          "named_species_represented": 142,
+          "unused_budget_bytes": 1136135
+        },
+        "smallest_first": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 723154863,
+          "selected_files": 124,
+          "named_species_represented": 137,
+          "unused_budget_bytes": 6302494
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 727564975,
+          "selected_files": 120,
+          "named_species_represented": 142,
+          "unused_budget_bytes": 1892382
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 729457357,
+          "selected_bytes": 705452257,
+          "selected_files": 115,
+          "named_species_represented": 152,
+          "unused_budget_bytes": 24005100
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 148.37,
+        "species_min": 142,
+        "species_max": 155
+      }
+    },
+    {
+      "budget_percent": 100,
+      "fixed": {
+        "fides_hybrid_semantic_acoustic_50_50_per_byte": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        },
+        "predicted_species_coverage_per_byte": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        },
+        "acoustic_facility_per_byte": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        },
+        "confidence_first": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        },
+        "confidence_per_byte": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        },
+        "fides_inspired_confidence_novelty_per_byte": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        },
+        "smallest_first": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        },
+        "fifo_filename_artificial": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        },
+        "site_proportional_hybrid_50_50_per_byte": {
+          "budget_bytes": 972609810,
+          "selected_bytes": 972609810,
+          "selected_files": 156,
+          "named_species_represented": 157,
+          "unused_budget_bytes": 0
+        }
+      },
+      "random_100_seeds": {
+        "species_mean": 157,
+        "species_min": 157,
+        "species_max": 157
+      }
+    }
+  ]
+}
